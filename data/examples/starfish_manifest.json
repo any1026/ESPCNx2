@@ -1,0 +1,114 @@
+{
+  "source": {
+    "dataset": "DIV2K",
+    "split": "train",
+    "image_id": "0001",
+    "dataset_website": "https://data.vision.ee.ethz.ch/cvl/DIV2K/",
+    "download_url": "https://huggingface.co/datasets/mAiello00/DIV2K/resolve/main/DIV2K_train_HR/0001.png",
+    "sha256": "cdb20d7a462744c269d8e197f735c7bc42e7cda367a940a9b7bc27803b1c8619"
+  },
+  "scale": 2,
+  "label_order": [
+    "has_blur",
+    "has_jpeg"
+  ],
+  "label_semantics": "1 = applied, 0 = not applied. The bits record the synthetic blur and JPEG operations, in that order.",
+  "tensor_interface": {
+    "image_loading": "Convert RGB PNGs with Pillow image.convert('YCbCr').getchannel('Y'); convert to float32, divide by 255, and add a leading channel dimension.",
+    "lr_shape_chw": [
+      1,
+      48,
+      48
+    ],
+    "hr_shape_chw": [
+      1,
+      96,
+      96
+    ],
+    "label_shape": [
+      2
+    ],
+    "label_dtype_for_bce": "float32"
+  },
+  "generation": {
+    "operation_order": [
+      "optional HR Gaussian blur",
+      "bicubic resize to 64x64",
+      "optional LR RGB JPEG encode and decode",
+      "center crop",
+      "save RGB PNG"
+    ],
+    "crop_coordinates": "[left, top, right, bottom], right and bottom exclusive",
+    "hr_context_box_in_source": [
+      304,
+      770,
+      432,
+      898
+    ],
+    "hr_center_box_in_context": [
+      16,
+      16,
+      112,
+      112
+    ],
+    "lr_center_box_in_resized_context": [
+      8,
+      8,
+      56,
+      56
+    ],
+    "jpeg_subsampling": "4:2:0",
+    "pillow_version": "12.2.0",
+    "jpeg_codec_version": "8.0"
+  },
+  "samples": [
+    {
+      "image_id": "0001",
+      "degradation": "clean",
+      "lr": "lr_clean.png",
+      "hr": "hr.png",
+      "label": [
+        0,
+        0
+      ],
+      "blur_sigma_hr_px": null,
+      "jpeg_quality": null
+    },
+    {
+      "image_id": "0001",
+      "degradation": "blur",
+      "lr": "lr_blur.png",
+      "hr": "hr.png",
+      "label": [
+        1,
+        0
+      ],
+      "blur_sigma_hr_px": 1.2,
+      "jpeg_quality": null
+    },
+    {
+      "image_id": "0001",
+      "degradation": "jpeg",
+      "lr": "lr_jpeg.png",
+      "hr": "hr.png",
+      "label": [
+        0,
+        1
+      ],
+      "blur_sigma_hr_px": null,
+      "jpeg_quality": 45
+    },
+    {
+      "image_id": "0001",
+      "degradation": "blur_jpeg",
+      "lr": "lr_blur_jpeg.png",
+      "hr": "hr.png",
+      "label": [
+        1,
+        1
+      ],
+      "blur_sigma_hr_px": 1.2,
+      "jpeg_quality": 45
+    }
+  ]
+}
