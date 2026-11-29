@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "date_local": "2026-11-29",
+  "role": "B — data and degradation",
+  "scope": "Startup fixtures for interface integration",
+  "command": "python -B make_samples.py",
+  "environment": {
+    "os": "Windows",
+    "python": "3.13.0",
+    "pillow": "12.2.0",
+    "numpy": "2.1.3",
+    "jpeg_codec": "8.0",
+    "device": "cpu"
+  },
+  "script_sha256": "4d5bfd89416f4d9d053730874cb2d10f8efd9324afd048a0740ca77e95abd31f",
+  "source_images": {
+    "photo01": {
+      "filename": "astronaut.png",
+      "crop_xy": [
+        160,
+        64
+      ],
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5"
+    },
+    "photo02": {
+      "filename": "rocket.jpg",
+      "crop_xy": [
+        234,
+        120
+      ],
+      "sha256": "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c"
+    }
+  },
+  "pairs": 8,
+  "pair_count_by_group": {
+    "clean": 2,
+    "blur": 2,
+    "jpeg": 2,
+    "mixed": 2
+  },
+  "label_order": [
+    "blur",
+    "jpeg"
+  ],
+  "batch_shapes": {
+    "lr": [
+      8,
+      1,
+      48,
+      48
+    ],
+    "hr": [
+      8,
+      1,
+      96,
+      96
+    ],
+    "labels": [
+      8,
+      2
+    ]
+  },
+  "startup_reference_matching_files": 16,
+  "jpeg_pixel_matching_paths": [
+    "JPEG/photo01_jpeg.jpg",
+    "JPEG/photo01_mixed.jpg",
+    "JPEG/photo02_jpeg.jpg",
+    "JPEG/photo02_mixed.jpg"
+  ],
+  "a_clean_pair_matches": 2,
+  "d_input_file_matches": 3,
+  "samples_csv_sha256": "facdc4c610f56edd04616576e44afdb3691b85393e7e835b01254d5a50fa82f1"
+}
