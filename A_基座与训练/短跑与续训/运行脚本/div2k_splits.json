@@ -1,0 +1,25 @@
+{
+  "dataset": "DIV2K",
+  "id_format": "four-digit source image ID, inclusive bounds",
+  "assignment_unit": "source_image_id",
+  "splits": {
+    "train": {
+      "first_id": "0001",
+      "last_id": "0800",
+      "count": 800,
+      "official_directory": "DIV2K_train_HR"
+    },
+    "development": {
+      "first_id": "0801",
+      "last_id": "0820",
+      "count": 20,
+      "official_directory": "DIV2K_valid_HR"
+    },
+    "held_out": {
+      "first_id": "0821",
+      "last_id": "0900",
+      "count": 80,
+      "official_directory": "DIV2K_valid_HR"
+    }
+  }
+}

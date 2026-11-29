@@ -1,0 +1,9 @@
+﻿sample_id,source_id,split,source_file,source_sha256,group,blur,jpeg,sigma_hr,jpeg_q,crop_left,crop_top,context_hr,target_hr,target_lr,hr_path,lr_path,jpeg_bitstream
+photo01_clean,photo01,startup,astronaut.png,88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5,clean,0,0,,,160,64,128,96,48,HR/photo01.png,LR/photo01_clean.png,
+photo01_blur,photo01,startup,astronaut.png,88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5,blur,1,0,1.2,,160,64,128,96,48,HR/photo01.png,LR/photo01_blur.png,
+photo01_jpeg,photo01,startup,astronaut.png,88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5,jpeg,0,1,,45,160,64,128,96,48,HR/photo01.png,LR/photo01_jpeg.png,JPEG/photo01_jpeg.jpg
+photo01_mixed,photo01,startup,astronaut.png,88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5,mixed,1,1,1.2,45,160,64,128,96,48,HR/photo01.png,LR/photo01_mixed.png,JPEG/photo01_mixed.jpg
+photo02_clean,photo02,startup,rocket.jpg,c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c,clean,0,0,,,234,120,128,96,48,HR/photo02.png,LR/photo02_clean.png,
+photo02_blur,photo02,startup,rocket.jpg,c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c,blur,1,0,1.2,,234,120,128,96,48,HR/photo02.png,LR/photo02_blur.png,
+photo02_jpeg,photo02,startup,rocket.jpg,c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c,jpeg,0,1,,45,234,120,128,96,48,HR/photo02.png,LR/photo02_jpeg.png,JPEG/photo02_jpeg.jpg
+photo02_mixed,photo02,startup,rocket.jpg,c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c,mixed,1,1,1.2,45,234,120,128,96,48,HR/photo02.png,LR/photo02_mixed.png,JPEG/photo02_mixed.jpg

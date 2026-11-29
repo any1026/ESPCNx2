@@ -1,0 +1,220 @@
+"""Run Bicubic, train a clean B0 ESPCN, or apply B0 to a low-resolution image."""
+
+import argparse
+import csv
+import hashlib
+from io import BytesIO
+import json
+import math
+from pathlib import Path
+import random
+from statistics import median
+from time import perf_counter
+
+from PIL import Image
+import torch
+from torch.nn.functional import l1_loss
+
+from baseline_common import (
+    COMMIT, bicubic_x2, experiment_device, load_espcn_type, save_checkpoint,
+    tensor_image, training_step, y_tensor,
+)
+
+
+IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"}
+
+
+def clean_patch(path, rng):
+    with Image.open(path) as image:
+        if min(image.size) < 128:
+            raise ValueError(f"A 128 × 128 HR crop does not fit in {path}")
+        left = rng.randrange(image.width - 127)
+        top = rng.randrange(image.height - 127)
+        context = image.crop((left, top, left + 128, top + 128)).convert("RGB")
+    low = context.resize((64, 64), Image.Resampling.BICUBIC).crop((8, 8, 56, 56))
+    high = context.crop((16, 16, 112, 112))
+    return y_tensor(low), y_tensor(high)
+
+
+def clean_pairs(manifest):
+    raw = manifest.read_bytes()
+    rows = csv.DictReader(raw.decode("utf-8-sig").splitlines())
+    clean = sorted((row for row in rows if row["group"] == "clean"), key=lambda row: row["sample_id"])
+    sample_ids = [row["sample_id"] for row in clean]
+    if not clean or len(set(sample_ids)) != len(sample_ids):
+        raise ValueError("B0 requires clean pairs with unique sample IDs")
+    splits = {row["split"] for row in clean}
+    if splits not in ({"startup"}, {"train"}):
+        raise ValueError("B0 requires clean pairs from one startup or training split")
+    fingerprint = hashlib.sha256(raw)
+    pairs = []
+    for row in clean:
+        if (row["blur"], row["jpeg"]) != ("0", "0"):
+            raise ValueError(f"Expected clean labels for {row['sample_id']}")
+        tensors = []
+        for field, size in (("lr_path", (48, 48)), ("hr_path", (96, 96))):
+            path = (manifest.parent / row[field]).resolve(strict=True)
+            if not path.is_relative_to(manifest.parent):
+                raise ValueError(f"Pair path is outside the manifest directory: {path}")
+            data = path.read_bytes()
+            fingerprint.update(hashlib.sha256(data).digest())
+            with Image.open(BytesIO(data)) as image:
+                if image.size != size:
+                    raise ValueError(f"Expected {size} in {path}, got {image.size}")
+                tensors.append(y_tensor(image))
+        pairs.append(tuple(tensors))
+    config = {
+        "pairs_csv": str(manifest), "sample_ids": sample_ids,
+        "split": next(iter(splits)), "data_sha256": fingerprint.hexdigest(),
+    }
+    return pairs, config
+
+
+def train_b0(args):
+    if args.pairs_csv:
+        samples, data_config = clean_pairs(args.pairs_csv.resolve(strict=True))
+    else:
+        root = args.hr_dir.resolve(strict=True)
+        samples = sorted(path for path in root.iterdir() if path.is_file() and path.suffix.lower() in IMAGE_SUFFIXES)
+        if not samples:
+            raise ValueError(f"No high-resolution training images found in {root}")
+        data_config = {"hr_dir": str(root), "image_names": [path.name for path in samples]}
+    config = {
+        **data_config,
+        "seed": args.seed,
+        "batch_size": args.batch_size,
+        "schedule_steps": args.schedule_steps,
+        "upstream_commit": COMMIT,
+    }
+    if args.checkpoint.exists() and not args.resume:
+        raise FileExistsError(f"Use --resume or choose a new checkpoint path: {args.checkpoint}")
+    restored = torch.load(args.checkpoint, map_location="cpu", weights_only=True) if args.resume else None
+    if restored is not None and restored["config"] != config:
+        raise ValueError("Resume requires the original data configuration, seed, batch size and schedule")
+
+    device = experiment_device(args.device)
+    torch.manual_seed(args.seed)
+    sampler = random.Random(args.seed)
+    model = load_espcn_type()(2).to(device)
+    optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, args.schedule_steps, eta_min=1e-5)
+    start_step = 0
+    if restored is not None:
+        model.load_state_dict(restored["model"], strict=True)
+        optimizer.load_state_dict(restored["optimizer"])
+        scheduler.load_state_dict(restored["scheduler"])
+        sampler.setstate(restored["sampler"])
+        torch.set_rng_state(restored["torch_rng"])
+        if device.type == "cuda" and restored.get("cuda_rng") is not None:
+            torch.cuda.set_rng_state(restored["cuda_rng"], device)
+        start_step = restored["step"]
+    end_step = start_step + args.steps
+    if end_step > args.schedule_steps:
+        raise ValueError(f"Requested step {end_step} exceeds schedule length {args.schedule_steps}")
+
+    cuda = device.type == "cuda"
+    if cuda:
+        torch.cuda.reset_peak_memory_stats(device)
+    loop_start = perf_counter()
+    losses = []
+    timings = []
+    for step in range(start_step + 1, end_step + 1):
+        step_start = perf_counter()
+        if args.pairs_csv:
+            pairs = [sampler.choice(samples) for _ in range(args.batch_size)]
+        else:
+            pairs = [clean_patch(sampler.choice(samples), sampler) for _ in range(args.batch_size)]
+        low_items, high_items = zip(*pairs)
+        low = torch.stack(low_items).to(device)
+        high = torch.stack(high_items).to(device)
+        loss = training_step(model, optimizer, low, high, l1_loss).item()
+        if not math.isfinite(loss):
+            raise FloatingPointError(f"Non-finite L1 at step {step}")
+        losses.append(loss)
+        scheduler.step()
+        timings.append(perf_counter() - step_start)
+        if step % 500 == 0 or step == end_step:
+            state = {
+                "config": config, "step": step, "model": model.state_dict(),
+                "optimizer": optimizer.state_dict(), "scheduler": scheduler.state_dict(),
+                "sampler": sampler.getstate(), "torch_rng": torch.get_rng_state(),
+                "cuda_rng": torch.cuda.get_rng_state(device) if cuda else None,
+            }
+            save_checkpoint(state, args.checkpoint)
+            if args.keep_checkpoints and step < end_step:
+                numbered = args.checkpoint.with_suffix(f".step{step:06d}.pt")
+                save_checkpoint(state, numbered)
+
+    result = {
+        "status": "passed", "experiment": "B0", "loss": "L1", "start_step": start_step,
+        "end_step": end_step, "l1_by_step": losses, "next_lr": optimizer.param_groups[0]["lr"],
+        "input": list(low.shape), "output": list(high.shape), "config": config,
+        "device": torch.cuda.get_device_name(device) if cuda else "CPU",
+        "training_loop_wall_s": round(perf_counter() - loop_start, 3),
+        "step_median_ms": round(1000 * median(timings), 3),
+        "step_p95_ms": round(1000 * sorted(timings)[math.ceil(0.95 * len(timings)) - 1], 3),
+        "samples_per_second": round(args.steps * args.batch_size / sum(timings), 2),
+        "cuda_peak_allocated_mib": round(torch.cuda.max_memory_allocated(device) / 2**20, 2) if cuda else None,
+        "cuda_peak_reserved_mib": round(torch.cuda.max_memory_reserved(device) / 2**20, 2) if cuda else None,
+    }
+    print(json.dumps(result, indent=2, ensure_ascii=True))
+
+
+def predict(args):
+    with Image.open(args.input) as image:
+        if args.command == "bicubic":
+            result = bicubic_x2(image)
+        else:
+            device = experiment_device(args.device)
+            model = load_espcn_type()(2).to(device).eval()
+            saved = torch.load(args.checkpoint, map_location="cpu", weights_only=True)
+            model.load_state_dict(saved["model"], strict=True)
+            with torch.inference_mode():
+                output = model(y_tensor(image).unsqueeze(0).to(device))
+            result = tensor_image(output[0])
+        expected = (image.width * 2, image.height * 2)
+    if result.size != expected:
+        raise ValueError(f"Expected ×2 output {expected}, got {result.size}")
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    result.save(args.output)
+    print(f"{result.width}x{result.height} Y image saved to {args.output}")
+
+
+def positive_int(value):
+    parsed = int(value)
+    if parsed < 1:
+        raise argparse.ArgumentTypeError("must be positive")
+    return parsed
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    train = commands.add_parser("train-b0", help="Train B0 on an HR directory or clean pairs from a CSV")
+    source = train.add_mutually_exclusive_group(required=True)
+    source.add_argument("--hr-dir", type=Path)
+    source.add_argument("--pairs-csv", type=Path)
+    train.add_argument("--checkpoint", type=Path, required=True)
+    train.add_argument("--steps", type=positive_int, required=True, help="Updates to perform this time")
+    train.add_argument("--schedule-steps", type=positive_int, default=20000)
+    train.add_argument("--batch-size", type=positive_int, default=16)
+    train.add_argument("--seed", type=int, default=100)
+    train.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    train.add_argument("--resume", action="store_true")
+    train.add_argument("--keep-checkpoints", action="store_true", help="Keep numbered intermediate checkpoints")
+    train.set_defaults(run=train_b0)
+
+    cubic = commands.add_parser("bicubic", help="Resize one LR image by two using Bicubic")
+    sr = commands.add_parser("predict-b0", help="Run B0 on one LR image")
+    sr.add_argument("--checkpoint", type=Path, required=True)
+    sr.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    for command in (cubic, sr):
+        command.add_argument("--input", type=Path, required=True)
+        command.add_argument("--output", type=Path, required=True)
+        command.set_defaults(run=predict)
+    args = parser.parse_args()
+    args.run(args)
+
+
+if __name__ == "__main__":
+    main()

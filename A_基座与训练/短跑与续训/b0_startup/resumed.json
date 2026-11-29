@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "experiment": "B0",
+  "loss": "L1",
+  "start_step": 500,
+  "end_step": 520,
+  "l1_by_step": [
+    0.01277597714215517,
+    0.013189196586608887,
+    0.0146528584882617,
+    0.01620558649301529,
+    0.016083724796772003,
+    0.01486257929354906,
+    0.013114375062286854,
+    0.013755116611719131,
+    0.012939535081386566,
+    0.013471914455294609,
+    0.014056122861802578,
+    0.015553302131593227,
+    0.014719986356794834,
+    0.013319365680217743,
+    0.01192647684365511,
+    0.015965132042765617,
+    0.017648864537477493,
+    0.012238814495503902,
+    0.013905361294746399,
+    0.0149080790579319
+  ],
+  "next_lr": 0.0009983496343768472,
+  "input": [
+    16,
+    1,
+    48,
+    48
+  ],
+  "output": [
+    16,
+    1,
+    96,
+    96
+  ],
+  "config": {
+    "pairs_csv": "/root/autodl-tmp/espcn-b0-3efdbf5/startup/samples.csv",
+    "sample_ids": [
+      "photo01_clean",
+      "photo02_clean"
+    ],
+    "split": "startup",
+    "data_sha256": "3e36ed76f33618c8ebdeaccedb688257ce81f3c9bc002f71b021f3af85745737",
+    "seed": 100,
+    "batch_size": 16,
+    "schedule_steps": 20000,
+    "upstream_commit": "6f616144dffdc9cdee82d4690c9885070ea4e2e3"
+  },
+  "device": "NVIDIA GeForce RTX 4080",
+  "training_loop_wall_s": 0.37,
+  "step_median_ms": 2.69,
+  "step_p95_ms": 3.505,
+  "samples_per_second": 875.43,
+  "cuda_peak_allocated_mib": 55.15,
+  "cuda_peak_reserved_mib": 124.0
+}

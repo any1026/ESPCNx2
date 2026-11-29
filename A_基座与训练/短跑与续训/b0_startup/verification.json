@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "device": "NVIDIA GeForce RTX 4080",
+  "data": {
+    "pairs_csv": "/root/autodl-tmp/espcn-b0-3efdbf5/startup/samples.csv",
+    "sample_ids": [
+      "photo01_clean",
+      "photo02_clean"
+    ],
+    "split": "startup",
+    "data_sha256": "3e36ed76f33618c8ebdeaccedb688257ce81f3c9bc002f71b021f3af85745737",
+    "seed": 100,
+    "batch_size": 16,
+    "schedule_steps": 20000,
+    "upstream_commit": "6f616144dffdc9cdee82d4690c9885070ea4e2e3"
+  },
+  "fork_step": 500,
+  "final_step": 520,
+  "matching_resumed_losses": 20,
+  "final_state_fields_bitwise_verified": [
+    "config",
+    "cuda_rng",
+    "model",
+    "optimizer",
+    "sampler",
+    "scheduler",
+    "step",
+    "torch_rng"
+  ],
+  "l1_step_1": 0.7151211500167847,
+  "l1_step_500": 0.01275558490306139,
+  "l1_step_501": 0.01277597714215517,
+  "l1_step_520": 0.0149080790579319,
+  "timing": {
+    "training_loop_wall_s": 1.79,
+    "step_median_ms": 2.291,
+    "step_p95_ms": 3.138,
+    "samples_per_second": 4675.2,
+    "cuda_peak_allocated_mib": 55.15,
+    "cuda_peak_reserved_mib": 124.0
+  }
+}
