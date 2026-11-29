@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "scope": "01C smoke",
+  "seed": 100,
+  "device": "cpu",
+  "python": "3.12.7",
+  "torch": "2.5.1+cu121",
+  "label_order": [
+    "blur",
+    "jpeg"
+  ],
+  "checks": {
+    "added_parameters": 2210,
+    "initial_identity": true,
+    "modes": {
+      "B2": {
+        "bce": 0.6960492134094238,
+        "head_gradient_l1": 0.030293932184576988
+      },
+      "B3": {
+        "bce": 0.6960492134094238,
+        "head_gradient_l1": 0.030293932184576988
+      }
+    },
+    "controlled_max_difference": 0.00570225715637207,
+    "reconstruction_head_detached": true,
+    "reconstruction_affine_gradient_present": true,
+    "state_dict_roundtrip": true
+  },
+  "startup_ab": {
+    "pairs": 8,
+    "lr_shape": [
+      8,
+      1,
+      48,
+      48
+    ],
+    "sr_shape": [
+      8,
+      1,
+      96,
+      96
+    ],
+    "backbone_parameters": 58212,
+    "conditioned_parameters": 60422,
+    "baseline_sha256": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+    "samples_sha256": "fdaa5a5daa7deef62e2e1267b6beba0110d9bb03f98bf8ed89e6e2448306a27e",
+    "both_modes_match_unmodulated_sr_initially": true,
+    "modes": {
+      "B2": {
+        "l1": 0.3885834217071533,
+        "bce": 0.6942025423049927,
+        "combined": 0.4232935607433319
+      },
+      "B3": {
+        "l1": 0.3885834217071533,
+        "bce": 0.6942025423049927,
+        "combined": 0.4232935607433319
+      }
+    }
+  }
+}

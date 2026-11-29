@@ -1,0 +1,11 @@
+{
+  "scale": 2,
+  "label_order": ["blur", "jpeg"],
+  "reconstruction_loss": "l1",
+  "auxiliary_loss": "bce_with_logits",
+  "auxiliary_weight": 0.05,
+  "variants": {
+    "B2": {"condition_mode": "constant"},
+    "B3": {"condition_mode": "predicted"}
+  }
+}
