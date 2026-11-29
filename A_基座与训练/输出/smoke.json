@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "torch": "2.5.1+cu124",
+  "model_sha256": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+  "parameters": 58212,
+  "input_shape": [
+    2,
+    1,
+    48,
+    48
+  ],
+  "output_shape": [
+    2,
+    1,
+    96,
+    96
+  ],
+  "mse_first": 0.7027596235275269,
+  "mse_last": 0.01047095749527216,
+  "reloaded_prediction_equal": true,
+  "continued_step": 25,
+  "continued_step_mse_difference": 0.0,
+  "scope": "Startup only: a fixed photo batch and model/Adam reload."
+}
