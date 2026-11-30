@@ -1,0 +1,4 @@
+Python 3.12.3
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 580.105.08
+2.5.1+cu124 12.4 11.0.0 2.1.3

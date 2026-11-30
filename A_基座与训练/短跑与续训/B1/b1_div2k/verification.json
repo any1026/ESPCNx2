@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "experiment": "B1",
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "formal_div2k": true,
+  "source_count": 800,
+  "fork_step": 500,
+  "final_step": 520,
+  "matching_resumed_losses": 20,
+  "matching_resumed_batches": 20,
+  "verified_hr_and_degradation_batches": 520,
+  "matched_b0_sampler_at_steps": [
+    500,
+    520
+  ],
+  "final_state_fields_bitwise_verified": [
+    "config",
+    "cuda_rng",
+    "degradation_rng",
+    "model",
+    "optimizer",
+    "sampler",
+    "scheduler",
+    "step",
+    "torch_rng"
+  ],
+  "group_counts": {
+    "clean": 2080,
+    "jpeg": 2080,
+    "mixed": 2080,
+    "blur": 2080
+  },
+  "observed_sigma_range": [
+    0.4001892599946002,
+    1.1996566000274127
+  ],
+  "observed_jpeg_quality_range": [
+    45,
+    85
+  ],
+  "l1_step_1": 0.6066687107086182,
+  "l1_step_500": 0.020791595801711082,
+  "l1_step_501": 0.01696081832051277,
+  "l1_step_520": 0.028408097103238106,
+  "timing": {
+    "training_loop_wall_s": 75.48,
+    "step_median_ms": 19.481,
+    "step_p95_ms": 841.069,
+    "samples_per_second": 110.25,
+    "cuda_peak_allocated_mib": 55.15,
+    "cuda_peak_reserved_mib": 124.0
+  }
+}

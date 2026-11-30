@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "variant": "B3",
+  "dataset": "div2k",
+  "device": "NVIDIA GeForce RTX 4080",
+  "parameters": 60422,
+  "source_count": 800,
+  "fork_step": 500,
+  "final_step": 520,
+  "matched_b1_batches": 520,
+  "matching_resumed_batches": 20,
+  "matching_resumed_loss_steps": 20,
+  "final_state_fields_bitwise_verified": [
+    "config",
+    "cuda_rng",
+    "degradation_rng",
+    "model",
+    "optimizer",
+    "sampler",
+    "scheduler",
+    "step",
+    "torch_rng"
+  ],
+  "identical_init_fingerprint": "e51dfab679c283b282eb7cd7c0a95ecfeba98c47d0a36951188e81f30752326e",
+  "group_counts": {
+    "clean": 2080,
+    "jpeg": 2080,
+    "mixed": 2080,
+    "blur": 2080
+  },
+  "conditioning": {
+    "variant": "B3",
+    "mode": "predicted",
+    "auxiliary_weight": 0.05,
+    "label_order": [
+      "blur",
+      "jpeg"
+    ],
+    "c_commit": "3e2d26433b081385e805f3d9c309a55d47100527"
+  },
+  "first_l1": 0.6066687107086182,
+  "last_l1": 0.027102943509817123,
+  "first_bce": 0.6963436603546143,
+  "last_bce": 0.693571925163269,
+  "last_combined": 0.061781540513038635,
+  "timing": {
+    "training_loop_wall_s": 74.235,
+    "step_median_ms": 20.08,
+    "step_p95_ms": 813.949,
+    "samples_per_second": 112.1,
+    "cuda_peak_allocated_mib": 80.84,
+    "cuda_peak_reserved_mib": 144.0
+  }
+}
