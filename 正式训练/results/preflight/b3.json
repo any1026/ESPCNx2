@@ -1,0 +1,102 @@
+{
+  "status": "passed",
+  "experiment": "B3",
+  "loss": "L1 + 0.05 BCE",
+  "start_step": 0,
+  "end_step": 3,
+  "l1_by_step": [
+    0.6308091282844543,
+    0.396930456161499,
+    0.2593635022640228
+  ],
+  "next_lr": 0.0009999999450386414,
+  "input": [
+    16,
+    1,
+    48,
+    48
+  ],
+  "output": [
+    16,
+    1,
+    96,
+    96
+  ],
+  "config": {
+    "hr_dir": "/root/autodl-tmp/espcn-formal-20261202/preflight/synthetic",
+    "image_names": [
+      "0001.png"
+    ],
+    "seed": 100,
+    "batch_size": 16,
+    "schedule_steps": 20000,
+    "upstream_commit": "6f616144dffdc9cdee82d4690c9885070ea4e2e3",
+    "degradation": {
+      "per_group_per_batch": 4,
+      "seed": 101,
+      "sigma_range": [
+        0.4,
+        1.2
+      ],
+      "jpeg_quality_range": [
+        45,
+        85
+      ],
+      "jpeg_subsampling": "4:2:0"
+    },
+    "conditioning": {
+      "variant": "B3",
+      "mode": "predicted",
+      "auxiliary_weight": 0.05,
+      "label_order": [
+        "blur",
+        "jpeg"
+      ],
+      "c_commit": "3e2d26433b081385e805f3d9c309a55d47100527"
+    }
+  },
+  "device": "NVIDIA GeForce RTX 5090",
+  "training_loop_wall_s": 0.572,
+  "step_median_ms": 16.527,
+  "step_p95_ms": 534.384,
+  "samples_per_second": 84.73,
+  "decoded_hr_images_cached": null,
+  "cuda_peak_allocated_mib": 91.81,
+  "cuda_peak_reserved_mib": 160.0,
+  "group_counts": {
+    "clean": 12,
+    "jpeg": 12,
+    "mixed": 12,
+    "blur": 12
+  },
+  "hr_batch_sha256": [
+    "4379a21b91e425f3c35b5a60927112ad70b93a0bf3b3673d21831f41c6a95188",
+    "4379a21b91e425f3c35b5a60927112ad70b93a0bf3b3673d21831f41c6a95188",
+    "4379a21b91e425f3c35b5a60927112ad70b93a0bf3b3673d21831f41c6a95188"
+  ],
+  "degradation_batch_sha256": [
+    "639d486671f484ec3d689b1f1b696a41f2c0c83e862d517e4049c6f96455b62e",
+    "b3b02a5a5d67b48d506c01b803ec8c131f25ddbf27f5cc1a8af9af2c9fb7a3fc",
+    "6fe99e0299bca8942badc4f4eaa66608213ae8c73c0aef95567219cf2becf320"
+  ],
+  "observed_sigma_range": [
+    0.4503191615948321,
+    1.1927137060658715
+  ],
+  "observed_jpeg_quality_range": [
+    46,
+    84
+  ],
+  "initial_model_sha256": "e51dfab679c283b282eb7cd7c0a95ecfeba98c47d0a36951188e81f30752326e",
+  "parameters": 60422,
+  "bce_by_step": [
+    0.6953494548797607,
+    0.6951228380203247,
+    0.6949241161346436
+  ],
+  "total_by_step": [
+    0.6655765771865845,
+    0.4316866099834442,
+    0.2941097021102905
+  ]
+}

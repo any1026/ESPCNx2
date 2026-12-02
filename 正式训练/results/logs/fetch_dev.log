@@ -1,0 +1,9 @@
+dev: 20 originals, 85.1 MiB in 15 ranges
+dev: 1/15 ranges, 6.0 MiB
+Retrying val.zip bytes 201186160-205481474: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '201186160-205481474', '--dump-header', 'data/dev-pieces/201186160-205481474.headers', '--output', 'data/dev-pieces/201186160-205481474.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=val.zip']' returned non-zero exit status 28.
+dev: 5/15 ranges, 23.5 MiB
+Retrying val.zip bytes 369649644-374573550: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '369649644-374573550', '--dump-header', 'data/dev-pieces/369649644-374573550.headers', '--output', 'data/dev-pieces/369649644-374573550.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=val.zip']' returned non-zero exit status 28.
+dev: 10/15 ranges, 59.1 MiB
+Retrying val.zip bytes 519138534-523383287: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '519138534-523383287', '--dump-header', 'data/dev-pieces/519138534-523383287.headers', '--output', 'data/dev-pieces/519138534-523383287.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=val.zip']' returned non-zero exit status 28.
+dev: 15/15 ranges, 85.1 MiB
+dev: SHA-256 verified for all 20 originals

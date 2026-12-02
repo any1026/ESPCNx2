@@ -1,0 +1,20 @@
+2026-12-02T11:52:18+08:00
+Waiting_for_verified_training_data
+2026-12-02T11:52:30.047684+08:00 training B0
+B0: training updates 1–20000
+2026-12-02T11:56:06.375125+08:00 development evaluation B0
+B0 dev: best 20000 (33.4612 dB), last 20000 (33.4612 dB)
+2026-12-02T11:56:14.516294+08:00 training B1
+B1: training updates 1–20000
+2026-12-02T12:01:40.016999+08:00 development evaluation B1
+B1 dev: best 17000 (33.5197 dB), last 20000 (33.5152 dB)
+2026-12-02T12:01:48.052577+08:00 training B2
+B2: training updates 1–20000
+2026-12-02T12:08:20.102228+08:00 development evaluation B2
+B2 dev: best 20000 (33.5023 dB), last 20000 (33.5023 dB)
+2026-12-02T12:08:28.245413+08:00 training B3
+B3: training updates 1–20000
+2026-12-02T12:14:41.534690+08:00 development evaluation B3
+B3 dev: best 20000 (33.5147 dB), last 20000 (33.5147 dB)
+2026-12-02T12:14:49.628851+08:00 development evaluation Bicubic
+2026-12-02T12:14:54.999863+08:00 completed 

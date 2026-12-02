@@ -1,0 +1,41 @@
+{
+  "variant": "B0",
+  "selection": "maximum mean of four group mean PSNR-Y; earliest step on ties",
+  "recipe_seed": 90801,
+  "best": {
+    "step": 20000,
+    "cases": 320,
+    "macro_psnr_y": 33.46119374490901,
+    "psnr_y_by_group": {
+      "clean": 36.3277758044718,
+      "blur": 34.329126689486124,
+      "jpeg": 31.962645968381903,
+      "mixed": 31.225226517296207
+    },
+    "macro_ssim_y": 0.8667925812457433,
+    "ssim_y_by_group": {
+      "clean": 0.9303502427589727,
+      "blur": 0.8916263229803604,
+      "jpeg": 0.8353141537060561,
+      "mixed": 0.8098796055375839
+    }
+  },
+  "last": {
+    "step": 20000,
+    "cases": 320,
+    "macro_psnr_y": 33.46119374490901,
+    "psnr_y_by_group": {
+      "clean": 36.3277758044718,
+      "blur": 34.329126689486124,
+      "jpeg": 31.962645968381903,
+      "mixed": 31.225226517296207
+    },
+    "macro_ssim_y": 0.8667925812457433,
+    "ssim_y_by_group": {
+      "clean": 0.9303502427589727,
+      "blur": 0.8916263229803604,
+      "jpeg": 0.8353141537060561,
+      "mixed": 0.8098796055375839
+    }
+  }
+}

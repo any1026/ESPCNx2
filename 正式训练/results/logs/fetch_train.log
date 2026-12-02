@@ -1,0 +1,32 @@
+train: 800 originals, 3367.0 MiB in 106 ranges
+train: 1/106 ranges, 32.0 MiB
+train: 5/106 ranges, 160.0 MiB
+train: 10/106 ranges, 320.0 MiB
+Retrying train.zip bytes 268435599-301990030: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '268435599-301990030', '--dump-header', 'data/train-pieces/268435599-301990030.headers', '--output', 'data/train-pieces/268435599-301990030.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 15/106 ranges, 480.0 MiB
+train: 20/106 ranges, 640.0 MiB
+train: 25/106 ranges, 800.0 MiB
+train: 30/106 ranges, 960.0 MiB
+train: 35/106 ranges, 1120.0 MiB
+Retrying train.zip bytes 67109007-100663438: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '67109007-100663438', '--dump-header', 'data/train-pieces/67109007-100663438.headers', '--output', 'data/train-pieces/67109007-100663438.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 40/106 ranges, 1280.0 MiB
+train: 45/106 ranges, 1440.0 MiB
+train: 50/106 ranges, 1600.0 MiB
+train: 55/106 ranges, 1760.0 MiB
+train: 60/106 ranges, 1920.0 MiB
+train: 65/106 ranges, 2080.0 MiB
+Retrying train.zip bytes 143-33554574: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '143-33554574', '--dump-header', 'data/train-pieces/143-33554574.headers', '--output', 'data/train-pieces/143-33554574.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 70/106 ranges, 2240.0 MiB
+Retrying train.zip bytes 2113929359-2147483790: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '2113929359-2147483790', '--dump-header', 'data/train-pieces/2113929359-2147483790.headers', '--output', 'data/train-pieces/2113929359-2147483790.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 75/106 ranges, 2400.0 MiB
+train: 80/106 ranges, 2560.0 MiB
+train: 85/106 ranges, 2720.0 MiB
+Retrying train.zip bytes 1811939471-1845493902: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '1811939471-1845493902', '--dump-header', 'data/train-pieces/1811939471-1845493902.headers', '--output', 'data/train-pieces/1811939471-1845493902.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 90/106 ranges, 2880.0 MiB
+train: 95/106 ranges, 3040.0 MiB
+train: 100/106 ranges, 3175.0 MiB
+Retrying train.zip bytes 2080374927-2113929358: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '2080374927-2113929358', '--dump-header', 'data/train-pieces/2080374927-2113929358.headers', '--output', 'data/train-pieces/2080374927-2113929358.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+Retrying train.zip bytes 3355443343-3388997774: Command '['curl', '-fsSL', '--connect-timeout', '12', '--max-time', '100', '--range', '3355443343-3388997774', '--dump-header', 'data/train-pieces/3355443343-3388997774.headers', '--output', 'data/train-pieces/3355443343-3388997774.part', 'https://www.modelscope.cn/api/v1/datasets/modelscope/DIV2K/repo?Revision=master&FilePath=train.zip']' returned non-zero exit status 28.
+train: 105/106 ranges, 3335.0 MiB
+train: 106/106 ranges, 3367.0 MiB
+train: SHA-256 verified for all 800 originals

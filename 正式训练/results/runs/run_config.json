@@ -1,0 +1,32 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "vram_mib": 32111,
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "pillow": "11.3.0",
+  "numpy": "2.3.2",
+  "schedule_steps": 20000,
+  "dev_interval": 1000,
+  "seed": 100,
+  "batch_size": 16,
+  "training_sources": 800,
+  "development_sources": 20,
+  "train_manifest_sha256": "d6c3f5b29c8934359c6ecbd2e47ba09737a25347610f352d3da0df8603087993",
+  "dev_manifest_sha256": "7b330cb9b213d18d412a2056d1beebbcaf741af2dc9071cba821299ac595f7f2",
+  "code_sha256": {
+    "baseline_common.py": "621ba376e6712ce0fe59ad733d3c59cdf8940b92f664a4b9c8936f82baa8a232",
+    "dev_manifest.json": "7b330cb9b213d18d412a2056d1beebbcaf741af2dc9071cba821299ac595f7f2",
+    "evaluate_samples.py": "1695f709ddd471b4b9ab404654a9f786834cdb8d0ec607bb2ad35008f979b91b",
+    "fetch_data.py": "290f7d829b9d277617c08a514a1823b0e41466158701e1a128a1c7a00c395e59",
+    "formal_dev.py": "f44946cb900b69cb9b0896f6df246d03e7b29110d73932da052596ede29baef2",
+    "paired_data.py": "bcce6b9840308a33f5c7983dabef8c5c92a79cd2d2607e64dbe62e826104a645",
+    "run_baselines.py": "6b65e3864c608439ab4cc8d023d6f964543391de8a43d383d918cde90b0d7877",
+    "train_fingerprints.json": "d6c3f5b29c8934359c6ecbd2e47ba09737a25347610f352d3da0df8603087993",
+    "train_matrix.py": "b56a0456765ca4a2a016a75798aa7a9f4455e08e6329628107583a9df46f0d4c",
+    "vendor/condition.py": "c0cfb306d9bb24d154061d77b94d01edee9fa66738a26ffdc15e7df5fe43cc47",
+    "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+    "vendor/variants.json": "4fd09d73c05b371648dab73bff4cc61281a37f422d0a276df9962d76f753b31a"
+  }
+}
