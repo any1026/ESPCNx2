@@ -1,5 +1,7 @@
 # ESPCN ×2 · 01C 条件模块交付
 
+后续 JPEG 接缝前处理的五组对照、完整验证结果及使用建议见 [前处理 README](prefilter/README.md)。
+
 本次交付包含 `ConditionBlock`、接入 A 基座的 `forward_espcn`、B2/B3 配置，以及 CPU 冒烟脚本和 [实测记录](01c_smoke.json)。测试覆盖随机张量和 A/B 两人的启动材料。
 
 ## B2/B3 接口及参数
