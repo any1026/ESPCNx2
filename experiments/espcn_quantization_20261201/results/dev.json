@@ -1,0 +1,24 @@
+{
+  "split": "dev",
+  "rows": 480,
+  "sources": 20,
+  "weights": {
+    "100": "8f355c4b795f92562c50485e80cf3f4dbc73a4cb9365b9c31cea3dc1c6876460",
+    "101": "f09affcb693cadb7439abc1102b1109cb6983a37655ac42b6e1ad9c033d0b4ca",
+    "102": "50f896e886b090e2a2f173058139fb426900aa826bd6df7aec6441c353a3fd62"
+  },
+  "dev_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+  "cache_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+  "code": "d818d91a27482893e3cef121ac37cf93d8f524eb38624341bd42a12a34ff49f6",
+  "settings": {
+    "band": 1.0,
+    "center": 0.25
+  },
+  "ridge": 0.02,
+  "bin_slack": 0.5,
+  "perfect_psnr": 120.0,
+  "seconds": 1.1,
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "pillow": "11.3.0",
+  "torch": "2.8.0+cu128"
+}

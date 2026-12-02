@@ -1,0 +1,79 @@
+{
+  "step": 8,
+  "params_inference": 63636,
+  "params_training": 63668,
+  "config": {
+    "variant": "split_aux",
+    "seed": 100,
+    "steps": 8,
+    "batch": 16,
+    "dev_every": 8,
+    "mid_weight": 0.25,
+    "recipe": {
+      "sigma": [
+        0.4,
+        1.2
+      ],
+      "jpeg_q": [
+        45,
+        85
+      ],
+      "subsampling": 2
+    },
+    "train_sha256": "47fcd042fd98e0220361dd7b90b132336aa12d396d3c2ea4c5455bbb0c38a75f",
+    "dev_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+    "train_images": 64,
+    "dev_images": 20,
+    "train_crops_per_image": 32,
+    "dev_crops_per_image": 4,
+    "complete_train_split": false,
+    "upstream": "6f616144dffdc9cdee82d4690c9885070ea4e2e3",
+    "pillow": "12.0.0",
+    "pytorch": "2.12.0+cu126",
+    "code": {
+      "train_split.py": "4ddd16d20caa3f1be3396ec1c00a9f336b4a88a2a4468b8c38acd5702dc8dba2",
+      "paired_data.py": "5d0d7d5030bb475516ffaeb975f3744cf2f87830ef3be91e78548ebfb071e524",
+      "split_model.py": "bd6f8c4781c481ebc656a8f8da73d7d8812d9275b6fc066caca42f7c47c8581f",
+      "baseline_common.py": "621ba376e6712ce0fe59ad733d3c59cdf8940b92f664a4b9c8936f82baa8a232",
+      "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c"
+    },
+    "device": "cpu"
+  },
+  "history": [
+    {
+      "step": 8,
+      "train_l1": 0.23821143992245197,
+      "train_mid_l1": 0.012260282004717737,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 18.597587726743924,
+            "ssim_y": 0.16885646828394874
+          },
+          "blur": {
+            "psnr_y": 18.70015196447087,
+            "ssim_y": 0.18780283220719957
+          },
+          "jpeg": {
+            "psnr_y": 18.645937775173,
+            "ssim_y": 0.17891450564436137,
+            "lr_input_error": 0.01304425818962045,
+            "lr_midpoint_error": 0.0130772235308541
+          },
+          "mixed": {
+            "psnr_y": 18.641600483266302,
+            "ssim_y": 0.19686980795197292,
+            "lr_input_error": 0.010246523667592555,
+            "lr_midpoint_error": 0.010269723260717002
+          }
+        },
+        "mean_group_psnr_y": 18.646319487413525
+      },
+      "best_step": 8,
+      "route_signature": "eb4783af9db4b65582501eea17be37a87300319c1b01fd93df3dccb1c5184b7a"
+    }
+  ],
+  "wall_this_invocation_s": 17.81323110000085
+}

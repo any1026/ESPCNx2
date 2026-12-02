@@ -1,0 +1,32 @@
+{
+  "images": 80,
+  "crops_per_image": 4,
+  "groups": {
+    "clean": {
+      "psnr_y": 34.72286130014147,
+      "ssim_y": 0.8953396045223784
+    },
+    "blur": {
+      "psnr_y": 33.95131488329636,
+      "ssim_y": 0.8748077463367612
+    },
+    "jpeg": {
+      "psnr_y": 32.06981105421298,
+      "ssim_y": 0.8228959982407263
+    },
+    "mixed": {
+      "psnr_y": 31.661644103840263,
+      "ssim_y": 0.8047832290781981
+    }
+  },
+  "mean_group_psnr_y": 33.10140783537277,
+  "split": "test",
+  "variant": "split_aux",
+  "step": 2000,
+  "seed": 100,
+  "disabled": "jpeg",
+  "checkpoint_sha256": "ebc35f920cf40bac0dd1fdecaa4cfcac5b8ad5dc2b3f7670022ca2f4d763119b",
+  "contexts_sha256": "e404288e029e79a7b457d3fd25699edfab24852d9d6aea54e40152110e664833",
+  "parameters_inference": 63636,
+  "complete_split": true
+}

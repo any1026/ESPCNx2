@@ -1,0 +1,230 @@
+{
+  "step": 2000,
+  "params_inference": 68532,
+  "params_training": 68550,
+  "config": {
+    "variant": "split",
+    "seed": 100,
+    "steps": 2000,
+    "batch": 16,
+    "dev_every": 500,
+    "correction_weight": 0.5,
+    "recipe": {
+      "sigma": [
+        0.4,
+        1.2
+      ],
+      "jpeg_q": [
+        45,
+        85
+      ],
+      "subsampling": 2
+    },
+    "train_sha256": "47fcd042fd98e0220361dd7b90b132336aa12d396d3c2ea4c5455bbb0c38a75f",
+    "dev_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+    "train_images": 64,
+    "dev_images": 20,
+    "train_crops_per_image": 32,
+    "dev_crops_per_image": 4,
+    "complete_train_split": false,
+    "upstream": "6f616144dffdc9cdee82d4690c9885070ea4e2e3",
+    "pillow": "12.0.0",
+    "pytorch": "2.12.0+cu126",
+    "code": {
+      "train_condition.py": "c02dea729a121bef0f013f612af62eb80628b98734a3b2793024a4fbd5dac27a",
+      "paired_data.py": "5d0d7d5030bb475516ffaeb975f3744cf2f87830ef3be91e78548ebfb071e524",
+      "condition_model.py": "e83ac67da0d0f44bdffa5a57a73f8e25e71a6c1a982ff7bd90622a704f9f9d14",
+      "baseline_common.py": "621ba376e6712ce0fe59ad733d3c59cdf8940b92f664a4b9c8936f82baa8a232",
+      "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+      "vendor/condition.py": "c0cfb306d9bb24d154061d77b94d01edee9fa66738a26ffdc15e7df5fe43cc47"
+    },
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "history": [
+    {
+      "step": 500,
+      "train_l1": 0.03898750514537096,
+      "train_auxiliary_loss": 0.008869495006278157,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 31.915887369334413,
+            "ssim_y": 0.8753154491855561,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.0032035480471677147,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0015068835346028209
+          },
+          "blur": {
+            "psnr_y": 31.2875073287603,
+            "ssim_y": 0.8504295404901002,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.008261433364532422,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0013088626092212508
+          },
+          "jpeg": {
+            "psnr_y": 30.394768309861526,
+            "ssim_y": 0.8186716567913888,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.003158039662230294,
+            "jpeg_mae_zero": 0.013044258288573474,
+            "jpeg_mae_prediction": 0.01314114932611119
+          },
+          "mixed": {
+            "psnr_y": 29.969205544294475,
+            "ssim_y": 0.7979309534356297,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.00837622709805146,
+            "jpeg_mae_zero": 0.010246523735986557,
+            "jpeg_mae_prediction": 0.010377686211722904
+          }
+        },
+        "mean_group_psnr_y": 30.891842138062678
+      },
+      "best_step": 500,
+      "route_signature": "65b82c18a6fcca704f70eaa804a0b3464546b09e933405551a2e3ea394a8ff50"
+    },
+    {
+      "step": 1000,
+      "train_l1": 0.024589822344481944,
+      "train_auxiliary_loss": 0.005878757098224014,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 33.214946468750696,
+            "ssim_y": 0.8980616798531619,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.002101216841401765,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0010710927002946847
+          },
+          "blur": {
+            "psnr_y": 32.229170568370236,
+            "ssim_y": 0.8669089347254265,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.007849473504029448,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0009280005926484592
+          },
+          "jpeg": {
+            "psnr_y": 31.152559629035952,
+            "ssim_y": 0.8317132935082819,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.002063477052433882,
+            "jpeg_mae_zero": 0.013044258288573474,
+            "jpeg_mae_prediction": 0.013087995667592622
+          },
+          "mixed": {
+            "psnr_y": 30.5616339623104,
+            "ssim_y": 0.8079363316211616,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.00795202038352727,
+            "jpeg_mae_zero": 0.010246523735986557,
+            "jpeg_mae_prediction": 0.010316563307424077
+          }
+        },
+        "mean_group_psnr_y": 31.789577657116823
+      },
+      "best_step": 1000,
+      "route_signature": "4fc8fed6e11c331ed35a3c96febe97ecc83ca432316f3e25c350bd8e52aad60d"
+    },
+    {
+      "step": 1500,
+      "train_l1": 0.022697776672430336,
+      "train_auxiliary_loss": 0.005348439505556598,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 34.34104015969558,
+            "ssim_y": 0.9062564170239255,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.0016502153670444387,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0006485738478659187
+          },
+          "blur": {
+            "psnr_y": 33.2928465410671,
+            "ssim_y": 0.8759715891151454,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.007785604881792097,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0005015196485146589
+          },
+          "jpeg": {
+            "psnr_y": 31.664654894449637,
+            "ssim_y": 0.8339334106136864,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.0016105770417198073,
+            "jpeg_mae_zero": 0.013044258288573474,
+            "jpeg_mae_prediction": 0.013012330103083513
+          },
+          "mixed": {
+            "psnr_y": 31.105440905217765,
+            "ssim_y": 0.8112471543657528,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.00787191063973296,
+            "jpeg_mae_zero": 0.010246523735986557,
+            "jpeg_mae_prediction": 0.01023651237192098
+          }
+        },
+        "mean_group_psnr_y": 32.60099562510752
+      },
+      "best_step": 1500,
+      "route_signature": "dcb532497b9e2183427622869c496a1aced2a770fd39eda9f68f95894351c0ea"
+    },
+    {
+      "step": 2000,
+      "train_l1": 0.021777815981768072,
+      "train_auxiliary_loss": 0.005153055934468284,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 34.660019569871835,
+            "ssim_y": 0.9071057546467257,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.0013793881716992473,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0006183139633321843
+          },
+          "blur": {
+            "psnr_y": 33.55950891053833,
+            "ssim_y": 0.8763760852688031,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.007651324623839173,
+            "jpeg_mae_zero": 0.0,
+            "jpeg_mae_prediction": 0.0004759285673571867
+          },
+          "jpeg": {
+            "psnr_y": 31.796278844201844,
+            "ssim_y": 0.834355478753708,
+            "blur_mae_zero": 0.0,
+            "blur_mae_prediction": 0.0013364030748562073,
+            "jpeg_mae_zero": 0.013044258288573474,
+            "jpeg_mae_prediction": 0.013010617754480336
+          },
+          "mixed": {
+            "psnr_y": 31.22680742962778,
+            "ssim_y": 0.8115659179853386,
+            "blur_mae_zero": 0.007759267860487284,
+            "blur_mae_prediction": 0.007728978416707832,
+            "jpeg_mae_zero": 0.010246523735986557,
+            "jpeg_mae_prediction": 0.010233458723814693
+          }
+        },
+        "mean_group_psnr_y": 32.810653688559945
+      },
+      "best_step": 2000,
+      "route_signature": "7b84bc8aadb7d83cabe2d20bbcf1a2cb9886e0cf696623d3cad147fd74984324"
+    }
+  ],
+  "wall_this_invocation_s": 28.576255399995716
+}

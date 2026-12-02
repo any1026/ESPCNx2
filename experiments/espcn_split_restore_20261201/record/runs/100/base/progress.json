@@ -1,0 +1,165 @@
+{
+  "step": 2000,
+  "params_inference": 58212,
+  "params_training": 58212,
+  "config": {
+    "variant": "base",
+    "seed": 100,
+    "steps": 2000,
+    "batch": 16,
+    "dev_every": 500,
+    "mid_weight": 0.25,
+    "recipe": {
+      "sigma": [
+        0.4,
+        1.2
+      ],
+      "jpeg_q": [
+        45,
+        85
+      ],
+      "subsampling": 2
+    },
+    "train_sha256": "2e3db84b0547e0ea165d2742af3f9e8e07380164b632884886d9b91d051ed91a",
+    "dev_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+    "train_images": 800,
+    "dev_images": 20,
+    "train_crops_per_image": 12,
+    "dev_crops_per_image": 4,
+    "complete_train_split": true,
+    "upstream": "6f616144dffdc9cdee82d4690c9885070ea4e2e3",
+    "pillow": "11.3.0",
+    "pytorch": "2.8.0+cu128",
+    "code": {
+      "train_split.py": "4ddd16d20caa3f1be3396ec1c00a9f336b4a88a2a4468b8c38acd5702dc8dba2",
+      "paired_data.py": "5d0d7d5030bb475516ffaeb975f3744cf2f87830ef3be91e78548ebfb071e524",
+      "split_model.py": "bd6f8c4781c481ebc656a8f8da73d7d8812d9275b6fc066caca42f7c47c8581f",
+      "baseline_common.py": "621ba376e6712ce0fe59ad733d3c59cdf8940b92f664a4b9c8936f82baa8a232",
+      "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c"
+    },
+    "device": "NVIDIA GeForce RTX 4090 D"
+  },
+  "history": [
+    {
+      "step": 500,
+      "train_l1": 0.03994817582145333,
+      "train_mid_l1": 0.0,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 32.34308802980455,
+            "ssim_y": 0.8621745239457999
+          },
+          "blur": {
+            "psnr_y": 31.471290153415865,
+            "ssim_y": 0.8320216787052348
+          },
+          "jpeg": {
+            "psnr_y": 30.613437973086263,
+            "ssim_y": 0.8008022642987764
+          },
+          "mixed": {
+            "psnr_y": 30.05038025651224,
+            "ssim_y": 0.7764820492869359
+          }
+        },
+        "mean_group_psnr_y": 31.11954910320473
+      },
+      "best_step": 500,
+      "route_signature": "b50891fdfc8d802022c934191212c38e6e74f53dc7e21bb3a8d3ace37ded951a"
+    },
+    {
+      "step": 1000,
+      "train_l1": 0.025816697807982562,
+      "train_mid_l1": 0.0,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 33.96358812032143,
+            "ssim_y": 0.9019792075448922
+          },
+          "blur": {
+            "psnr_y": 32.931584044790974,
+            "ssim_y": 0.8713247008202111
+          },
+          "jpeg": {
+            "psnr_y": 31.482718217940242,
+            "ssim_y": 0.8296907014623751
+          },
+          "mixed": {
+            "psnr_y": 30.921707078701925,
+            "ssim_y": 0.8067637897892205
+          }
+        },
+        "mean_group_psnr_y": 32.32489936543864
+      },
+      "best_step": 1000,
+      "route_signature": "a6329ed66ba272ae8d93317f23b51928d3a659af96e5fb733bab2145f202c775"
+    },
+    {
+      "step": 1500,
+      "train_l1": 0.023444138224236667,
+      "train_mid_l1": 0.0,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 34.43708105836798,
+            "ssim_y": 0.9071737071943557
+          },
+          "blur": {
+            "psnr_y": 33.44171219348843,
+            "ssim_y": 0.8777672208197274
+          },
+          "jpeg": {
+            "psnr_y": 31.60449518736003,
+            "ssim_y": 0.8302737336907161
+          },
+          "mixed": {
+            "psnr_y": 31.10657933576503,
+            "ssim_y": 0.8087455786179285
+          }
+        },
+        "mean_group_psnr_y": 32.647466943745364
+      },
+      "best_step": 1500,
+      "route_signature": "36f26ddcc47483742f256564991e47715081c15043ed01f60b1d4e3394697f65"
+    },
+    {
+      "step": 2000,
+      "train_l1": 0.022626935579814017,
+      "train_mid_l1": 0.0,
+      "dev": {
+        "images": 20,
+        "crops_per_image": 4,
+        "groups": {
+          "clean": {
+            "psnr_y": 34.67309934432727,
+            "ssim_y": 0.9084473200907457
+          },
+          "blur": {
+            "psnr_y": 33.58400210183934,
+            "ssim_y": 0.8778744241597257
+          },
+          "jpeg": {
+            "psnr_y": 31.72220646166327,
+            "ssim_y": 0.831850691099664
+          },
+          "mixed": {
+            "psnr_y": 31.18134896043364,
+            "ssim_y": 0.8095347376200948
+          }
+        },
+        "mean_group_psnr_y": 32.79016421706588
+      },
+      "best_step": 2000,
+      "route_signature": "ad169b07eee2b2a131bbb8320bf524b17b9a015d42dd7bda43e7d3eadeb00c11"
+    }
+  ],
+  "wall_this_invocation_s": 21.881411641836166
+}

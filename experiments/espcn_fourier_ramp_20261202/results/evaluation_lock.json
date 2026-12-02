@@ -1,0 +1,17 @@
+{
+  "primary": "ramp_vs_f040",
+  "fingerprints": {
+    "100": {
+      "weights.pt": "d72c8960ec7f9dddae8f22b7327f7a77b7f1dce4bc5acdce29c99614760f09d7",
+      "dev.csv": "8eb890f689f803bed438cffe643aa65a05d7fb121cfa2bde17d2fb9bbfeae42c"
+    },
+    "101": {
+      "weights.pt": "0ddcc0c55239b80bdb9a68fbe20f2dc34098169afdd5a513719fb929630cd729",
+      "dev.csv": "c06cd76d02df0ed25dc2a54517175aa4fa83ba8356124e4a220e43bef0e686eb"
+    },
+    "102": {
+      "weights.pt": "9947df0bc6b21413149b71b65f3098cc6ed47d3a9127765f591618eb7c7592f8",
+      "dev.csv": "7d008eaef821fbae3197507fae3061edc24fc316c00c974c6d88a32cf716a767"
+    }
+  }
+}

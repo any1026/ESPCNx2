@@ -1,0 +1,40 @@
+{
+  "selected": "f055",
+  "candidates": {
+    "f025": {
+      "psnr_y": 0.005274341335785889,
+      "f040_rmse": -1.0119530149192239e-05,
+      "edge_mae": -4.8374390070528986e-05,
+      "grid_pct": -0.19277324677737287,
+      "eligible": true
+    },
+    "f040": {
+      "psnr_y": 0.007439738585088247,
+      "f040_rmse": -1.5306714340113102e-05,
+      "edge_mae": -7.120970790027089e-05,
+      "grid_pct": -0.23471261492745105,
+      "eligible": true
+    },
+    "f055": {
+      "psnr_y": 0.008085214512990586,
+      "f040_rmse": -1.5832351346034555e-05,
+      "edge_mae": -4.873842729816331e-05,
+      "grid_pct": -0.2597027253328327,
+      "eligible": true
+    }
+  },
+  "fingerprints": {
+    "100": {
+      "weights.pt": "836a560ab4183d5bb74b3cadee63620e20187cefb2665a8bc07db750112f04b3",
+      "dev.csv": "1d41a186bb759a9b0ac7836ec7ffbc44923d1897aaba87786854fb4ee71efe7b"
+    },
+    "101": {
+      "weights.pt": "aa58de09821aedf3a8658ec61c0466d0053f0bc1fbdf8fc8493a2103668f0194",
+      "dev.csv": "cf054b32ccc33354c2640370e90c26a7817a7ec1bc3f157c71af93259c1411b8"
+    },
+    "102": {
+      "weights.pt": "b47ba942ff48e1c55078ac55be8455b3cf97a0d6f450efd7ca78d9dd3458cbe1",
+      "dev.csv": "4c6218dbb072533113988b77818fdf53e5d484ee316a4c345d748955a2b8e1ed"
+    }
+  }
+}

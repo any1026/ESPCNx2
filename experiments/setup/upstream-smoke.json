@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "upstream_commit": "6f616144dffdc9cdee82d4690c9885070ea4e2e3",
+  "torch": "2.5.1+cu121",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "parameters": 58212,
+  "steps": 24,
+  "input": [
+    4,
+    1,
+    48,
+    48
+  ],
+  "output": [
+    4,
+    1,
+    96,
+    96
+  ],
+  "mse_first": 0.9034651517868042,
+  "mse_last": 0.022198891267180443,
+  "median_step_ms": 1.2,
+  "state_dict_reloads_identically": true,
+  "scope": "A single fixed BSD300 training batch. This is a smoke test, not a quality benchmark."
+}

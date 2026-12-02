@@ -1,0 +1,7 @@
+case_id,group,reference_id,prediction_id,reference,prediction,input_kind
+identical,check,pattern,pattern,pattern.png,pattern.png,hr
+one_pixel,check,pattern,pattern,pattern.png,one_pixel.png,hr
+wrong_id,check,pattern,other,pattern.png,pattern.png,hr
+wrong_size,check,pattern,pattern,pattern.png,photo01_clean_lr.png,hr
+bicubic_clean,clean,photo01,photo01,photo01_hr.png,photo01_clean_lr.png,lr
+bicubic_mixed,mixed,photo01,photo01,photo01_hr.png,photo01_mixed_lr.png,lr
