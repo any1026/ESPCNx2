@@ -13,6 +13,7 @@
 | JPEG 量化约束与接缝 | [实验报告](espcn_quantization_20261201/实验报告.md) · [接缝前处理](espcn_quantization_20261201/seam_filter.py) | DIV2K、BSDS500 裁块和整图，量化、模糊估计、接缝、计时 |
 | 傅里叶截止点 | [方案](espcn_fourier_training_20261202/protocol.md) · [复算](espcn_fourier_training_20261202/results/verified_summary.json) | 纯 L1 与 0.25、0.40、0.55，开发选档与留出对照 |
 | 渐进频率加权 | [方案](espcn_fourier_ramp_20261202/protocol.md) · [复算](espcn_fourier_ramp_20261202/results/verified_summary.json) | 同中心窄过渡与宽斜率，DIV2K 和 BSDS500 外部验证 |
+| 学习型 JPEG 校正与纯像素盲测 | [整图对照与结果](espcn_jpeg_correction_blind/) | GitHub 自适应前处理同口径比较、逐图盲测、路由记录与 Pareto 图 |
 
 ## 复算已有结果
 
