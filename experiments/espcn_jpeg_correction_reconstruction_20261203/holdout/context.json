@@ -1,0 +1,19 @@
+{
+  "backbone_sha256": "d5fd5840c45bc3c0c14b0853e671eb7aef52e4406adc8bc061a2b5bf1ac20d46",
+  "checkpoint_sha256": "f7cd9892687039515a18d696ab2a02344e1baaad75da4e72787d78d89cf0247f",
+  "selected_step": 5000,
+  "selected_dev_delta_db": 0.28241928629167745,
+  "manifest_sha256": "e451c1c3b0bc6b4da84467537f4864e875c537270f2b9ccd98f03d38210a6add",
+  "tile_lr": 256,
+  "code_sha256": {
+    "evaluate_whole.py": "501626a237ed8ed4fb1682029942048bcf64acfe42d3e3b106dae2c8863e2cb7",
+    "correction.py": "9272ff745daff71c401967ac1ec940943f6511919d450554a3bbf02c4a4a666a",
+    "data_pipeline.py": "93e413c39ef9c05ef20acbc91a86e67ab602f24c957308c584a2f9d0c51a48f5"
+  },
+  "operators_sha256": "6dea2ac4fc4848993a4b593f3bf0019dfb4a746a29415559107e720a1801dd4e",
+  "torch": "2.5.1+cu124",
+  "pillow": "11.0.0",
+  "device": "cuda",
+  "accelerator": "NVIDIA GeForce RTX 4080 SUPER",
+  "protocol": "DIV2K 0821-0900, whole images, rounded 8-bit Y, 2-pixel HR border"
+}

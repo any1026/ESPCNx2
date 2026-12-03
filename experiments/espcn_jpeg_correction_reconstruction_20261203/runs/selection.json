@@ -1,0 +1,21 @@
+{
+  "selection_rule": "highest mean paired PSNR-Y gain across four uncropped JPEG dev groups",
+  "selected": "jpeg_pairs_scaled_seed100",
+  "runs": {
+    "seed100": {
+      "step": 5000,
+      "score_db": -3.5156375377098925e-05,
+      "checkpoint_sha256": "25b33e383effab1e8855e4f2ff5ead942a0c55a87caf837ac8afc378b0457e34"
+    },
+    "jpeg_pairs_seed100": {
+      "step": 1000,
+      "score_db": 1.6429824461816622e-05,
+      "checkpoint_sha256": "dae916c0af71e8d4afb898d7edb0168c986063c0cf3937364fd8c6e38a0e05c2"
+    },
+    "jpeg_pairs_scaled_seed100": {
+      "step": 5000,
+      "score_db": 0.28241928629167745,
+      "checkpoint_sha256": "f7cd9892687039515a18d696ab2a02344e1baaad75da4e72787d78d89cf0247f"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "seed": 100,
+  "batch_size": 16,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "sr_weight": 0.25,
+  "edge_weight": 0.1,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_eps": 1e-08,
+  "max_grad_norm": 1.0,
+  "lr_target": "signed Y difference before minus after compression, including zero targets",
+  "edge_supervision": "JPEG samples only; HR contrast thresholds 16, 32, 64; weights 0,1,2,4",
+  "selection_metric": "unweighted mean of four group-wise learned_soft minus B1 PSNR-Y deltas",
+  "edge_start": 501,
+  "backbone_sha256": "d5fd5840c45bc3c0c14b0853e671eb7aef52e4406adc8bc061a2b5bf1ac20d46",
+  "train_contexts_sha256": "2e3db84b0547e0ea165d2742af3f9e8e07380164b632884886d9b91d051ed91a",
+  "dev_contexts_sha256": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+  "train_manifest_sha256": "a822cda961e2f543b1a8268f94bd511adc51565e5b681b935929e9ab7315bd49",
+  "dev_manifest_sha256": "989bd96baed7c36e64a52e4a5c4589c128234fe742e1b3b651e7c3c56b7d7f71",
+  "selection_groups": [
+    "jpeg_q45_85",
+    "jpeg_q25",
+    "mixed_q45_85",
+    "mixed_q25"
+  ],
+  "eval_every": 500,
+  "corrector_parameters": 10873
+}
