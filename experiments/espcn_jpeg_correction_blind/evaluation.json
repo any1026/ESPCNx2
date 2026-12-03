@@ -1,0 +1,49 @@
+{
+  "matched_full_image_comparison": {
+    "dataset_sha256": "5d3c3d91c52b5ba97e716a87c07007655dcd09af3d47422356c727473828ad72",
+    "published_results": "a14c24f99620e8846d9a8674f0cbde9de40bd329",
+    "published_prefilter": "e563cb43682e602e6e8bc150ce711c4625220be4",
+    "bsds500_subset": "val",
+    "whole_image": true,
+    "published_degradation_generator": true,
+    "reference_weights": {
+      "100": {
+        "b1_sha256": "c576dc0e0968d47b88ddbe0b89e597a9b29237fe32fad52344ff4378e0ee0868",
+        "learned_sha256": "595e95daa650fef0a862bf2c1bf8cdf385fd53757582d896b015f0f49060ef6c"
+      },
+      "101": {
+        "b1_sha256": "cb66caa37d5fb06a58b6c15157de8c3e79c8e3d5b395235d6b13b3b49a876dd5",
+        "learned_sha256": "11ca530cf635a15ca33b0ad4a90e14e6de867f5d7b82ea92f9c320bccef71359"
+      },
+      "102": {
+        "b1_sha256": "4291f30f377c854f3ab119a45e6355f1b197b7cca3a655139428ea2ce0b3ec51",
+        "learned_sha256": "bbcab74376d8318b5fb915d342a3178cc38f080503148b3b86735c78d5bc6131"
+      }
+    },
+    "learned_routing": "Supplied synthetic JPEG/non-JPEG provenance; no grid-phase input to the trained branch",
+    "slope_routing": "Pinned slope method; provided true grid phase on cropped input as in published benchmark",
+    "adaptive_routing": "Pinned adaptive method; estimates phase on JPEG-derived cropped pixels",
+    "pillow": "12.2.0",
+    "torch": "2.12.1+cu126",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "timing_scope": "Single-image prefilter and B1 execution; excludes decode and routing construction"
+  },
+  "pixel_only_blind_comparison": {
+    "data_sha256": "5d3c3d91c52b5ba97e716a87c07007655dcd09af3d47422356c727473828ad72",
+    "hidden_from_models": [
+      "whether JPEG was applied",
+      "actual block phase",
+      "quantization table",
+      "JPEG quality"
+    ],
+    "methods": {
+      "adaptive_pixels": "Published adaptive rule with metadata withheld, default quantization strength 0.5",
+      "learned_all": "Use full correction for every pixel-only input",
+      "learned_hard": "Use full correction when max of published x/y grid confidence >0",
+      "learned_soft": "Scale residual by max of published x/y grid confidence"
+    },
+    "calibration": "No thresholds fitted to the 100 validation images",
+    "torch": "2.12.1+cu126",
+    "cuda": "12.6"
+  }
+}
