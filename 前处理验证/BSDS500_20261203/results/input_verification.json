@@ -1,0 +1,29 @@
+{
+  "code_commit": "e563cb43682e602e6e8bc150ce711c4625220be4",
+  "code_sha256": {
+    ".gitattributes": "9f0ae08a5b8889620646873375d226e5723144a0024e0ea17be3b8f14a229afc",
+    "README.md": "000d4c8f0b7c2b28d07b36c066fed481d7397d5925b2bd20ffe32a19e0e97933",
+    "audit.py": "c4539218ee75bf9a5a3ff4cf0ef391a884356210d606272186fcaaab1568c933",
+    "evaluate.py": "6be61f43a327d0018cd807096fdf47f3d3008edb9a9d3bf30f11d33a416c682f",
+    "infer.py": "b0210477e641afcef4e689f7a36b026a9aad2a551e930979fc5aeb382f752757",
+    "operators.py": "6dea2ac4fc4848993a4b593f3bf0019dfb4a746a29415559107e720a1801dd4e",
+    "run_queue.sh": "ea30aebdc84cb5fd0fb451f593d90bbbbf740cdbf6ba1d1ed6e03a892eefe71a",
+    "smoke.py": "e99f73598b04d626167217ba528e7618f9724f1892c9fb7be6bb5b6dc12759af",
+    "vendor/PyTorch-Examples-LICENSE.txt": "7e5dc9b5cf276166c4a0678d33e53b14e3d7ef47eee9356ab786c4ba45414efd",
+    "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c"
+  },
+  "weights_sha256": {
+    "100": "8f355c4b795f92562c50485e80cf3f4dbc73a4cb9365b9c31cea3dc1c6876460",
+    "101": "f09affcb693cadb7439abc1102b1109cb6983a37655ac42b6e1ad9c033d0b4ca",
+    "102": "50f896e886b090e2a2f173058139fb426900aa826bd6df7aec6441c353a3fd62"
+  },
+  "dev_sha256": {
+    "0801.png": "ab5cf6a1cac2d1c2d0792dbd274fd2e53e42118ab6537771a825fd87aa28a60c",
+    "0802.png": "4ad6f3ca8bf740192042978121f05ec493ddbe5a3da5584eaf0d9699c25ee431",
+    "0803.png": "4b0148a9a1ff877ad9f76e65736a50cc36e10822b5d8ccd2abb2988ff4e1782b",
+    "0804.png": "16b5fdbe808b868bed0be32f235208a1716d44e271a37b79cbc77ab53d2f6bdb"
+  },
+  "bsds500_commit": "a04b7c6c3a9f0ace74bf205c72a43d32e1c72722",
+  "bsds500_validation_images_verified": 100,
+  "bsds500_archive_sha256": "5d3c3d91c52b5ba97e716a87c07007655dcd09af3d47422356c727473828ad72"
+}

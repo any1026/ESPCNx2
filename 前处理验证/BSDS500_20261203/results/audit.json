@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "dev_images": 4,
+  "dev_rows": 360,
+  "holdout_images": 100,
+  "holdout_split": "bsds500-val",
+  "holdout_sha256": "5d3c3d91c52b5ba97e716a87c07007655dcd09af3d47422356c727473828ad72",
+  "weights": {
+    "100": "8f355c4b795f92562c50485e80cf3f4dbc73a4cb9365b9c31cea3dc1c6876460",
+    "101": "f09affcb693cadb7439abc1102b1109cb6983a37655ac42b6e1ad9c033d0b4ca",
+    "102": "50f896e886b090e2a2f173058139fb426900aa826bd6df7aec6441c353a3fd62"
+  },
+  "code": {
+    "operators.py": "6dea2ac4fc4848993a4b593f3bf0019dfb4a746a29415559107e720a1801dd4e",
+    "infer.py": "b0210477e641afcef4e689f7a36b026a9aad2a551e930979fc5aeb382f752757",
+    "evaluate.py": "6be61f43a327d0018cd807096fdf47f3d3008edb9a9d3bf30f11d33a416c682f",
+    "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c"
+  },
+  "smoke_sha256": "3be6c18838b2accb457e22e7717045efc6321b0898a74470047377bd104431a5",
+  "dev_summary_sha256": "15d6e5f85569cf8d3e868de7d2f161e132190616b04654a253f68f78c5ccefcb",
+  "checks": [
+    "same weights and input across arms",
+    "aligned crop pairs",
+    "fixed-control true phase only, adaptive sees no crop offset",
+    "short-run coverage checked before external evaluation"
+  ]
+}

@@ -1,0 +1,25 @@
+2026-12-03T16:55:05+08:00 inputs
+2026-12-03T16:55:05+08:00 smoke
+PASS cuda: five methods, archived slope parity, phase scoring, JPEG gate, x2; 8f355c4b795f92562c50485e80cf3f4dbc73a4cb9365b9c31cea3dc1c6876460
+PASS cuda: five methods, archived slope parity, phase scoring, JPEG gate, x2; f09affcb693cadb7439abc1102b1109cb6983a37655ac42b6e1ad9c033d0b4ca
+PASS cuda: five methods, archived slope parity, phase scoring, JPEG gate, x2; 50f896e886b090e2a2f173058139fb426900aa826bd6df7aec6441c353a3fd62
+2026-12-03T16:55:15+08:00 short
+Paused after 2/4 images
+Complete: 4 images, 360 paired measurements
+short/records/0801.json: OK
+short/records/0802.json: OK
+2026-12-03T16:56:14+08:00 audit
+2026-12-03T16:56:17+08:00 full
+10/100 images
+20/100 images
+30/100 images
+40/100 images
+50/100 images
+60/100 images
+70/100 images
+80/100 images
+90/100 images
+100/100 images
+Complete: 100 images, 9000 paired measurements
+2026-12-03T16:57:53+08:00 acceptance
+PASS acceptance: 100 image checkpoints, 9000 paired measurements, audit fingerprints match
