@@ -1,0 +1,120 @@
+step=250 loss=0.0214292 lr_l1=0.0148100
+step=500 loss=0.0207615 lr_l1=0.0141910
+dev step=500 mean_jpeg_delta=+0.25172 dB best_step=500
+step=750 loss=0.0311096 lr_l1=0.0139680
+step=1000 loss=0.0309845 lr_l1=0.0139106
+dev step=1000 mean_jpeg_delta=+0.22964 dB best_step=500
+step=1250 loss=0.0307666 lr_l1=0.0137222
+step=1500 loss=0.0308490 lr_l1=0.0138007
+dev step=1500 mean_jpeg_delta=+0.24495 dB best_step=500
+step=1750 loss=0.0303897 lr_l1=0.0135339
+step=2000 loss=0.0311230 lr_l1=0.0139141
+dev step=2000 mean_jpeg_delta=+0.26233 dB best_step=2000
+step=2250 loss=0.0300347 lr_l1=0.0134657
+step=2500 loss=0.0308420 lr_l1=0.0137141
+dev step=2500 mean_jpeg_delta=+0.26148 dB best_step=2000
+step=2750 loss=0.0310062 lr_l1=0.0136660
+step=3000 loss=0.0307810 lr_l1=0.0137643
+dev step=3000 mean_jpeg_delta=+0.24482 dB best_step=2000
+step=3250 loss=0.0310979 lr_l1=0.0138687
+step=3500 loss=0.0308369 lr_l1=0.0138218
+dev step=3500 mean_jpeg_delta=+0.26464 dB best_step=3500
+step=3750 loss=0.0302870 lr_l1=0.0136346
+step=4000 loss=0.0302233 lr_l1=0.0135778
+dev step=4000 mean_jpeg_delta=+0.26883 dB best_step=4000
+step=4250 loss=0.0305458 lr_l1=0.0136380
+step=4500 loss=0.0300911 lr_l1=0.0134160
+dev step=4500 mean_jpeg_delta=+0.26500 dB best_step=4000
+step=4750 loss=0.0310664 lr_l1=0.0137574
+step=5000 loss=0.0303269 lr_l1=0.0135225
+dev step=5000 mean_jpeg_delta=+0.27676 dB best_step=5000
+step=5250 loss=0.0309039 lr_l1=0.0136200
+step=5500 loss=0.0308821 lr_l1=0.0137879
+dev step=5500 mean_jpeg_delta=+0.27866 dB best_step=5500
+step=5750 loss=0.0301257 lr_l1=0.0135319
+step=6000 loss=0.0303244 lr_l1=0.0136285
+dev step=6000 mean_jpeg_delta=+0.29075 dB best_step=6000
+step=6250 loss=0.0306053 lr_l1=0.0134462
+step=6500 loss=0.0308802 lr_l1=0.0138345
+dev step=6500 mean_jpeg_delta=+0.27475 dB best_step=6000
+step=6750 loss=0.0304505 lr_l1=0.0136244
+step=7000 loss=0.0307889 lr_l1=0.0134851
+dev step=7000 mean_jpeg_delta=+0.27576 dB best_step=6000
+step=7250 loss=0.0304981 lr_l1=0.0135268
+step=7500 loss=0.0305551 lr_l1=0.0136365
+dev step=7500 mean_jpeg_delta=+0.26014 dB best_step=6000
+step=7750 loss=0.0305678 lr_l1=0.0136424
+step=8000 loss=0.0309128 lr_l1=0.0138161
+dev step=8000 mean_jpeg_delta=+0.29551 dB best_step=8000
+step=8250 loss=0.0310525 lr_l1=0.0139219
+step=8500 loss=0.0314845 lr_l1=0.0139077
+dev step=8500 mean_jpeg_delta=+0.27808 dB best_step=8000
+step=8750 loss=0.0309443 lr_l1=0.0137325
+step=9000 loss=0.0311986 lr_l1=0.0138550
+dev step=9000 mean_jpeg_delta=+0.26529 dB best_step=8000
+step=9250 loss=0.0305930 lr_l1=0.0135458
+step=9500 loss=0.0301687 lr_l1=0.0134960
+dev step=9500 mean_jpeg_delta=+0.29875 dB best_step=9500
+step=9750 loss=0.0306114 lr_l1=0.0135405
+step=10000 loss=0.0303126 lr_l1=0.0133997
+dev step=10000 mean_jpeg_delta=+0.28255 dB best_step=9500
+step=10250 loss=0.0306651 lr_l1=0.0136438
+step=10500 loss=0.0310347 lr_l1=0.0136963
+dev step=10500 mean_jpeg_delta=+0.27756 dB best_step=9500
+step=10750 loss=0.0306741 lr_l1=0.0136284
+step=11000 loss=0.0304166 lr_l1=0.0135219
+dev step=11000 mean_jpeg_delta=+0.30311 dB best_step=11000
+step=11250 loss=0.0310105 lr_l1=0.0136576
+step=11500 loss=0.0314545 lr_l1=0.0138265
+dev step=11500 mean_jpeg_delta=+0.29666 dB best_step=11000
+step=11750 loss=0.0308213 lr_l1=0.0135776
+step=12000 loss=0.0305336 lr_l1=0.0135650
+dev step=12000 mean_jpeg_delta=+0.27923 dB best_step=11000
+step=12250 loss=0.0310764 lr_l1=0.0137342
+step=12500 loss=0.0302706 lr_l1=0.0135177
+dev step=12500 mean_jpeg_delta=+0.29240 dB best_step=11000
+step=12750 loss=0.0308419 lr_l1=0.0136067
+step=13000 loss=0.0305075 lr_l1=0.0136939
+dev step=13000 mean_jpeg_delta=+0.28227 dB best_step=11000
+step=13250 loss=0.0303549 lr_l1=0.0136522
+step=13500 loss=0.0305849 lr_l1=0.0136919
+dev step=13500 mean_jpeg_delta=+0.31387 dB best_step=13500
+step=13750 loss=0.0309117 lr_l1=0.0138023
+step=14000 loss=0.0303109 lr_l1=0.0134987
+dev step=14000 mean_jpeg_delta=+0.28121 dB best_step=13500
+step=14250 loss=0.0312443 lr_l1=0.0136105
+step=14500 loss=0.0301408 lr_l1=0.0134651
+dev step=14500 mean_jpeg_delta=+0.28816 dB best_step=13500
+step=14750 loss=0.0301816 lr_l1=0.0135188
+step=15000 loss=0.0310515 lr_l1=0.0137483
+dev step=15000 mean_jpeg_delta=+0.30200 dB best_step=13500
+step=15250 loss=0.0299364 lr_l1=0.0133793
+step=15500 loss=0.0305219 lr_l1=0.0134863
+dev step=15500 mean_jpeg_delta=+0.29485 dB best_step=13500
+step=15750 loss=0.0309758 lr_l1=0.0137902
+step=16000 loss=0.0309746 lr_l1=0.0138013
+dev step=16000 mean_jpeg_delta=+0.28666 dB best_step=13500
+step=16250 loss=0.0307001 lr_l1=0.0136080
+step=16500 loss=0.0304956 lr_l1=0.0134872
+dev step=16500 mean_jpeg_delta=+0.29221 dB best_step=13500
+step=16750 loss=0.0305201 lr_l1=0.0135569
+step=17000 loss=0.0308778 lr_l1=0.0136454
+dev step=17000 mean_jpeg_delta=+0.30104 dB best_step=13500
+step=17250 loss=0.0307161 lr_l1=0.0136256
+step=17500 loss=0.0301048 lr_l1=0.0134762
+dev step=17500 mean_jpeg_delta=+0.29842 dB best_step=13500
+step=17750 loss=0.0310541 lr_l1=0.0138843
+step=18000 loss=0.0305276 lr_l1=0.0134850
+dev step=18000 mean_jpeg_delta=+0.29110 dB best_step=13500
+step=18250 loss=0.0303266 lr_l1=0.0134052
+step=18500 loss=0.0305024 lr_l1=0.0135752
+dev step=18500 mean_jpeg_delta=+0.29493 dB best_step=13500
+step=18750 loss=0.0305729 lr_l1=0.0134932
+step=19000 loss=0.0302537 lr_l1=0.0133142
+dev step=19000 mean_jpeg_delta=+0.31005 dB best_step=13500
+step=19250 loss=0.0309799 lr_l1=0.0138781
+step=19500 loss=0.0306800 lr_l1=0.0136237
+dev step=19500 mean_jpeg_delta=+0.29535 dB best_step=13500
+step=19750 loss=0.0304180 lr_l1=0.0134593
+step=20000 loss=0.0306036 lr_l1=0.0136193
+dev step=20000 mean_jpeg_delta=+0.30627 dB best_step=13500

@@ -1,0 +1,51 @@
+{
+  "corrector_sha256": "f7cd9892687039515a18d696ab2a02344e1baaad75da4e72787d78d89cf0247f",
+  "corrector_step": 5000,
+  "corrector_training_backbone_sha256": "d5fd5840c45bc3c0c14b0853e671eb7aef52e4406adc8bc061a2b5bf1ac20d46",
+  "retrained": {
+    "B2": {
+      "sha256": "fe6f0df2d516d8f359b364629a399fbb4cf8f2ad90f2f17f699f40c7318ae804",
+      "best_step": 13500,
+      "final_step": 20000,
+      "best_score_db": 0.31386748835402933
+    },
+    "B3": {
+      "sha256": "69ff1081819a60e83bea6928a2bebe1605773d1b4ec33222faeb8aefdaa76f85",
+      "best_step": 13500,
+      "final_step": 20000,
+      "best_score_db": 0.32375799656349713
+    }
+  },
+  "train_manifest_sha256": "a822cda961e2f543b1a8268f94bd511adc51565e5b681b935929e9ab7315bd49",
+  "backbones": {
+    "B2": {
+      "sha256": "4b6c4e5e46004e86361aefeb3a2bdc65995b29909351cc4e772ce527a67bfb85",
+      "step": 20000,
+      "mode": "constant"
+    },
+    "B3": {
+      "sha256": "9becef4e15cf7f34996004999837c308ea2b6f755a52ecaa53080bf4f61dc865",
+      "step": 20000,
+      "mode": "predicted"
+    }
+  },
+  "manifest_sha256": "e451c1c3b0bc6b4da84467537f4864e875c537270f2b9ccd98f03d38210a6add",
+  "code_sha256": {
+    "evaluate_transfer.py": "05e29cda674777d7a4071d0cf40567496ee50c0c721457a07d5cbcece393b64d",
+    "evaluate_whole.py": "501626a237ed8ed4fb1682029942048bcf64acfe42d3e3b106dae2c8863e2cb7",
+    "correction.py": "9272ff745daff71c401967ac1ec940943f6511919d450554a3bbf02c4a4a666a",
+    "data_pipeline.py": "93e413c39ef9c05ef20acbc91a86e67ab602f24c957308c584a2f9d0c51a48f5",
+    "operators.py": "6dea2ac4fc4848993a4b593f3bf0019dfb4a746a29415559107e720a1801dd4e",
+    "baseline_common.py": "621ba376e6712ce0fe59ad733d3c59cdf8940b92f664a4b9c8936f82baa8a232",
+    "run_baselines.py": "6b65e3864c608439ab4cc8d023d6f964543391de8a43d383d918cde90b0d7877",
+    "vendor/condition.py": "c0cfb306d9bb24d154061d77b94d01edee9fa66738a26ffdc15e7df5fe43cc47",
+    "vendor/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+    "train.py": "9ecfb082c073f31ba2e1d54ba5f3437935d1bde465b29966eefba90b530fa1bc"
+  },
+  "corrector_tile_lr": 256,
+  "protocol": "DIV2K 0821-0900; full-image native B2/B3; 8-bit Y; 2-pixel HR border",
+  "torch": "2.5.1+cu124",
+  "pillow": "11.0.0",
+  "numpy": "2.1.3",
+  "accelerator": "NVIDIA GeForce RTX 4080 SUPER"
+}

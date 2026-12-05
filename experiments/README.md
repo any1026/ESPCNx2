@@ -14,7 +14,7 @@
 | 傅里叶截止点 | [方案](espcn_fourier_training_20261202/protocol.md) · [复算](espcn_fourier_training_20261202/results/verified_summary.json) | 纯 L1 与 0.25、0.40、0.55，开发选档与留出对照 |
 | 渐进频率加权 | [方案](espcn_fourier_ramp_20261202/protocol.md) · [复算](espcn_fourier_ramp_20261202/results/verified_summary.json) | 同中心窄过渡与宽斜率，DIV2K 和 BSDS500 外部验证 |
 | 学习型 JPEG 校正与纯像素盲测 | [整图对照与结果](espcn_jpeg_correction_blind/) | GitHub 自适应前处理同口径比较、逐图盲测、路由记录与 Pareto 图 |
-| 学习型 JPEG 校正器独立重建 | [重建方法与结果](espcn_jpeg_correction_reconstruction_20261203/) | 依据公开方法从零训练校正器，三组训练对照、检查点和 80 张 DIV2K 留出整图记录 |
+| 学习型 JPEG 校正器独立重建 | [B1 重建结果](espcn_jpeg_correction_reconstruction_20261203/) · [B2、B3 重训与迁移对照](espcn_jpeg_correction_reconstruction_20261203/b2_b3_retrain_20261204/) | 独立训练代码、检查点和同一批 80 张 DIV2K 留出整图记录 |
 
 ## 复算已有结果
 
