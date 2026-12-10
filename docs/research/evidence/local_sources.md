@@ -1,0 +1,938 @@
+# 本地实验来源与结果摘录
+
+以下为本地工作区原文件的定位和 SHA-256。代码文件保留位置与指纹，机器数据只摘录设置或必要的原表字段。公开对应材料见[证据索引](../10_references_and_evidence.md)。
+
+<a name="s-d86e7a2122dd"></a>
+
+### experiment.py
+
+_work/espcn_context_short/experiment.py · [实验 E10](../05_experiment_catalog.md#e10)
+
+SHA-256：83f95686e4002ab08d8d06a87e439bd25a84bcefb5ec579f77d86ce6ab437b21。
+
+<a name="s-c95517b5ddc9"></a>
+
+### configuration.json
+
+_work/espcn_context_short/results/configuration.json · [实验 E10](../05_experiment_catalog.md#e10)
+
+SHA-256：d4bf779300fcd2d93d7cd2f3189101b10f0650e7e5cba936dc4c1bc5ec37e562。
+
+<a name="s-1756b0155602"></a>
+
+### test_summary.json
+
+_work/espcn_context_short/results/test_summary.json · [实验 E10](../05_experiment_catalog.md#e10)
+
+SHA-256：fad000db92f49ad5989bdb1c4f27500a43f271c6253acc2bbcfc6f547f35828d。
+
+<a name="s-9c5f5f20d306"></a>
+
+### test_summary.json
+
+_work/espcn_context_short/quality_125_results/test_summary.json · [实验 E11](../05_experiment_catalog.md#e11)
+
+SHA-256：0e6fdb55626563f0c3bc20c66c7ceb598b1928505fa212671824163b77e9509a。
+
+<a name="s-ebe61c0af6d4"></a>
+
+### configuration.json
+
+_work/espcn_context_short/quality_results/configuration.json · [实验 E11](../05_experiment_catalog.md#e11)
+
+SHA-256：53343d7323470cd73c66e4300b54b183b25000c0a085488c53a68f6af4f93b9a。
+
+<a name="s-101aec0dcd55"></a>
+
+### test_summary.json
+
+_work/espcn_context_short/quality_results/test_summary.json · [实验 E11](../05_experiment_catalog.md#e11)
+
+SHA-256：c70e71cf1e86c7ed3cffe7a28021bf0dd6caf09c5f8ade0950190b0644ba1717。
+
+<a name="s-ec5b7ce7454f"></a>
+
+### train_quality.py
+
+_work/espcn_context_short/train_quality.py · [实验 E11](../05_experiment_catalog.md#e11)
+
+SHA-256：aa11408e3e9c7e4a4235913fbee5ab126e60879e2049ebb7809fd9d4cc25c155。
+
+<a name="s-21cd640fe9ae"></a>
+
+### test_aligned_summary.json
+
+_work/espcn_context_short/directional_results/test_aligned_summary.json · [实验 E12](../05_experiment_catalog.md#e12)
+
+SHA-256：ec50b1fda9ac7bfa30b93c39c1b480a1b60e8ed4ef4c4df347ddd8ac1b281be4。
+
+<a name="s-36ba8b3435f1"></a>
+
+### test_cropped_summary.json
+
+_work/espcn_context_short/directional_results/test_cropped_summary.json · [实验 E12](../05_experiment_catalog.md#e12)
+
+SHA-256：605fa83fea51b1cc6e65fa95db9d282749d16e298593d3b8476c36f1697ae0a4。
+
+<a name="s-afc2a2859ec0"></a>
+
+### train_directional.py
+
+_work/espcn_context_short/train_directional.py · [实验 E12](../05_experiment_catalog.md#e12)
+
+SHA-256：811d00f1e801ff9e7b9f6690693d7d20a3f65bcfcac7633544796108a21cf539。
+
+<a name="s-8afd5ac52574"></a>
+
+### test_aligned_summary.json
+
+_work/espcn_context_short/jpeg_supervised_stable_results/test_aligned_summary.json · [实验 E13](../05_experiment_catalog.md#e13)
+
+SHA-256：5bf6c93d19a49b62cdf74f5ef531a2389f80e6a46c59101160697a94273dee72。
+
+<a name="s-ae6d434250c4"></a>
+
+### train_jpeg_supervised.py
+
+_work/espcn_context_short/train_jpeg_supervised.py · [实验 E13](../05_experiment_catalog.md#e13)
+
+SHA-256：73d2e51286b34ef5e1b47f5c7d8015b0d1937712e89fd5262310c8f737958c58。
+
+<a name="s-f75076b83e1d"></a>
+
+### bsds500_test_cropped_summary.json
+
+_work/espcn_context_short/jpeg_binned_protection_results/bsds500_test_cropped_summary.json · [实验 E14](../05_experiment_catalog.md#e14)
+
+SHA-256：bbfe84659e076a13798aa6464dd13731ef83c04d5683e564545eea698a3d630e。
+
+<a name="s-bb0c1c32a232"></a>
+
+### configuration.json
+
+_work/espcn_context_short/jpeg_binned_protection_results/configuration.json · [实验 E14](../05_experiment_catalog.md#e14)
+
+SHA-256：7e3cb5d5f25ad38053afae64652b22fc1bb85c0f36100b12f7fd12d96d981800。
+
+```json
+{
+  "steps": 1000,
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "protection_weight": 0.02,
+  "hr_contrast_bins_8bit": {
+    "strong_seam_16_31": [
+      16,
+      32
+    ],
+    "strong_seam_32_63": [
+      32,
+      64
+    ],
+    "strong_seam_64_plus": [
+      64,
+      256
+    ]
+  },
+  "raw_weights": {
+    "binned_mild": [
+      0.85,
+      1.0,
+      1.5
+    ],
+    "binned_strong": [
+      0.55,
+      1.0,
+      2.2
+    ]
+  },
+  "lr_gradient_weight": 0.25
+}
+```
+
+<a name="s-8e1cba62e548"></a>
+
+### bsds500_test_cropped_summary.json
+
+_work/espcn_context_short/jpeg_lr_seam_protection_results/bsds500_test_cropped_summary.json · [实验 E14](../05_experiment_catalog.md#e14)
+
+SHA-256：858f84b7b17fc5af0f7050b0c684f439d429543f3005fca914a77ba2414ada9b。
+
+<a name="s-dae8fdb0f700"></a>
+
+### train_jpeg_binned_protection.py
+
+_work/espcn_context_short/train_jpeg_binned_protection.py · [实验 E14](../05_experiment_catalog.md#e14)
+
+SHA-256：9510952e6f0384d2e9fb644dcb99c7dd066a631bf2f35f472c42891357297103。
+
+<a name="s-a9ab9dbbb0f4"></a>
+
+### train_jpeg_seam_protection.py
+
+_work/espcn_context_short/train_jpeg_seam_protection.py · [实验 E14](../05_experiment_catalog.md#e14)
+
+SHA-256：9ee7aaf544832b41b8e2df2e3df56fa20167c1b7c5b9a349e2a4e4fc1256557a。
+
+<a name="s-1a5873c543d1"></a>
+
+### bsds500_val_fixed_summary.json
+
+_work/espcn_context_short/jpeg_feature_gate_results/bsds500_val_fixed_summary.json · [实验 E15](../05_experiment_catalog.md#e15)
+
+SHA-256：cb4bb6e09ed2de149b61db8f69fb8df4dada881baf23d31ab969f587efe4fc59。
+
+<a name="s-7384847a3a3a"></a>
+
+### bsds500_matched_teacher_summary.json
+
+_work/espcn_context_short/jpeg_gain_gate_matched_teacher/bsds500_matched_teacher_summary.json · [实验 E15](../05_experiment_catalog.md#e15)
+
+SHA-256：699a3b2b71a7b1071436af70afd9c9e565a767d657c4812b83cef303530238c0。
+
+<a name="s-f04d71e9d752"></a>
+
+### bsds500_test_cropped_summary.json
+
+_work/espcn_context_short/jpeg_gain_gate_results/bsds500_test_cropped_summary.json · [实验 E15](../05_experiment_catalog.md#e15)
+
+SHA-256：6738d37dac5b73b9a150185070952c2b1c9e3607a96b3b00991d3f532f94f98c。
+
+<a name="s-3fa4d827a529"></a>
+
+### train_jpeg_gain_gate.py
+
+_work/espcn_context_short/train_jpeg_gain_gate.py · [实验 E15](../05_experiment_catalog.md#e15)
+
+SHA-256：5b87a9fee72e7e0a8e2477806514fc2baf90b6c08095263213a5729fc8238968。
+
+<a name="s-6be596c74019"></a>
+
+### evaluate_jpeg_blind_comparison.py
+
+_work/espcn_context_short/evaluate_jpeg_blind_comparison.py · [实验 E16](../05_experiment_catalog.md#e16)
+
+SHA-256：9ac543c7a57950ba9d8cf660372f9eae2b773f9c13f566f111c04412b28496c7。
+
+<a name="s-a311aeb4a713"></a>
+
+### summary.json
+
+_work/espcn_context_short/jpeg_blind_unseen_bsds_20261207/summary.json · [实验 E16](../05_experiment_catalog.md#e16)
+
+SHA-256：690ae1de01553e93b3a246485a8f49a07eccd390716cd3b5459f041cbe1b100f。
+
+<a name="s-e3973a0fb270"></a>
+
+### clic_holdout.json
+
+_work/espcn_context_short/jpeg_clic_transfer_20261207/clic_holdout.json · [实验 E19](../05_experiment_catalog.md#e19)
+
+SHA-256：9dd4f5cc8fc0e1125b4f743ce016c0cf0f2e8d5ce31f90141ddccc35281b8e10。
+
+<a name="s-d4093256ec6c"></a>
+
+### kodak.json
+
+_work/espcn_context_short/jpeg_external_blind_20261207/kodak.json · [实验 E19](../05_experiment_catalog.md#e19)
+
+SHA-256：00d0de5cb696ae942c890cf82e677691b544c858cf9b3ce526dea3849591d214。
+
+<a name="s-743a7fef3c41"></a>
+
+### tecnick.json
+
+_work/espcn_context_short/jpeg_external_blind_20261207/tecnick.json · [实验 E19](../05_experiment_catalog.md#e19)
+
+SHA-256：f37dfe16d7f966deb85095fecbbdad45a3b72470bf421d6cf857d6fc9a7558aa。
+
+<a name="s-a3b59c531311"></a>
+
+### train_jpeg_clic_transfer.py
+
+_work/espcn_context_short/train_jpeg_clic_transfer.py · [实验 E19](../05_experiment_catalog.md#e19)
+
+SHA-256：df5231b67b79514b0adc0d31ad07565e9835651c23816265cd2ec1e9bd827388。
+
+<a name="s-a677e672c793"></a>
+
+### evaluate_jpeg_quality_sweep.py
+
+_work/espcn_context_short/evaluate_jpeg_quality_sweep.py · [实验 E20](../05_experiment_catalog.md#e20)
+
+SHA-256：e77875d5136e99cfa2f10a1cf3bfa9d38b59ed89e618228ef2490bb916d5bc6a。
+
+<a name="s-e88761f3eeb7"></a>
+
+### configuration.json
+
+_work/espcn_context_short/jpeg_quality_sweep_20261208/configuration.json · [实验 E20](../05_experiment_catalog.md#e20)
+
+SHA-256：3e5a4fa5aef1360d2bb74a1fa9021e856dfa35a81265090b2aa2b911a5af1a24。
+
+<a name="s-8c3fabac8322"></a>
+
+### jpeg_quality_summary.csv
+
+_work/espcn_context_short/jpeg_quality_sweep_20261208/jpeg_quality_summary.csv · [实验 E20](../05_experiment_catalog.md#e20)
+
+SHA-256：ab28060a1902709773290878cea4916c8c5cd51ea6728e4cfdef0569a6cf42de。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,quality,images,b1_psnr_y_db,blind_psnr_y_db,blind_gain_db,blind_ci95_low_db,blind_ci95_high_db,improved_images,worsened_images,active_images,mean_confidence,always_gain_db,b1_seam_mae,blind_seam_mae,blind_seam_error_reduction_pct
+blur_jpeg,10,100,23.707984021504718,23.944036655426036,0.23605263392130524,0.21725056171417226,0.2559780836105345,100,0,100,1.0,0.23605263392130524,0.04889080064371228,0.04273429025895894,12.592369737649445
+blur_jpeg,20,100,24.818315544128417,25.054887816111247,0.23657227198282876,0.21199804004033396,0.2631956693331401,100,0,100,1.0,0.23657227198282876,0.042959626273562514,0.038398007350042465,10.618385957252341
+blur_jpeg,25,100,25.121693795522052,25.346332581837977,0.224638786315918,0.19872374439239507,0.25276447677612296,100,0,100,1.0,0.224638786315918,0.04149164672009647,0.03748513270169496,9.656194282742103
+blur_jpeg,30,100,25.35445156733195,25.56377034505208,0.20931877772013338,0.18240206623077368,0.23830873998006163,100,0,100,1.0,0.20931877772013338,0.040473958645015955,0.03689384485284487,8.84547474975479
+blur_jpeg,40,100,25.689643376668297,25.863827508290605,0.17418413162231464,0.14742386754353848,0.20337566534678156,98,2,100,0.9995425653457641,0.17445397059122736,0.039002283345907926,0.0361446200714757,7.326912758127135
+blur_jpeg,50,100,25.944957230885827,26.07887636820475,0.1339191373189291,0.10825570901234956,0.1624074400266013,88,12,100,0.9952484130859375,0.13589204152425144,0.03800028008408844,0.03569555130476753,6.065031031931667
+blur_jpeg,60,100,26.189049949645995,26.27461570103963,0.08556575139363595,0.061786362171173,0.11126804256439192,75,25,100,0.9856013989448548,0.09000818252563463,0.03713795505774518,0.03534904772726198,4.816924700624082
+blur_jpeg,70,100,26.49221747716268,26.505067106882734,0.012849629720051894,-0.008107945760091306,0.035917554219563864,48,52,100,0.9359480258822441,0.014202531178792341,0.03611924646111826,0.03497314749596019,3.1730976624659846
+blur_jpeg,80,100,26.874766597747804,26.809480908711752,-0.0652856890360514,-0.08439947605133055,-0.04547136004765818,23,77,100,0.7178658071905375,-0.11445367813110334,0.034928334274639684,0.03449664635894199,1.2359247145980468
+blur_jpeg,90,100,27.39820200602214,27.36596282323202,-0.03223918279012064,-0.0420941739082338,-0.02312181695302342,7,77,84,0.15196097448817455,-0.3640232467651371,0.0334730081865564,0.033428759722349544,0.13219147786254215
+blur_jpeg,100,100,27.858423341115316,27.858423341115316,0.0,0.0,0.0,0,0,0,0.0,-0.6929893239339191,0.032209763259937366,0.032209763259937366,0.0
+```
+
+<a name="s-90b5c26a9d6d"></a>
+
+### jpeg_artifact_rules.py
+
+_work/espcn_context_short/jpeg_artifact_rules.py · [实验 E21](../05_experiment_catalog.md#e21)
+
+SHA-256：dde111b084dd4d2ad13fc69e8762a08f26e6dd3caa567dd855e36fe29d10ef6b。
+
+<a name="s-d8b0d7ee4baf"></a>
+
+### README.md
+
+_work/espcn_context_short/jpeg_artifact_rules_20261208/README.md · [实验 E21](../05_experiment_catalog.md#e21)
+
+SHA-256：875e52357c1abc44010fee4aab8f200965e0cf4df746841be0f498e7aa2aeff6。
+
+<a name="s-fd769c02b92a"></a>
+
+### summary.csv
+
+_work/espcn_context_short/jpeg_artifact_rules_20261208/summary.csv · [实验 E21](../05_experiment_catalog.md#e21)
+
+SHA-256：01c58fa2aa12e2405b7b45d921aa81d822c7697fc6cb1afb6168ab188028b5b4。
+
+<a name="s-d5a4df82ad62"></a>
+
+### evaluate_jpeg_rules_cnn.py
+
+_work/espcn_context_short/evaluate_jpeg_rules_cnn.py · [实验 E22](../05_experiment_catalog.md#e22)
+
+SHA-256：92f645b8a04caf3e417df4bec81b91b37aec35c35b5d83cb5e4ab20caade0fd2。
+
+<a name="s-439e85e9a90e"></a>
+
+### summary.csv
+
+_work/espcn_context_short/jpeg_rules_cnn_20261208/summary.csv · [实验 E22](../05_experiment_catalog.md#e22)
+
+SHA-256：7d5486eef9561b17fea34e3ff2e4e1aec861741e25e6732cf210a7df3e5df920。
+
+<a name="s-0a81f3a805f3"></a>
+
+### README.md
+
+_work/espcn_context_short/jpeg_rules_residual_20261208/README.md · [实验 E22](../05_experiment_catalog.md#e22)
+
+SHA-256：fe83e800d2f2cd96fd87331077d4f31a3970d2e6157df4aeac4a4eec86e0240a。
+
+<a name="s-d2b2a627f6c0"></a>
+
+### train_jpeg_rules_residual.py
+
+_work/espcn_context_short/train_jpeg_rules_residual.py · [实验 E22](../05_experiment_catalog.md#e22)
+
+SHA-256：52321ed593c04325b53cc1e9e556933aefe0578abec0260d97d9c1e431042c5b。
+
+<a name="s-567991210d05"></a>
+
+### configuration.json
+
+_work/espcn_context_short/jpeg_quant_table_20261208/configuration.json · [实验 E23](../05_experiment_catalog.md#e23)
+
+SHA-256：07b044cb1dad0d44c1b582a95f79fb22d3ecf3390b5ce5e8dadc7701a80bee07。
+
+```json
+{
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "steps_per_arm": 1200,
+  "train_ranges": [
+    [
+      10,
+      24
+    ],
+    [
+      25,
+      39
+    ],
+    [
+      40,
+      54
+    ],
+    [
+      55,
+      69
+    ],
+    [
+      70,
+      84
+    ],
+    [
+      85,
+      100
+    ]
+  ],
+  "test_qualities": [
+    10,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "batch": 12,
+  "lr": 0.0002,
+  "train_images": 64,
+  "test_images": 100
+}
+```
+
+<a name="s-abf4d32f8171"></a>
+
+### summary.csv
+
+_work/espcn_context_short/jpeg_quant_table_20261208/summary.csv · [实验 E23](../05_experiment_catalog.md#e23)
+
+SHA-256：c0013765d3e0f30888ea61f5a127d039eba59b0916579f68141e30ebf46da49d。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,quality,metric,images,b1,pixels,table,pixels_gain,table_gain,table_vs_pixels,ci95_low,ci95_high,table_wins,table_losses
+jpeg_only,25,lr_psnr_y_db,100,29.40367198944092,30.1130146408081,30.266110687255864,0.7093426513671877,0.8624386978149413,0.15309604644775374,0.13493991502126046,0.17344057496388743,99,1
+jpeg_only,25,hr_psnr_y_db,100,25.313539880116778,25.63888319651286,25.71634057362874,0.32534331639607755,0.40280069351196296,0.07745737711588528,0.06579604101180997,0.09073752991358411,99,1
+jpeg_only,50,lr_psnr_y_db,100,31.579594993591307,32.48429188410441,32.50369110107422,0.904696890513102,0.9240961074829102,0.019399216969808217,0.006734358787537107,0.03341155846913672,55,45
+jpeg_only,50,hr_psnr_y_db,100,26.312165152231852,26.582803719838456,26.583026841481523,0.2706385676066081,0.2708616892496744,0.00022312164306629968,-0.005099475860596214,0.006510216554005926,36,64
+jpeg_only,80,lr_psnr_y_db,100,35.248449897766115,36.01740484873454,36.147749226888024,0.7689549509684247,0.8992993291219074,0.130344378153483,0.11471756521860738,0.14422436745961487,96,4
+jpeg_only,80,hr_psnr_y_db,100,27.542004082997646,27.549147853851323,27.581948935190834,0.007143770853678539,0.03994485219319653,0.03280108133951799,0.02903984244664472,0.03628573830922426,96,4
+blur_jpeg,25,lr_psnr_y_db,100,31.464732246398924,32.329507312774666,32.52764964421589,0.8647750663757323,1.062917397816976,0.19814233144124363,0.17847940063476572,0.21873168341318808,99,1
+blur_jpeg,25,hr_psnr_y_db,100,25.121693795522052,25.343989048004154,25.353913205464682,0.22229525248209644,0.2322194099426271,0.009924157460530658,0.0002946643829346583,0.02022122510274263,53,47
+blur_jpeg,50,lr_psnr_y_db,100,33.909376316070556,34.980255673726404,35.017887115478516,1.0708793576558429,1.108510799407959,0.037631441752115864,0.025281289736429548,0.05217226123809834,72,28
+blur_jpeg,50,hr_psnr_y_db,100,25.944957230885827,26.07726872762044,26.048994490305585,0.13231149673461906,0.10403725941975896,-0.028274237314860107,-0.03274402077992761,-0.023126847902933817,8,92
+blur_jpeg,80,lr_psnr_y_db,100,37.43270488739014,38.40701909383138,38.527752710978184,0.9743142064412433,1.0950478235880536,0.12073361714681013,0.10334427420298296,0.136269570668539,95,5
+blur_jpeg,80,hr_psnr_y_db,100,26.874766597747804,26.764923133850097,26.833025245666505,-0.10984346389770501,-0.04174135208129897,0.06810211181640603,0.06405798768997167,0.07213770866394027,100,0
+```
+
+<a name="s-00253de32f9d"></a>
+
+### train_jpeg_quant_table.py
+
+_work/espcn_context_short/train_jpeg_quant_table.py · [实验 E23](../05_experiment_catalog.md#e23)
+
+SHA-256：99934ea179b540e37d41083b92fb6e4690d298f7cf2cb431c0f1619244653151。
+
+<a name="s-f4432f80489e"></a>
+
+### STATUS.md
+
+experiments/jpeg_dct_inverse_q25/STATUS.md · [实验 E24](../05_experiment_catalog.md#e24)
+
+SHA-256：d0bf1cde9f613bf35dad4f8112a7f21d2dae82aa81a003e7a7fec0828e7e671e。
+
+<a name="s-193fb0ef3e14"></a>
+
+### coefficients.py
+
+experiments/jpeg_dct_inverse_q25_v2/coefficients.py · [实验 E24](../05_experiment_catalog.md#e24)
+
+SHA-256：4960fb5bd25c27f33fc5cc9a8cb514c9f6b0a8567f53e4ec2af1bb57d8880f56。
+
+<a name="s-935fb7efdd20"></a>
+
+### config.json
+
+experiments/jpeg_dct_inverse_q25_v2/config.json · [实验 E24](../05_experiment_catalog.md#e24)
+
+SHA-256：805da61d804021939f24d0bbfbbdb07d37b34d24415b144855f9eff422b085f8。
+
+<a name="s-db2946e8111a"></a>
+
+### summary.csv
+
+experiments/jpeg_dct_inverse_q25_v2/results/summary.csv · [实验 E24](../05_experiment_catalog.md#e24)
+
+SHA-256：2d112b7cc3f4fd9def812582a94f77210dee427f6b33820d087a4f71af987484。
+
+原表保留字段和精度的摘录。
+
+```csv
+mode,arm,n,dct_mae,dct_mse,dct_rmse,psnr_y,ssim,pixel_mae,pixel_mse,pixel_float_mse,edge_pixel_mse,nonedge_pixel_mse,outside_bin_fraction,low_mae,low_mse,low_rmse,mid_mae,mid_mse,mid_rmse,high_mae,high_mse,high_rmse,high_zero_mse,high_zero_estimated_rms
+simulated,baseline,100,5.506517433729786,87.79219384628361,8.932644157874154,29.608714283033056,0.8539664047956467,6.140660228884527,86.43178735889016,87.41898659724457,223.93031970608055,71.17026794027204,0.0,5.711781851055033,49.086788469547756,6.977735961474893,7.024588823983195,120.25567207820444,10.528392602745637,4.023570993735461,71.47089455119138,7.719438873217167,69.79423118421185,0.0
+simulated,A,100,5.424241375553173,84.6139015460044,8.705120305607023,29.872066673954027,0.8584007287025451,5.9306280399738345,83.8627358631097,84.32541819098373,233.94491434961105,67.20303957198192,0.002529231770833333,5.5203841931907816,48.88268321564473,6.934974832181029,6.776735689480862,113.20930346274177,10.13794744834083,4.134017077749741,70.82217774130524,7.663608185099492,67.93630294878564,1.7812408
+simulated,B,100,5.5393772392644545,96.04823600632886,9.224881699772137,29.411558661224973,0.8512169986963272,6.177783757877215,95.29894579698318,95.7326332983393,285.98074418870294,74.13142450695919,0.0056677734375,5.40795497802161,46.49542874443509,6.769285754042214,7.107970434634557,140.9266770349915,11.200503903585366,4.129762936864662,72.07282907324706,7.726910788832566,68.37900801597361,1.3782581
+real,baseline,100,5.506544922952331,87.79308431325501,8.93269332609034,29.609036077057898,0.8540927916765213,6.140807054358455,86.42526207731817,87.41987611323184,223.7319278103922,71.18504442794702,0.0,5.711903423720982,49.08983266108868,6.9779507407908605,7.024609649855531,120.25668179329114,10.528436888964817,4.023571069124844,71.47090510042368,7.7194393094802445,69.78923076448672,0.0
+real,A,100,5.423041552692902,84.56296577907577,8.702213790832069,29.87541908664773,0.8585963779687882,5.928898517496649,83.80983231973887,84.27444104107188,233.68572062682782,67.17303206496241,0.0025318359375000004,5.517107912886664,48.81203367016009,6.9298314098930796,6.774701673278726,113.11286746866104,10.133476587847031,4.1343334549368596,70.82053282050211,7.663488757620655,67.93164603102667,1.7843677
+real,B,100,5.538406499091784,96.0113248188458,9.222819664540959,29.41383305482551,0.8514025074243545,6.176569581803227,95.25930117032922,95.6956887833981,285.7869511190284,74.10888961157784,0.005690039062499998,5.404353478953056,46.41179112658282,6.763125222789075,7.106665501979223,140.8683430085242,11.197931383052993,4.130042075031565,72.07249853280977,7.726892178355772,68.37455055676793,1.3802779
+```
+
+<a name="s-26719aade7fb"></a>
+
+### compare.py
+
+experiments/jpeg_dct_espcn_q25/compare.py · [实验 E25](../05_experiment_catalog.md#e25)
+
+SHA-256：8802923ba595fbcbc688f3e010db2ddbba60514eb89c97b0a169ee2195c5320b。
+
+<a name="s-d869369de64e"></a>
+
+### configuration.json
+
+experiments/jpeg_dct_espcn_q25/results/configuration.json · [实验 E25](../05_experiment_catalog.md#e25)
+
+SHA-256：9460fcf3598e0785ffdc6c9d3be7638962be87dfa5eacf8e4852c8df58ded4f6。
+
+<a name="s-340b6d085d7f"></a>
+
+### summary.csv
+
+experiments/jpeg_dct_espcn_q25/results/summary.csv · [实验 E25](../05_experiment_catalog.md#e25)
+
+SHA-256：1db03a48f4e5d16b2e928c03e0a0e1f47d041d6a3ccfb4290c3612d1959176d5。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,method,images,hr_psnr_y_db,hr_seam_mae,hr_strong_edge_mae,lr_psnr_y_db
+jpeg_only,b1,100,25.313539962768562,0.042117203281571466,0.10605400162438555,29.403671913146972
+jpeg_only,pixel_blind,100,25.634699598948156,0.03709514834607642,0.1060666002084811,30.110154145558678
+jpeg_only,pixel_full,100,25.634699598948156,0.03709514834607642,0.1060666002084811,30.110154145558678
+jpeg_only,dequantized,100,25.309877567291256,0.04217125909092527,0.10604415414234002,29.385693397521973
+jpeg_only,dct_a,100,25.453254489898672,0.037087558886657164,0.10849525856475034,29.689693298339844
+blur_jpeg,b1,100,25.12169336954752,0.041491652413581805,0.11083117730915547,31.464732208251952
+blur_jpeg,pixel_blind,100,25.34633265813193,0.037485121988380964,0.11081027617057161,32.32606140136719
+blur_jpeg,pixel_full,100,25.34633265813193,0.037485121988380964,0.11081027617057161,32.32606140136719
+blur_jpeg,dequantized,100,25.120653781890866,0.041527215326204896,0.11082517226537071,31.44891788482666
+blur_jpeg,dct_a,100,25.188026008605956,0.03756351142811279,0.11253617540001871,32.08217330932617
+```
+
+<a name="s-03bf8c3355e6"></a>
+
+### fusion.py
+
+experiments/jpeg_dct_pixel_fusion_q25/fusion.py · [实验 E26](../05_experiment_catalog.md#e26)
+
+SHA-256：4e559f7f3b491a98ab205390a029c7e29287c07a8374ad9f12ece30e63e0d0b9。
+
+<a name="s-80095bd50d72"></a>
+
+### report.md
+
+experiments/jpeg_dct_pixel_fusion_q25/report.md · [实验 E26](../05_experiment_catalog.md#e26)
+
+SHA-256：5a523288276e93f2c35f984ca60e63f07121db010d6893db644c36894a12bf43。
+
+<a name="s-8c23e8ac2bff"></a>
+
+### test_summary.csv
+
+experiments/jpeg_dct_pixel_fusion_q25/results_fine/test_summary.csv · [实验 E26](../05_experiment_catalog.md#e26)
+
+SHA-256：6cb7e95bbbba2235e25b228ed8f2918eef8d95424d95ed7e201e259afa01a784。
+
+<a name="s-9ebb4888fe4c"></a>
+
+### configuration.json
+
+experiments/jpeg_dct_pixel_serial_q25/results/configuration.json · [实验 E27](../05_experiment_catalog.md#e27)
+
+SHA-256：7afa6962c8ec17911844ed69e951b8086d7a5bfed80785940cf7e3b6ce76fd1d。
+
+<a name="s-ba6ceeafef93"></a>
+
+### test_summary.csv
+
+experiments/jpeg_dct_pixel_serial_q25/results/test_summary.csv · [实验 E27](../05_experiment_catalog.md#e27)
+
+SHA-256：3dc2d272998b135c2841fe2faebd82b726f66a1400397fa39b01825d8a1602e4。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,method,images,hr_psnr_y_db,hr_seam_mae,hr_strong_edge_mae,lr_psnr_y_db
+jpeg_only,b1,100,25.31353995005291,0.04211720320396124,0.10605400122702127,29.403671913146972
+jpeg_only,pixel,100,25.634699643452954,0.03709514839885136,0.10606660082936291,30.110154145558678
+jpeg_only,dct,100,25.453254508972154,0.03708755906050403,0.10849525898694991,29.689693298339844
+jpeg_only,parallel,100,25.658588854471855,0.036777634359896186,0.10633447070916495,30.154872900644946
+jpeg_only,serial_old,100,25.590111827850336,0.03630987729722013,0.1087516285479068,29.990590616861972
+jpeg_only,serial_new_full,100,25.63047124862671,0.036384751629084354,0.10806319760779534,30.136534010569253
+jpeg_only,serial_new_selected,100,25.63047124862671,0.036384751629084354,0.10806319760779534,30.136534010569253
+blur_jpeg,b1,100,25.12169333140055,0.04149165238564214,0.11083117720981442,31.464732208251952
+blur_jpeg,pixel,100,25.346332670847584,0.03748512183316052,0.11081027624507744,32.32606140136719
+blur_jpeg,dct,100,25.18802604675293,0.03756351135981581,0.11253617467979586,32.08217330932617
+blur_jpeg,parallel,100,25.346357415517172,0.03731426616820197,0.11106625184416768,32.39903604507447
+blur_jpeg,serial_old,100,25.271247444152838,0.036984604111251734,0.11265122207502527,32.41041266759236
+blur_jpeg,serial_new_full,100,25.34868626912435,0.03695558231479179,0.11184444169203443,32.53362641016642
+blur_jpeg,serial_new_selected,100,25.34868626912435,0.03695558231479179,0.11184444169203443,32.53362641016642
+pooled,b1,100,25.217616640726728,0.041804427794801674,0.10844258921841785,30.434202060699462
+pooled,pixel,100,25.49051615715028,0.03729013511600594,0.10843843853722014,31.218107773462943
+pooled,dct,100,25.32064027786255,0.03732553521015991,0.11051571683337297,30.885933303833006
+pooled,parallel,100,25.50247313499451,0.037045950264049075,0.10870036127666632,31.276954472859703
+pooled,serial_old,100,25.43067963600158,0.036647240704235924,0.11070142531146608,31.200501642227177
+pooled,serial_new_full,100,25.489578758875542,0.03667016697193806,0.1099538196499149,31.33508021036783
+pooled,serial_new_selected,100,25.489578758875542,0.03667016697193806,0.1099538196499149,31.33508021036783
+```
+
+<a name="s-47850cd4edd2"></a>
+
+### serial.py
+
+experiments/jpeg_dct_pixel_serial_q25/serial.py · [实验 E27](../05_experiment_catalog.md#e27)
+
+SHA-256：1389f3f36e3879684c12fd96f06f6dee5ec2fe6d8fa9e90660c3e221ac2aa8d6。
+
+<a name="s-b37f8a6bee28"></a>
+
+### test_summary.csv
+
+experiments/jpeg_pixel_dct_serial_q25/results/test_summary.csv · [实验 E28](../05_experiment_catalog.md#e28)
+
+SHA-256：cd8a30b4f0d167cf869870323abaccec80452d1271d4a99e763c14b6753c666e。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,method,images,hr_psnr_y_db,hr_seam_mae,hr_strong_edge_mae,lr_psnr_y_db
+jpeg_only,pixel,100,25.63470078786213,0.0370951405664285,0.10606658714512986,30.11015415827433
+jpeg_only,parallel_80_20,100,25.658588542938222,0.03677764731769761,0.10633447743952268,30.154872900644946
+jpeg_only,dct_then_pixel,100,25.63047124862671,0.036384751629084354,0.10806319760779534,30.136534010569253
+jpeg_only,pixel_then_dct_full,100,25.65282353083292,0.03672751698332527,0.1063228814552228,30.138023408253993
+jpeg_only,pixel_then_dct_selected,100,25.658463986714693,0.036736948216954876,0.10623170768221213,30.153780199686686
+blur_jpeg,pixel,100,25.346332581837977,0.03748513270169496,0.11081027741233505,32.32606135686238
+blur_jpeg,parallel_80_20,100,25.34635733922322,0.03731425618752838,0.11106626401344938,32.39903604507447
+blur_jpeg,dct_then_pixel,100,25.34868626912435,0.03695558231479179,0.11184444169203443,32.53362641016642
+blur_jpeg,pixel_then_dct_full,100,25.352513904571527,0.03727129574865101,0.11095421925187107,32.39131961822508
+blur_jpeg,pixel_then_dct_selected,100,25.357095019022623,0.03726863863257071,0.11090153239667414,32.39829556783041
+pooled,pixel,100,25.490516684850064,0.03729013663406174,0.10843843227873247,31.218107757568365
+pooled,parallel_80_20,100,25.502472941080732,0.037045951752612966,0.10870037072648603,31.276954472859703
+pooled,dct_then_pixel,100,25.489578758875542,0.03667016697193806,0.1099538196499149,31.33508021036783
+pooled,pixel_then_dct_full,100,25.50266871770224,0.03699940636598816,0.10863855035354691,31.26467151323955
+pooled,pixel_then_dct_selected,100,25.50777950286866,0.03700279342476278,0.1085666200394432,31.276037883758548
+```
+
+<a name="s-e4efd01ae7a1"></a>
+
+### configuration.json
+
+experiments/jpeg_pixel_dct_serial_q25/results_without_jpeg/configuration.json · [实验 E28](../05_experiment_catalog.md#e28)
+
+SHA-256：1086387ddc98c0e24ccb3e584dd263beb3b8871ee7fa6b20512c5e6774d7328e。
+
+```json
+{
+  "selected_strength": 0.5,
+  "checkpoint_epochs": {
+    "100": 5,
+    "101": 6,
+    "102": 5
+  },
+  "with_jpeg": false
+}
+```
+
+<a name="s-a32adc8ffd42"></a>
+
+### test_deltas.csv
+
+experiments/jpeg_pixel_dct_serial_q25/results_without_jpeg/test_deltas.csv · [实验 E28](../05_experiment_catalog.md#e28)
+
+SHA-256：cac2b445be88e8a0154d19e8c1cb95fdcab1031530c490d509d683e766e851f5。
+
+原表保留字段和精度的摘录。
+
+```csv
+condition,method,reference,metric,mean_delta,ci_low,ci_high,improved,worsened
+pooled,pixel_then_dct_selected,pixel,hr_psnr_y_db,0.013509368896484446,0.011492327054341483,0.01568914763132749,97,3
+pooled,pixel_then_dct_selected,parallel_80_20,hr_psnr_y_db,0.0015531126658122575,-0.0006202439467109462,0.003913593371709296,43,57
+pooled,pixel_then_dct_selected,dct_then_pixel,hr_psnr_y_db,0.014447294871012347,-0.010388603210449451,0.04001044170061735,61,39
+```
+
+<a name="s-f9c71630340a"></a>
+
+### spectral.py
+
+experiments/jpeg_pixel_dct_serial_q25/spectral.py · [实验 E28](../05_experiment_catalog.md#e28)
+
+SHA-256：4b471141b1cc59025f7b4cbdde485dcc282e54cd29ba65d05726e9b64589c786。
+
+<a name="s-6856c450844f"></a>
+
+### test_summary.csv
+
+experiments/jpeg_adaptive_fusion_q25/results/test_summary.csv · [实验 E29](../05_experiment_catalog.md#e29)
+
+SHA-256：bab83c0cabeafcb5a2354783078d01fccc938f1d51f7659d80d944e8b288a612。
+
+<a name="s-ca6ca415216c"></a>
+
+### run_gate.py
+
+experiments/jpeg_adaptive_fusion_q25/run_gate.py · [实验 E29](../05_experiment_catalog.md#e29)
+
+SHA-256：c1153ccd2cc5d5ce2d411ef864f6aedd4cf6dc5d0b7ca0b10eb42ca95f1ab5c5。
+
+<a name="s-45b3a5e275fd"></a>
+
+### test_summary.csv
+
+experiments/jpeg_mean_preserving_fusion_q25/results/test_summary.csv · [实验 E29](../05_experiment_catalog.md#e29)
+
+SHA-256：c71e148ead0707fc68aa4ac51eeffbc263b3d1a2fe4e073d679dc665e1912d80。
+
+<a name="s-5f50edbc65a8"></a>
+
+### run.py
+
+experiments/jpeg_mean_preserving_fusion_q25/run.py · [实验 E29](../05_experiment_catalog.md#e29)
+
+SHA-256：dd8ade3f2f0b173d31ba844c05e3a32fa3fb97101789d3b8d95caaaec30b2295。
+
+<a name="s-161485f6c663"></a>
+
+### JPEG_Order_Report.md
+
+experiments/jpeg_before_downsample/JPEG_Order_Report.md · [实验 E30](../05_experiment_catalog.md#e30)
+
+SHA-256：e72cf8bce08cd1d38a36fde1ee96a21d7f7e9b306e6999c8a225731d160b9b50。
+
+<a name="s-16e9eb36dfe4"></a>
+
+### data.py
+
+experiments/jpeg_before_downsample/data.py · [实验 E30](../05_experiment_catalog.md#e30)
+
+SHA-256：98eb55fef072c82cd0429ba5cd3444d3ce9ec7d6b2d0670dd6627ab9e8a9aea4。
+
+<a name="s-b381c9886806"></a>
+
+### test_sr_summary.csv
+
+experiments/jpeg_before_downsample/results/test_sr_summary.csv · [实验 E30](../05_experiment_catalog.md#e30)
+
+SHA-256：9eee2fe4e505a134df9227363f5080c22795626148d025ed3fb655270c961f59。
+
+原表保留字段和精度的摘录。
+
+```csv
+input,model,seeds,psnr_y,psnr_seed_sd,ssim_y,ssim_seed_sd
+A_Q25,bicubic,1,30.949008846282958,,0.7667735476978124,
+A_Q25,frozen_b1,3,30.16209559440613,0.0201671814853331,0.7612362574785948,0.001422408762116332
+A_Q25,A_Q25,3,30.649904666344327,0.01701566231583902,0.7753400714447102,0.0004148183152905944
+A_Q25,B_Q25,3,30.329391088088354,0.02702096501456147,0.7659143782531223,0.0007656272153440279
+A_Q25,B_matched,3,30.28117036024729,0.03752263439548631,0.7607402677958209,0.001639918700839521
+B_Q25,bicubic,1,33.26096497178078,,0.8601575139909983,
+B_Q25,frozen_b1,3,32.755697733163835,0.03602629480718719,0.8640830439204971,0.0013702811946703203
+B_Q25,A_Q25,3,32.13728659152985,0.014535037803975566,0.8274765342473983,0.000810401438368902
+B_Q25,B_Q25,3,33.13897714614868,0.04661353903499724,0.8705294966697693,0.0010643145362769246
+B_Q25,B_matched,3,32.347902397314705,0.0658959983250362,0.8376716416639587,0.0015402429622387618
+B_matched,bicubic,1,30.193553644418717,,0.7826644754968584,
+B_matched,frozen_b1,3,29.52345872124036,0.020162394085223263,0.7818131647383173,0.0009185911038859215
+B_matched,A_Q25,3,29.76601130366325,0.006122380150476887,0.7817470364583036,0.0007857945756088205
+B_matched,B_Q25,3,29.785951912403107,0.030938736009601245,0.7894308652107914,0.0014470739371807231
+B_matched,B_matched,3,29.910613290468856,0.006338387265960539,0.7888982136112949,0.0007876257986932886
+```
+
+<a name="s-38580a26e839"></a>
+
+### contrasts.csv
+
+experiments/jpeg_order_q25/results/contrasts.csv · [实验 E30](../05_experiment_catalog.md#e30)
+
+SHA-256：4e77b2c6de90550c771548a756cae1e2d6ac62a4428e05f533cb93eb03a0030f。
+
+原表保留字段和精度的摘录。
+
+```csv
+input_order,matched_vs,gain_db,ci95_low_db,ci95_high_db,images_improved
+resize_then_jpeg,frozen_b1,0.3446703084309897,0.3102347914377848,0.38277409140269003,100
+resize_then_jpeg,jpeg_then_resize,0.25658399581909186,0.2255712030728658,0.29105120007197083,100
+jpeg_then_resize,frozen_b1,0.21808595021565746,0.19534594138463346,0.24296857976913414,99
+jpeg_then_resize,resize_then_jpeg,1.0193519401550293,0.9791191307703656,1.0607756257057186,100
+```
+
+<a name="s-6fa1d7d38ad2"></a>
+
+### test_summary.csv
+
+experiments/jpeg_before_downsample_long/results/test_summary.csv · [实验 E31](../05_experiment_catalog.md#e31)
+
+SHA-256：9305dc506af1044e4de1392195a2537c4171f7d2b381a37f257a2982d49f9941。
+
+原表保留字段和精度的摘录。
+
+```csv
+method,lr_psnr_y,lr_ssim_y,sr_psnr_y,sr_ssim_y,sr_seed_sd,sr_gain_db,sr_ci_low,sr_ci_high,improved_images,images
+base,40.233101558685306,0.9731603056192398,33.13897217512131,0.87052945929269,0.046614030147556634,0.0,0.0,0.0,0,80
+pixel,39.91009794473648,0.9736525885760784,33.12628277142843,0.8689364232122898,0.05059871272324655,-0.012689403692881265,-0.02769531021515528,-0.0009481596946716341,35,80
+dct,36.416635475556056,0.9576380982995033,32.11544916133086,0.8383153488238653,0.05324876583380905,-1.0235230137904483,-1.1719819014271098,-0.8799841900418204,3,80
+parallel_independent,38.62253884275754,0.9709100361913443,32.82821147243182,0.8592163804918528,0.025952397818164476,-0.3107607026894887,-0.3669173367818197,-0.254904578824838,9,80
+short_pixel,39.70362399419149,0.9731326652690768,33.12466772993405,0.8699239029859503,0.04756436688988095,-0.014304445187250773,-0.01838840921719869,-0.010778393000364305,9,80
+short_dct,25.180031608541807,0.6733630648775336,24.956430106361708,0.5864572031307034,0.16094135944384858,-8.182542068759599,-8.811874679724376,-7.576106946840882,0,80
+fine_pixel,40.35967953205109,0.9747626615688205,33.153811810414,0.8693654184540113,0.045746680628175204,0.014839635292689005,-0.003794081658124921,0.030021557509899134,53,80
+fine_dct,39.72618471781413,0.9753113511328896,33.14082551995913,0.8694004364932577,0.05295561708119957,0.001853344837824495,-0.10465985958774883,0.07857422878344848,31,80
+fine_parallel,40.11877229611079,0.9764201359202465,33.201858687400815,0.8689529160658519,0.04508458675918309,0.0628865122795105,0.020563318232695263,0.10418203746279082,53,80
+```
+
+<a name="s-79d4bafb5e45"></a>
+
+### train_long.py
+
+experiments/jpeg_before_downsample_long/train_long.py · [实验 E31](../05_experiment_catalog.md#e31)
+
+SHA-256：ee8718b7fcc032409ff8453ec2cd56f6dea1ca713193597ae51aa6f7a301f1c9。
+
+<a name="s-dbc9cfa320c8"></a>
+
+### RESULTS.md
+
+experiments/jpeg_before_downsample_restoration/RESULTS.md · [实验 E31](../05_experiment_catalog.md#e31)
+
+SHA-256：1f86b1810c44c256b039b671e01388308d9596457ff49f37439014bb9b2178f6。
+
+<a name="s-3d7dfc864592"></a>
+
+### README.md
+
+experiments/jpeg_before_downsample_scratch/README.md · [实验 E31](../05_experiment_catalog.md#e31)
+
+SHA-256：d25ce2ae17d290259b05cfc370b8b82ed32645ba955d60eaa045d7bc99cd6680。
+
+<a name="s-9ce51d1d44c3"></a>
+
+### blind_summary.json
+
+_work/espcn_context_short/github_release_jpeg_blind/blind_summary.json
+
+SHA-256：404a94ab61cb414520dbd67285fd1d3dccf8293c4a74ca6c0d30b212874f91e5。
+
+<a name="s-e9e339cddcc8"></a>
+
+### matched_summary.json
+
+_work/espcn_context_short/github_release_jpeg_blind/matched_summary.json
+
+SHA-256：404b958f559599bfe1c1ce739cbf57c3945dac2cf4d005dac4a3fe46d76ad752。
+
+<a name="s-8287b3655785"></a>
+
+### bsds_holdout.json
+
+_work/espcn_context_short/jpeg_clic_transfer_20261207/bsds_holdout.json
+
+SHA-256：db7cfb19e99beca7fd457a8b4e8e4e641d8ee8b40f1942e5bd0a9786493e3e28。
+
+<a name="s-c980fa306b42"></a>
+
+### jpeg_gate_pareto.png
+
+_work/espcn_context_short/jpeg_gate_pareto.png
+
+SHA-256：ab52f9cdd349870bdefe042144ffa0b53d7ca9b2d1be9dca127a0417fa5433bb。
+
+<a name="s-5c3a4b79e74f"></a>
+
+### README.md
+
+_work/espcn_context_short/jpeg_rules_cnn_20261208/README.md
+
+SHA-256：4a12b9423fc0bcaf031281abea4f4d0b0c09fcf1026e91d09f0571bd09d00657。
+
+<a name="s-f88091158222"></a>
+
+### paired_data.py
+
+_work/espcn_context_short/paired_data.py
+
+SHA-256：c3f55f0f28040e5dc03a2471b1e4b85e900033c4897b526e0c220893079210aa。
+
+<a name="s-118378aea1aa"></a>
+
+### README.md
+
+experiments/jpeg_adaptive_fusion_q25/README.md
+
+SHA-256：e438dc50c0c847b66414342df70e9cb556eea8595f6b5ac31144a8fb8c83adc4。
+
+<a name="s-d8de5f5e4e16"></a>
+
+### README.md
+
+experiments/jpeg_before_downsample_long/README.md
+
+SHA-256：6f5b296490bcd883eec3e2bc0721fc0da155ab679ee27833986300b1b6c13145。
+
+<a name="s-9e4e35caf3a2"></a>
+
+### report.md
+
+experiments/jpeg_dct_espcn_q25/report.md
+
+SHA-256：cfcf474d842ff9b0f8309035388e8057398b3e3951d048ae1f1c1b55b65e2c74。
+
+<a name="s-5ca8d9285b9f"></a>
+
+### report.md
+
+experiments/jpeg_dct_inverse_q25_v2/report.md
+
+SHA-256：ae345bd23492a19a96f56c27bbd8b8000666cedbe18ecd16d832fce53ed55e41。
+
+<a name="s-3bb2f29561dc"></a>
+
+### report.md
+
+experiments/jpeg_dct_pixel_serial_q25/report.md
+
+SHA-256：4b29a72a6bd218c5e361256b1a28116e80b32d460153a1fb9789ec059679ff02。
+
+<a name="s-3fcdf06b40dd"></a>
+
+### README.md
+
+experiments/jpeg_mean_preserving_fusion_q25/README.md
+
+SHA-256：ac6a8795bb0a930756959e6e64e64e08f4604ca5918e742fe06b4e11c36fe23d。
+
+<a name="s-c9e437f6e901"></a>
+
+### README.md
+
+experiments/jpeg_pixel_dct_serial_q25/README.md
+
+SHA-256：b7064c673fe924aa87d539767991e1a21866760e1278e38eddcb96edd3de80d2。
+
+<a name="s-3fa44fbe5bd8"></a>
+
+### RESULTS.md
+
+experiments/jpeg_pixel_dct_serial_q25/results/RESULTS.md
+
+SHA-256：f2c18de08a608c914a1ef3d3e2f655ec24467a8e323771827d9b592015ce6ba3。
