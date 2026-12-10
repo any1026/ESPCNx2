@@ -15,6 +15,7 @@
 | 渐进频率加权 | [方案](espcn_fourier_ramp_20261202/protocol.md) · [复算](espcn_fourier_ramp_20261202/results/verified_summary.json) | 同中心窄过渡与宽斜率，DIV2K 和 BSDS500 外部验证 |
 | 学习型 JPEG 校正与纯像素盲测 | [整图对照与结果](espcn_jpeg_correction_blind/) | GitHub 自适应前处理同口径比较、逐图盲测、路由记录与 Pareto 图 |
 | 学习型 JPEG 校正器独立重建 | [B1 重建结果](espcn_jpeg_correction_reconstruction_20261203/) · [B2、B3 重训与迁移对照](espcn_jpeg_correction_reconstruction_20261203/b2_b3_retrain_20261204/) | 独立训练代码、检查点和同一批 80 张 DIV2K 留出整图记录 |
+| 冻结 JPEG 插件跨底座 | [同权重迁移](espcn_jpeg_plugin_transfer_20261210/) | ESPCN、SwinIR-S 与 EDSR-baseline 的 Kodak 配对结果、边缘代价与复算 |
 
 ## 复算已有结果
 
