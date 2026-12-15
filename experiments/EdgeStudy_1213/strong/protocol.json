@@ -1,0 +1,37 @@
+{
+  "arrays": {
+    "dev": "495695fd89ebd9f8303abb5ad554eaeeb7279c8f8e1821efda60aa7f94cf5e6b",
+    "test": "e404288e029e79a7b457d3fd25699edfab24852d9d6aea54e40152110e664833",
+    "train": "47fcd042fd98e0220361dd7b90b132336aa12d396d3c2ea4c5455bbb0c38a75f"
+  },
+  "baseline": "B3 predicted conditions after front-end correction, paired B3 corrector step 13500, both frozen",
+  "design": "Follow-up after B1C results, no hyperparameter change. Previously used reference images. No new blind test.",
+  "device": "cuda",
+  "hashes": {
+    "assets/correction.py": "9272ff745daff71c401967ac1ec940943f6511919d450554a3bbf02c4a4a666a",
+    "blend.py": "d37f8033fb096be81ec0c6f98f83ee9aa6063ac09dbcfba381bc172184e8440c",
+    "dataset.py": "80a127c5448b5e14200dbab61f6d9ab4234f117854fcca291e4f589748b9242c",
+    "judge.py": "0efe4e3d99f9e9c45e9456d31261532569247424d365d7c95b3a43f45a9fbb46",
+    "models.py": "5396788d284a9d2471fd410c8447b281ecf4f49003db4c00c5e624bc0bb8e395",
+    "strong.py": "f41b2e320930689a7356a50489c15f50b87114eb21b187cbe7e83af65ea5f60c",
+    "strong/assets/B3.pt": "9becef4e15cf7f34996004999837c308ea2b6f755a52ecaa53080bf4f61dc865",
+    "strong/assets/B3_front.pt": "69ff1081819a60e83bea6928a2bebe1605773d1b4ec33222faeb8aefdaa76f85",
+    "strong/assets/PyTorch-Examples-LICENSE.txt": "7e5dc9b5cf276166c4a0678d33e53b14e3d7ef47eee9356ab786c4ba45414efd",
+    "strong/assets/condition.py": "c0cfb306d9bb24d154061d77b94d01edee9fa66738a26ffdc15e7df5fe43cc47",
+    "strong/assets/espcn_upstream.py": "02edbd87555c4a99136572cc03e27a3b73ecef09127fb00c8ac2e3ac1f6c289c",
+    "strong/runs/100/blend.pt": "a8e6dbed4d61cb88eb1e5582dab602ea66eeb900c0341a8b44ef4b25ba553e4c",
+    "strong/runs/101/blend.pt": "b8873d598cb0ec6152375b82a8248732ad9ab7d3d1edc45f34b32ba99c4761e8",
+    "strong/runs/102/blend.pt": "88a934699628142e5a112797635d1d18e2ac81199908298140e524d58664b69b",
+    "train.py": "bb99b6911882ffe1565a86058628bc59f1f2839970d6b552e8a40e364773313a"
+  },
+  "input": "dataset.whole, DIV2K 0821-0900 native full images, all seeds mixed_q25, seed 100 also clean and mixed_q80",
+  "primary": 100,
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "source": "https://github.com/any1026/ESPCNx2/tree/cc84fa1cf4ed0b03059717c38fed09440024f5b2/experiments/espcn_jpeg_correction_reconstruction_20261203/b2_b3_retrain_20261204",
+  "steps": 2250,
+  "torch": "2.12.0+cu126"
+}

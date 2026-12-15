@@ -1,0 +1,6 @@
+{
+  "scope": "Post-hoc non-deployable choice, Q25 DIV2K 0821-0900, seed 100. Same 2x2 offset for all options. Minimize 8-bit Y squared error per 2x2 against HR. 2px HR border removed. Best one: choose better branch per image after per-cell oracle between that branch and hold. Hard: argmax of trained probabilities.",
+  "script": "f1544f42e5bd3b2055e7cb186d0e0179e9603a7cef9e08a7df73df735792d75a",
+  "weights": "9a71d107bca52c951689d3411565db51ac41acfdd6e7b591b93ede22aa09a6b6",
+  "csv": "8b8202a62dc684c04aeda72bf1167ffa3ed462231273992a96eb7c6f89390e82"
+}

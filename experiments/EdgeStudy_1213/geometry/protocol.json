@@ -1,0 +1,42 @@
+{
+  "seed": 100,
+  "threshold": 0.08,
+  "device": "cpu",
+  "threads": 1,
+  "versions": {
+    "numpy": "2.3.4",
+    "torch": "2.12.0+cu126",
+    "pillow": "12.0.0"
+  },
+  "sha256": {
+    "runs\\100\\heads.pt": "1b0f1ba84d2817d5d7273c881e8335e9f9f3f92f46e119308c317e78525f27ef",
+    "runs\\100\\blend.pt": "09b14ec86e95458059c0f893b4aa5836b823b5b85c592e4d8bd29c59d22d220f",
+    "assets\\esp.pt": "d5fd5840c45bc3c0c14b0853e671eb7aef52e4406adc8bc061a2b5bf1ac20d46",
+    "assets\\front.pt": "f7cd9892687039515a18d696ab2a02344e1baaad75da4e72787d78d89cf0247f",
+    "assets\\correction.py": "9272ff745daff71c401967ac1ec940943f6511919d450554a3bbf02c4a4a666a",
+    "models.py": "5396788d284a9d2471fd410c8447b281ecf4f49003db4c00c5e624bc0bb8e395",
+    "geometry_test.py": "b1f6dbac52eef9347227ea2d94bc02a115bf602ecdec1bac52cb953c03b2c2d9"
+  },
+  "source": "../ESPCNx2_review_1216/audit/geometry.py",
+  "source_sha256": "ae32f7207269e5f01e755ad0224ec00b72c719520477b91b4f2aa7bdfdcf36a6",
+  "matched_source_functions": {
+    "blend.py": "d37f8033fb096be81ec0c6f98f83ee9aa6063ac09dbcfba381bc172184e8440c",
+    "model.py": "cf937de41085043f622b6cbad65e29df8bef75205fe4686e6369410728253134",
+    "probe.py": "dbd0f280a9430c76e18605a1dbb2b9f258661cad5dae42245df69286f6901ae1",
+    "geometry.py": "ae32f7207269e5f01e755ad0224ec00b72c719520477b91b4f2aa7bdfdcf36a6"
+  },
+  "methods": {
+    "team": "\u51bb\u7ed3\u7684 B1 \u4e0e\u914d\u5957 JPEG \u6821\u6b63\u5668",
+    "single": "\u5206\u9636\u6bb5\u65b9\u6848\u7684\u76f4\u63a5\u5355\u5934\u5bf9\u7167",
+    "hard": "\u5206\u9636\u6bb5\u8bad\u7ec3\u7684\u53cc\u5019\u9009\u786c\u9009",
+    "blend_single": "\u8054\u5408\u8bad\u7ec3\u65b9\u6848\u7684\u9650\u5e45\u5355\u5934\u5bf9\u7167",
+    "blend": "\u8054\u5408\u8bad\u7ec3\u7684\u53cc\u5019\u9009\u8f6f\u878d\u5408"
+  },
+  "protocol": [
+    "\u6bcf\u7c7b\u4e24\u79cd\u6781\u6027\u3001\u4e94\u4e2a\u659c\u7387\u3001\u516d\u4e2a\u504f\u79fb\uff0c\u5171 60 \u5e45\u300296\u00d796 HR \u7ecf\u534a\u5f84 0.8 \u7684\u9ad8\u65af\u6a21\u7cca\u3001\u53cc\u4e09\u6b21\u51cf\u534a\u548c JPEG Q25 \u7f16\u89e3\u7801\u3002\u53ea\u628a\u89e3\u7801\u4eae\u5ea6\u9001\u5165\u6a21\u578b\u3002",
+    "\u5728 8 \u4f4d HR \u8f93\u51fa\u4e0a\u53d6\u7b2c 12 \u81f3 83 \u884c\u3002\u9636\u8dc3\u53d6\u4e24\u4fa7\u5e73\u53f0\u4eae\u5ea6\u4e2d\u70b9\uff0c\u5bbd 2 HR \u50cf\u7d20\u7684\u7ec6\u7ebf\u53d6\u5de6\u53f3\u534a\u9ad8\u4ea4\u70b9\u7684\u4e2d\u5fc3\u3002\u8bb0\u5f55\u6cd5\u5411\u7edd\u5bf9\u8bef\u5dee\uff0c\u5355\u4f4d\u4e3a HR \u50cf\u7d20\uff0c\u5404\u573a\u666f\u7b49\u6743\u3002",
+    "\u5728\u771f\u503c\u5de6\u53f3\u5404 4 \u50cf\u7d20\u5185\u65e0\u6cd5\u552f\u4e00\u5339\u914d\u89c4\u5b9a\u6781\u6027\u6216\u5bf9\u6bd4\u4e0d\u8db3\u65f6\uff0c\u8be5\u622a\u9762\u8bb0 4 \u50cf\u7d20\u8bef\u5dee\u3002unmatched \u662f\u5931\u8d25\u622a\u9762\u603b\u6570\uff0cfailed_runs \u662f\u5404\u56fe\u8fde\u7eed\u5931\u8d25\u6bb5\u6570\u4e4b\u548c\u3002",
+    "\u8d1f\u7684 delta \u8868\u793a\u8bef\u5dee\u964d\u4f4e\u3002\u786c\u9009\u548c\u8f6f\u878d\u5408\u5206\u522b\u4e0e\u5404\u81ea\u7684\u5355\u5934\u6bd4\u8f83\u3002\u5176\u4f59\u884c\u4e0e\u51bb\u7ed3\u56e2\u961f\u6a21\u578b\u6bd4\u8f83\u3002"
+  ],
+  "limits": "\u4ec5\u5355\u79cd\u5b50\u5408\u6210\u76f4\u8fb9\u548c\u7ec6\u7ebf\u3002\u5b8c\u6574 72 \u884c\u7684\u7ed3\u679c\u4e0d\u53ef\u4e0e\u65e7\u4e2d\u592e 8 \u884c\u76f4\u63a5\u6bd4\u8f83\u3002\u622a\u9762\u76f8\u5173\uff0c\u5339\u914d\u5931\u8d25\u4e0d\u4e13\u6307\u6f0f\u7ebf\uff0c\u96f6\u5931\u8d25\u4e5f\u4e0d\u80fd\u8bc1\u660e\u81ea\u7136\u56fe\u6ca1\u6709\u65ad\u8fb9\u3002"
+}

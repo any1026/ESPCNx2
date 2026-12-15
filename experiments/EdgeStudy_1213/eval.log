@@ -1,0 +1,47 @@
+Full camera 512x512 [('bicubic', 26.99249), ('plain', 27.33292), ('team', 27.67979), ('direct', 27.77188), ('select', 27.68849), ('one', 27.78245), ('blend', 27.75433), ('left', 27.38842), ('right', 27.45817), ('raw_soft', 27.71979), ('uniform', 27.70797), ('blend_hard', 27.70954)]
+0821 36 seconds 1.2 VRAM peak MB 780
+0822 72 seconds 2.6 VRAM peak MB 918
+0830 360 seconds 10.9 VRAM peak MB 918
+0840 720 seconds 21.6 VRAM peak MB 933
+0850 1080 seconds 32.9 VRAM peak MB 933
+0860 1440 seconds 43.7 VRAM peak MB 1174
+0870 1800 seconds 55.9 VRAM peak MB 1174
+0880 2160 seconds 67.7 VRAM peak MB 1174
+0890 2520 seconds 78.4 VRAM peak MB 1174
+0900 2880 seconds 88.8 VRAM peak MB 1174
+clean bicubic PSNR 30.777421 delta -1.751737 edge delta 16.3561
+clean blend PSNR 32.529158 delta 0.0 edge delta 0.0
+clean direct PSNR 32.529158 delta 0.0 edge delta 0.0
+clean one PSNR 32.529158 delta 0.0 edge delta 0.0
+clean plain PSNR 32.529158 delta 0.0 edge delta 0.0
+clean select PSNR 32.529158 delta 0.0 edge delta 0.0
+clean team PSNR 32.529158 delta 0.0 edge delta 0.0
+mixed_q25 bicubic PSNR 27.126884 delta -0.565407 edge delta 9.3498
+mixed_q25 blend PSNR 27.73656 delta 0.044268 edge delta -0.117
+mixed_q25 blend_101 PSNR 27.735951 delta 0.043659 edge delta -0.0457
+mixed_q25 blend_102 PSNR 27.738287 delta 0.045995 edge delta -0.1174
+mixed_q25 blend_hard PSNR 27.674307 delta -0.017985 edge delta -0.0739
+mixed_q25 direct PSNR 27.723398 delta 0.031107 edge delta 0.355
+mixed_q25 direct_101 PSNR 27.711268 delta 0.018976 edge delta 0.0759
+mixed_q25 direct_102 PSNR 27.701639 delta 0.009347 edge delta -0.0861
+mixed_q25 left PSNR 27.38637 delta -0.305921 edge delta -0.0937
+mixed_q25 one PSNR 27.747959 delta 0.055667 edge delta 0.2323
+mixed_q25 one_101 PSNR 27.751277 delta 0.058986 edge delta 0.3472
+mixed_q25 one_102 PSNR 27.753985 delta 0.061693 edge delta 0.3455
+mixed_q25 oracle PSNR 28.663335 delta 0.971043 edge delta -6.7301
+mixed_q25 oracle_blend PSNR 28.558017 delta 0.865725 edge delta -5.36
+mixed_q25 plain PSNR 27.339575 delta -0.352717 edge delta -0.5913
+mixed_q25 raw_soft PSNR 27.705437 delta 0.013145 edge delta -0.4553
+mixed_q25 right PSNR 27.398606 delta -0.293686 edge delta -0.4733
+mixed_q25 select PSNR 27.689359 delta -0.002933 edge delta -0.1928
+mixed_q25 select_101 PSNR 27.682007 delta -0.010285 edge delta -0.0184
+mixed_q25 select_102 PSNR 27.692289 delta -2e-06 edge delta 0.0
+mixed_q25 team PSNR 27.692292 delta 0.0 edge delta 0.0
+mixed_q25 uniform PSNR 27.710418 delta 0.018127 edge delta 0.0498
+mixed_q80 bicubic PSNR 28.784967 delta -1.030075 edge delta 11.4546
+mixed_q80 blend PSNR 29.82165 delta 0.006609 edge delta -0.6338
+mixed_q80 direct PSNR 29.832905 delta 0.017864 edge delta 0.0103
+mixed_q80 one PSNR 29.828195 delta 0.013154 edge delta -0.2222
+mixed_q80 plain PSNR 29.819142 delta 0.0041 edge delta -0.1853
+mixed_q80 select PSNR 29.815984 delta 0.000943 edge delta -0.4339
+mixed_q80 team PSNR 29.815042 delta 0.0 edge delta 0.0

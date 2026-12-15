@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "bafeb15415bdf124c0dcc529fae1604dffe637bfa6f0c89798e7c9ca61d28bcc",
+  "script_sha256": "820033ecbf45ac612b06d5f597f5f6afcd32c3067365df517dbc11fcea52306d",
+  "torch": "2.12.0+cu126",
+  "pillow": "12.0.0",
+  "skimage": "0.26.0",
+  "device": "cuda",
+  "measurements": 90,
+  "training_steps": 0
+}

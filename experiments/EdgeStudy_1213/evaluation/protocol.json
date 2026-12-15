@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "runs\\100\\blend.pt": "09b14ec86e95458059c0f893b4aa5836b823b5b85c592e4d8bd29c59d22d220f",
+    "runs\\100\\heads.pt": "1b0f1ba84d2817d5d7273c881e8335e9f9f3f92f46e119308c317e78525f27ef",
+    "runs\\101\\blend.pt": "04c5ecb0ac07dffa90525db245ab3fd5d2e3c05f1559eeeb03de38eb3010c3a6",
+    "runs\\101\\heads.pt": "f8398db8d550e0d4782dbbaa21f1d055fc660e51d0fbfafdf8c466a7c73eefaa",
+    "runs\\102\\blend.pt": "705dbc9de5e025306342f6f0a45603afa99c12411131b6ae1b24548fa43c21f1",
+    "runs\\102\\heads.pt": "391061a7d99f0cf3616e9f8672938ea9a498c6f995494c9141d43314bda27ce0",
+    "dataset.py": "80a127c5448b5e14200dbab61f6d9ab4234f117854fcca291e4f589748b9242c",
+    "evaluate.py": "8e61e6bb050346a8243f61f6ff5d1d4bdafa9d9658c7af4bf7df70c72ff0142a",
+    "judge.py": "0efe4e3d99f9e9c45e9456d31261532569247424d365d7c95b3a43f45a9fbb46",
+    "train.py": "bb99b6911882ffe1565a86058628bc59f1f2839970d6b552e8a40e364773313a",
+    "models.py": "5396788d284a9d2471fd410c8447b281ecf4f49003db4c00c5e624bc0bb8e395",
+    "blend.py": "d37f8033fb096be81ec0c6f98f83ee9aa6063ac09dbcfba381bc172184e8440c"
+  },
+  "evaluation": "existing DIV2K validation IDs 0821-0900; seed 100 primary; mixed_q25 primary, mixed_q80 & clean controls",
+  "device": "cuda"
+}

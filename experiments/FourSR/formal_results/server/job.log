@@ -1,0 +1,887 @@
+2026-12-13T20:24:31+08:00 attempt 1
+2026-12-13T20:24:31+08:00 verify package and prepare DIV2K
+900/900 DIV2K fingerprints verified
++ /root/miniconda3/bin/python -B -u check.py --device cuda
+PASS cuda torch 2.5.1+cu124 parameters 85753 trainable 4888
++ /root/miniconda3/bin/python -B -u train.py --div <JOB_ROOT>/data --out <JOB_ROOT>/FourSR/runs/smoke --device cuda --seeds 100 --mode smoke
+cache samples 16 qualities 9
+features ready 1.4 s
+100 full 8 10.291738 2.8 s
+100 q_only 8 10.292973 2.9 s
+100 hint 8 10.306433 3.0 s
+100 neither 8 10.309191 3.1 s
+training complete
++ /root/miniconda3/bin/python -B -u evaluate.py --div <JOB_ROOT>/data --out <JOB_ROOT>/FourSR/runs/smoke --device cuda --seeds 100 --split dev --tag dev --limit 1 --groups q25 --ssim off
+dev 100 1 / 1 seconds 1.4
+q25 full - base -0.01694 -0.01694 -0.01694 0 / 1
+q25 full - direct 0.36262 0.36262 0.36262 1 / 1
+q25 full - mean_only -0.00407 -0.00407 -0.00407 0 / 1
+q25 full - q_only 0.00303 0.00303 0.00303 1 / 1
+COMPLETE <JOB_ROOT>/FourSR/runs/smoke
+cache samples 16 qualities 9
+features ready 1.3 s
+100 full 500 10.413544 7.1 s
+100 full 501 11.235042 7.2 s
+training complete
+cache samples 16 qualities 9
+features ready 0.4 s
+100 full 500 10.413544 4.9 s
+Saved step 500; testing restart
+cache samples 16 qualities 9
+features ready 0.5 s
+100 full 501 11.235042 0.5 s
+training complete
+PASS exact resume, step 501 weights and Adam state
+2026-12-13T20:25:13+08:00 formal training
+cache samples 9600 qualities 42
+features ready 56.1 s
+100 full 500 12.969977 61.5 s
+100 full 1000 8.55623 65.9 s
+100 full 1500 8.666281 70.4 s
+100 full 2000 11.386679 74.9 s
+100 full 2500 12.396466 79.3 s
+100 full 3000 8.888659 83.7 s
+100 full 3500 15.110228 88.2 s
+100 full 4000 11.524988 92.7 s
+100 full 4500 10.386806 97.1 s
+100 full 5000 9.747454 101.5 s
+100 full 5500 9.882906 105.9 s
+100 full 6000 10.914152 110.3 s
+100 full 6500 9.583916 114.8 s
+100 full 7000 16.702385 119.2 s
+100 full 7500 10.305376 123.8 s
+100 full 8000 12.568527 128.2 s
+100 full 8500 6.822951 132.6 s
+100 full 9000 13.945208 137.1 s
+100 full 9500 11.93953 141.5 s
+100 full 10000 14.410583 146.0 s
+100 q_only 500 12.959827 150.4 s
+100 q_only 1000 8.550065 154.9 s
+100 q_only 1500 8.699853 159.5 s
+100 q_only 2000 11.383303 164.0 s
+100 q_only 2500 12.408369 168.5 s
+100 q_only 3000 8.900474 173.1 s
+100 q_only 3500 15.110486 177.8 s
+100 q_only 4000 11.533186 182.4 s
+100 q_only 4500 10.386344 187.0 s
+100 q_only 5000 9.767375 191.5 s
+100 q_only 5500 9.871064 196.1 s
+100 q_only 6000 10.920996 200.6 s
+100 q_only 6500 9.585085 205.1 s
+100 q_only 7000 16.720585 209.6 s
+100 q_only 7500 10.315641 214.3 s
+100 q_only 8000 12.578218 218.8 s
+100 q_only 8500 6.832693 223.2 s
+100 q_only 9000 13.960361 227.7 s
+100 q_only 9500 11.952208 232.2 s
+100 q_only 10000 14.423827 236.7 s
+100 hint 500 12.967817 241.1 s
+100 hint 1000 8.545275 245.6 s
+100 hint 1500 8.668146 250.1 s
+100 hint 2000 11.412088 254.6 s
+100 hint 2500 12.414678 259.1 s
+100 hint 3000 8.891942 263.7 s
+100 hint 3500 15.13805 268.2 s
+100 hint 4000 11.55292 272.7 s
+100 hint 4500 10.397472 277.1 s
+100 hint 5000 9.751717 281.6 s
+100 hint 5500 9.898403 286.1 s
+100 hint 6000 10.938104 290.6 s
+100 hint 6500 9.600216 295.0 s
+100 hint 7000 16.697548 299.5 s
+100 hint 7500 10.308143 304.0 s
+100 hint 8000 12.59017 308.6 s
+100 hint 8500 6.835015 313.1 s
+100 hint 9000 13.965523 317.7 s
+100 hint 9500 11.942467 322.2 s
+100 hint 10000 14.465193 326.8 s
+100 neither 500 12.990413 331.3 s
+100 neither 1000 8.548588 335.9 s
+100 neither 1500 8.731527 340.5 s
+100 neither 2000 11.468657 345.0 s
+100 neither 2500 12.481448 349.5 s
+100 neither 3000 8.926401 354.0 s
+100 neither 3500 15.166871 358.5 s
+100 neither 4000 11.612453 362.9 s
+100 neither 4500 10.442209 367.4 s
+100 neither 5000 9.813204 372.0 s
+100 neither 5500 9.891365 376.5 s
+100 neither 6000 10.966166 380.9 s
+100 neither 6500 9.618032 385.5 s
+100 neither 7000 16.718763 390.0 s
+100 neither 7500 10.346861 394.7 s
+100 neither 8000 12.647205 399.2 s
+100 neither 8500 6.865283 403.7 s
+100 neither 9000 13.997896 408.2 s
+100 neither 9500 11.992121 412.8 s
+100 neither 10000 14.555112 417.2 s
+101 full 500 10.083157 421.6 s
+101 full 1000 11.757298 426.0 s
+101 full 1500 8.286775 430.5 s
+101 full 2000 10.362113 434.9 s
+101 full 2500 13.304314 439.4 s
+101 full 3000 7.691774 443.8 s
+101 full 3500 13.290687 448.3 s
+101 full 4000 7.739012 452.8 s
+101 full 4500 9.376796 457.3 s
+101 full 5000 10.66099 461.8 s
+101 full 5500 10.538141 466.3 s
+101 full 6000 6.119349 470.8 s
+101 full 6500 10.290348 475.3 s
+101 full 7000 10.159811 479.8 s
+101 full 7500 8.186434 484.3 s
+101 full 8000 12.628553 488.9 s
+101 full 8500 10.743387 493.4 s
+101 full 9000 13.414467 497.9 s
+101 full 9500 8.889907 502.4 s
+101 full 10000 7.265101 506.9 s
+101 q_only 500 10.105178 511.4 s
+101 q_only 1000 11.767125 515.9 s
+101 q_only 1500 8.285545 520.4 s
+101 q_only 2000 10.374146 524.8 s
+101 q_only 2500 13.309383 529.3 s
+101 q_only 3000 7.686059 533.8 s
+101 q_only 3500 13.292711 538.1 s
+101 q_only 4000 7.752383 542.3 s
+101 q_only 4500 9.384852 546.4 s
+101 q_only 5000 10.678864 550.6 s
+101 q_only 5500 10.541054 554.8 s
+101 q_only 6000 6.120628 559.0 s
+101 q_only 6500 10.29867 563.3 s
+101 q_only 7000 10.161823 567.5 s
+101 q_only 7500 8.190244 571.7 s
+101 q_only 8000 12.635516 576.1 s
+101 q_only 8500 10.759339 580.6 s
+101 q_only 9000 13.41925 585.1 s
+101 q_only 9500 8.895883 589.6 s
+101 q_only 10000 7.276684 594.0 s
+101 hint 500 10.093412 598.4 s
+101 hint 1000 11.739209 602.9 s
+101 hint 1500 8.292292 607.3 s
+101 hint 2000 10.366987 611.7 s
+101 hint 2500 13.314559 616.2 s
+101 hint 3000 7.697443 620.7 s
+101 hint 3500 13.336556 625.1 s
+101 hint 4000 7.76199 629.6 s
+101 hint 4500 9.395752 634.0 s
+101 hint 5000 10.673897 638.4 s
+101 hint 5500 10.553253 642.9 s
+101 hint 6000 6.137185 647.4 s
+101 hint 6500 10.294094 651.8 s
+101 hint 7000 10.158834 656.3 s
+101 hint 7500 8.19987 660.8 s
+101 hint 8000 12.63515 665.3 s
+101 hint 8500 10.745254 669.8 s
+101 hint 9000 13.449747 674.3 s
+101 hint 9500 8.8933 678.8 s
+101 hint 10000 7.282396 683.3 s
+101 neither 500 10.139746 687.8 s
+101 neither 1000 11.751457 692.3 s
+101 neither 1500 8.311121 696.8 s
+101 neither 2000 10.385088 701.3 s
+101 neither 2500 13.335835 705.8 s
+101 neither 3000 7.720635 710.4 s
+101 neither 3500 13.360995 714.9 s
+101 neither 4000 7.810758 719.4 s
+101 neither 4500 9.416859 723.9 s
+101 neither 5000 10.695216 728.4 s
+101 neither 5500 10.581524 732.9 s
+101 neither 6000 6.137589 737.4 s
+101 neither 6500 10.324509 741.9 s
+101 neither 7000 10.218591 746.4 s
+101 neither 7500 8.22989 750.9 s
+101 neither 8000 12.673744 755.5 s
+101 neither 8500 10.777607 760.1 s
+101 neither 9000 13.513706 764.8 s
+101 neither 9500 8.939361 769.4 s
+101 neither 10000 7.330368 773.9 s
+102 full 500 8.126834 778.5 s
+102 full 1000 12.109544 783.0 s
+102 full 1500 9.088406 787.7 s
+102 full 2000 12.097147 792.3 s
+102 full 2500 10.834969 796.8 s
+102 full 3000 7.818418 801.2 s
+102 full 3500 11.43221 805.6 s
+102 full 4000 11.624089 810.1 s
+102 full 4500 10.857114 814.6 s
+102 full 5000 8.955893 819.0 s
+102 full 5500 8.164268 823.4 s
+102 full 6000 10.172695 827.9 s
+102 full 6500 12.918773 832.3 s
+102 full 7000 7.901475 836.8 s
+102 full 7500 11.905893 841.2 s
+102 full 8000 13.032359 845.7 s
+102 full 8500 6.141825 850.1 s
+102 full 9000 10.531829 854.6 s
+102 full 9500 8.892601 859.0 s
+102 full 10000 8.458272 863.4 s
+102 q_only 500 8.1396 867.9 s
+102 q_only 1000 12.101292 872.3 s
+102 q_only 1500 9.094712 876.8 s
+102 q_only 2000 12.09769 881.4 s
+102 q_only 2500 10.841571 885.8 s
+102 q_only 3000 7.823651 890.7 s
+102 q_only 3500 11.43155 895.2 s
+102 q_only 4000 11.636274 899.7 s
+102 q_only 4500 10.854899 904.3 s
+102 q_only 5000 8.9745 908.7 s
+102 q_only 5500 8.169453 913.3 s
+102 q_only 6000 10.184525 917.8 s
+102 q_only 6500 12.921742 922.4 s
+102 q_only 7000 7.910408 926.9 s
+102 q_only 7500 11.895823 931.6 s
+102 q_only 8000 13.038997 936.2 s
+102 q_only 8500 6.149422 940.7 s
+102 q_only 9000 10.532355 945.2 s
+102 q_only 9500 8.899979 949.7 s
+102 q_only 10000 8.470418 954.2 s
+102 hint 500 8.126881 958.6 s
+102 hint 1000 12.132961 963.1 s
+102 hint 1500 9.132401 967.6 s
+102 hint 2000 12.116731 972.1 s
+102 hint 2500 10.889773 976.5 s
+102 hint 3000 7.832242 981.0 s
+102 hint 3500 11.474138 985.5 s
+102 hint 4000 11.6621 990.0 s
+102 hint 4500 10.850543 994.4 s
+102 hint 5000 8.953222 998.9 s
+102 hint 5500 8.168943 1003.5 s
+102 hint 6000 10.188523 1008.0 s
+102 hint 6500 12.926993 1012.4 s
+102 hint 7000 7.950789 1016.9 s
+102 hint 7500 11.955461 1021.4 s
+102 hint 8000 13.054358 1025.8 s
+102 hint 8500 6.160438 1030.3 s
+102 hint 9000 10.530719 1034.8 s
+102 hint 9500 8.902299 1039.3 s
+102 hint 10000 8.460688 1043.7 s
+102 neither 500 8.153742 1048.3 s
+102 neither 1000 12.162688 1052.8 s
+102 neither 1500 9.176354 1057.4 s
+102 neither 2000 12.148264 1061.9 s
+102 neither 2500 10.949772 1066.5 s
+102 neither 3000 7.853098 1071.0 s
+102 neither 3500 11.529903 1075.7 s
+102 neither 4000 11.675436 1080.3 s
+102 neither 4500 10.892509 1085.0 s
+102 neither 5000 8.98894 1089.5 s
+102 neither 5500 8.192972 1094.1 s
+102 neither 6000 10.218591 1098.7 s
+102 neither 6500 12.923123 1103.2 s
+102 neither 7000 8.030607 1107.8 s
+102 neither 7500 11.995344 1112.4 s
+102 neither 8000 13.075614 1117.0 s
+102 neither 8500 6.174929 1121.6 s
+102 neither 9000 10.54127 1126.2 s
+102 neither 9500 8.909923 1130.8 s
+102 neither 10000 8.509612 1135.3 s
+training complete
+2026-12-13T20:44:12+08:00 DIV2K evaluation
+dev 100 1 / 60 seconds 1.4
+dev 100 16 / 60 seconds 4.9
+dev 100 31 / 60 seconds 8.6
+dev 100 46 / 60 seconds 12.5
+dev 100 60 / 60 seconds 16.2
+mixed full - base 0.13962 0.06421 0.22198 16 / 20
+mixed full - direct 0.28854 0.16826 0.4355 18 / 20
+mixed full - mean_only 0.02419 0.01182 0.03805 16 / 20
+mixed full - q_only 0.00122 -0.00416 0.00761 5 / 20
+q25 full - base 0.1137 0.08338 0.1535 20 / 20
+q25 full - direct 0.49038 0.36947 0.64754 20 / 20
+q25 full - mean_only 0.017 0.01213 0.02316 20 / 20
+q25 full - q_only 0.00015 -0.00317 0.00397 9 / 20
+q80 full - base 0.20774 0.12022 0.29915 17 / 20
+q80 full - direct 0.17445 0.08585 0.25633 16 / 20
+q80 full - mean_only 0.03947 0.02565 0.05373 18 / 20
+q80 full - q_only 0.00074 -0.00595 0.00887 7 / 20
+avg3 full - base 0.15369 0.09731 0.2116 18 / 20
+avg3 full - direct 0.31779 0.22073 0.43679 20 / 20
+avg3 full - mean_only 0.02688 0.01812 0.03613 18 / 20
+avg3 full - q_only 0.0007 -0.00375 0.00646 6 / 20
+dev 101 1 / 60 seconds 0.6
+dev 101 16 / 60 seconds 4.3
+dev 101 31 / 60 seconds 8.2
+dev 101 46 / 60 seconds 11.9
+dev 101 60 / 60 seconds 15.7
+mixed full - base 0.13786 0.06588 0.21793 17 / 20
+mixed full - direct 0.28679 0.16793 0.43274 18 / 20
+mixed full - mean_only 0.02374 0.01229 0.03698 16 / 20
+mixed full - q_only 0.00668 0.00295 0.01107 17 / 20
+q25 full - base 0.10826 0.07865 0.14642 20 / 20
+q25 full - direct 0.48494 0.3645 0.6404 20 / 20
+q25 full - mean_only 0.0169 0.01203 0.02284 20 / 20
+q25 full - q_only 0.00396 0.0004 0.00788 14 / 20
+q80 full - base 0.20643 0.12259 0.29467 18 / 20
+q80 full - direct 0.17314 0.08801 0.25185 16 / 20
+q80 full - mean_only 0.0394 0.02605 0.05306 18 / 20
+q80 full - q_only 0.00445 8e-05 0.01025 13 / 20
+avg3 full - base 0.15085 0.09785 0.20657 18 / 20
+avg3 full - direct 0.31496 0.21931 0.43269 20 / 20
+avg3 full - mean_only 0.02668 0.01868 0.03529 19 / 20
+avg3 full - q_only 0.00503 0.00174 0.00943 16 / 20
+dev 102 1 / 60 seconds 0.6
+dev 102 16 / 60 seconds 4.6
+dev 102 31 / 60 seconds 8.5
+dev 102 46 / 60 seconds 12.3
+dev 102 60 / 60 seconds 16.2
+mixed full - base 0.14285 0.05959 0.23063 15 / 20
+mixed full - direct 0.29177 0.16516 0.44592 18 / 20
+mixed full - mean_only 0.02499 0.01077 0.04035 15 / 20
+mixed full - q_only 0.00691 0.00096 0.01396 12 / 20
+q25 full - base 0.11198 0.07854 0.15703 20 / 20
+q25 full - direct 0.48866 0.36582 0.65023 20 / 20
+q25 full - mean_only 0.01735 0.01194 0.02447 20 / 20
+q25 full - q_only 0.00038 -0.00327 0.00423 10 / 20
+q80 full - base 0.21211 0.11917 0.30731 17 / 20
+q80 full - direct 0.17882 0.08362 0.26707 16 / 20
+q80 full - mean_only 0.04193 0.02579 0.05824 18 / 20
+q80 full - q_only 0.0044 -0.00357 0.01332 11 / 20
+avg3 full - base 0.15565 0.09303 0.21827 18 / 20
+avg3 full - direct 0.31975 0.21731 0.44433 19 / 20
+avg3 full - mean_only 0.02809 0.01768 0.03869 18 / 20
+avg3 full - q_only 0.0039 -0.00123 0.0098 11 / 20
+dev mixed full - base delta, lo, hi: 0.14011 0.06347 0.22359 16 / 20
+dev mixed full - direct delta, lo, hi: 0.28903 0.16715 0.43847 18 / 20
+dev mixed full - q_only delta, lo, hi: 0.00493 0.00076 0.00993 12 / 20
+dev q25 full - base delta, lo, hi: 0.11131 0.0804 0.15218 20 / 20
+dev q25 full - direct delta, lo, hi: 0.48799 0.36658 0.64622 20 / 20
+dev q25 full - q_only delta, lo, hi: 0.0015 -0.00087 0.00464 11 / 20
+dev q80 full - base delta, lo, hi: 0.20876 0.12062 0.30041 17 / 20
+dev q80 full - direct delta, lo, hi: 0.17547 0.08601 0.2584 16 / 20
+dev q80 full - q_only delta, lo, hi: 0.00319 -0.00282 0.01053 9 / 20
+dev avg3 full - base delta, lo, hi: 0.15339 0.09614 0.21222 18 / 20
+dev avg3 full - direct delta, lo, hi: 0.3175 0.2192 0.43786 19 / 20
+dev avg3 full - q_only delta, lo, hi: 0.00321 -0.00052 0.00798 9 / 20
+test 100 1 / 480 seconds 1.4
+test 100 16 / 480 seconds 5.6
+test 100 31 / 480 seconds 9.1
+test 100 46 / 480 seconds 12.8
+test 100 61 / 480 seconds 15.7
+test 100 76 / 480 seconds 19.3
+test 100 91 / 480 seconds 23.2
+test 100 106 / 480 seconds 26.8
+test 100 121 / 480 seconds 30.0
+test 100 136 / 480 seconds 33.3
+test 100 151 / 480 seconds 36.7
+test 100 166 / 480 seconds 40.1
+test 100 181 / 480 seconds 43.6
+test 100 196 / 480 seconds 46.7
+test 100 211 / 480 seconds 50.5
+test 100 226 / 480 seconds 54.0
+test 100 241 / 480 seconds 57.6
+test 100 256 / 480 seconds 61.4
+test 100 271 / 480 seconds 65.1
+test 100 286 / 480 seconds 68.6
+test 100 301 / 480 seconds 72.3
+test 100 316 / 480 seconds 75.7
+test 100 331 / 480 seconds 79.8
+test 100 346 / 480 seconds 83.2
+test 100 361 / 480 seconds 87.4
+test 100 376 / 480 seconds 90.7
+test 100 391 / 480 seconds 94.2
+test 100 406 / 480 seconds 97.6
+test 100 421 / 480 seconds 101.2
+test 100 436 / 480 seconds 104.7
+test 100 451 / 480 seconds 108.1
+test 100 466 / 480 seconds 111.5
+test 100 480 / 480 seconds 114.2
+mixed full - base 0.08454 0.04664 0.12216 64 / 80
+mixed full - direct 0.22393 0.1758 0.27297 68 / 80
+mixed full - mean_only 0.01819 0.00618 0.02881 65 / 80
+mixed full - q_only 0.00129 -0.00228 0.00551 35 / 80
+q25 full - base 0.10044 0.08453 0.11749 77 / 80
+q25 full - direct 0.47612 0.41147 0.54613 80 / 80
+q25 full - mean_only 0.01574 0.00981 0.02158 76 / 80
+q25 full - q_only 0.00253 0.00061 0.0045 45 / 80
+q80 full - base 0.10048 0.0561 0.14334 67 / 80
+q80 full - direct 0.10771 0.05476 0.16003 63 / 80
+q80 full - mean_only 0.02299 0.01093 0.03345 65 / 80
+q80 full - q_only -0.00055 -0.00445 0.00353 31 / 80
+q15 full - base 0.17496 0.15598 0.19513 80 / 80
+q15 full - direct 0.5498 0.48452 0.62055 80 / 80
+q15 full - mean_only 0.02424 0.0202 0.02863 79 / 80
+q15 full - q_only 0.01222 0.0099 0.01476 74 / 80
+q85 full - base 0.07973 0.04622 0.11316 67 / 80
+q85 full - direct 0.06262 0.01887 0.10451 60 / 80
+q85 full - mean_only 0.01847 0.01061 0.02579 68 / 80
+q85 full - q_only -0.00238 -0.00537 0.00071 28 / 80
+clean full - base 0.0 0.0 0.0 0 / 80
+clean full - direct -0.05643 -0.07284 -0.04188 11 / 80
+clean full - mean_only 0.0 0.0 0.0 0 / 80
+clean full - q_only 0.0 0.0 0.0 0 / 80
+avg3 full - base 0.09515 0.06611 0.12325 70 / 80
+avg3 full - direct 0.26926 0.22718 0.3135 78 / 80
+avg3 full - mean_only 0.01897 0.00938 0.02724 68 / 80
+avg3 full - q_only 0.00109 -0.00151 0.00395 43 / 80
+test 101 1 / 480 seconds 0.6
+test 101 16 / 480 seconds 4.2
+test 101 31 / 480 seconds 7.7
+test 101 46 / 480 seconds 11.4
+test 101 61 / 480 seconds 14.2
+test 101 76 / 480 seconds 17.7
+test 101 91 / 480 seconds 21.4
+test 101 106 / 480 seconds 24.9
+test 101 121 / 480 seconds 28.1
+test 101 136 / 480 seconds 31.2
+test 101 151 / 480 seconds 34.5
+test 101 166 / 480 seconds 38.1
+test 101 181 / 480 seconds 41.5
+test 101 196 / 480 seconds 44.4
+test 101 211 / 480 seconds 48.2
+test 101 226 / 480 seconds 51.5
+test 101 241 / 480 seconds 55.3
+test 101 256 / 480 seconds 58.8
+test 101 271 / 480 seconds 62.5
+test 101 286 / 480 seconds 65.8
+test 101 301 / 480 seconds 69.5
+test 101 316 / 480 seconds 73.0
+test 101 331 / 480 seconds 77.1
+test 101 346 / 480 seconds 80.7
+test 101 361 / 480 seconds 84.8
+test 101 376 / 480 seconds 88.2
+test 101 391 / 480 seconds 91.8
+test 101 406 / 480 seconds 95.1
+test 101 421 / 480 seconds 99.1
+test 101 436 / 480 seconds 102.7
+test 101 451 / 480 seconds 106.0
+test 101 466 / 480 seconds 109.3
+test 101 480 / 480 seconds 112.2
+mixed full - base 0.0858 0.05097 0.12114 66 / 80
+mixed full - direct 0.22519 0.17867 0.27281 68 / 80
+mixed full - mean_only 0.01867 0.00698 0.02903 66 / 80
+mixed full - q_only 0.00512 0.00247 0.00812 58 / 80
+q25 full - base 0.0996 0.08317 0.11752 77 / 80
+q25 full - direct 0.47529 0.40983 0.5461 80 / 80
+q25 full - mean_only 0.01496 0.00894 0.02084 74 / 80
+q25 full - q_only 0.0028 0.00069 0.00501 51 / 80
+q80 full - base 0.10391 0.06297 0.14358 67 / 80
+q80 full - direct 0.11114 0.06174 0.16116 63 / 80
+q80 full - mean_only 0.02344 0.01183 0.03361 67 / 80
+q80 full - q_only 0.00462 0.00229 0.00726 54 / 80
+q15 full - base 0.17586 0.15663 0.19616 80 / 80
+q15 full - direct 0.5507 0.48567 0.62138 80 / 80
+q15 full - mean_only 0.02489 0.02081 0.02925 79 / 80
+q15 full - q_only 0.01227 0.00955 0.01529 72 / 80
+q85 full - base 0.0813 0.05006 0.11278 68 / 80
+q85 full - direct 0.06419 0.02284 0.10418 59 / 80
+q85 full - mean_only 0.01881 0.0112 0.02601 68 / 80
+q85 full - q_only 0.00349 0.00149 0.00567 53 / 80
+clean full - base 0.0 0.0 0.0 0 / 80
+clean full - direct -0.05643 -0.07284 -0.04188 11 / 80
+clean full - mean_only 0.0 0.0 0.0 0 / 80
+clean full - q_only 0.0 0.0 0.0 0 / 80
+avg3 full - base 0.09644 0.06986 0.12231 71 / 80
+avg3 full - direct 0.27054 0.22928 0.3143 79 / 80
+avg3 full - mean_only 0.01902 0.00981 0.02693 68 / 80
+avg3 full - q_only 0.00418 0.00221 0.00642 62 / 80
+test 102 1 / 480 seconds 0.6
+test 102 16 / 480 seconds 5.5
+test 102 31 / 480 seconds 9.5
+test 102 46 / 480 seconds 13.7
+test 102 61 / 480 seconds 16.9
+test 102 76 / 480 seconds 20.7
+test 102 91 / 480 seconds 24.8
+test 102 106 / 480 seconds 28.9
+test 102 121 / 480 seconds 32.2
+test 102 136 / 480 seconds 35.6
+test 102 151 / 480 seconds 39.2
+test 102 166 / 480 seconds 42.7
+test 102 181 / 480 seconds 46.2
+test 102 196 / 480 seconds 49.3
+test 102 211 / 480 seconds 53.8
+test 102 226 / 480 seconds 57.8
+test 102 241 / 480 seconds 61.5
+test 102 256 / 480 seconds 65.0
+test 102 271 / 480 seconds 68.8
+test 102 286 / 480 seconds 72.3
+test 102 301 / 480 seconds 76.2
+test 102 316 / 480 seconds 80.2
+test 102 331 / 480 seconds 84.0
+test 102 346 / 480 seconds 87.7
+test 102 361 / 480 seconds 91.8
+test 102 376 / 480 seconds 95.4
+test 102 391 / 480 seconds 99.0
+test 102 406 / 480 seconds 102.5
+test 102 421 / 480 seconds 106.2
+test 102 436 / 480 seconds 109.7
+test 102 451 / 480 seconds 113.0
+test 102 466 / 480 seconds 116.3
+test 102 480 / 480 seconds 119.3
+mixed full - base 0.08293 0.04122 0.1241 62 / 80
+mixed full - direct 0.22232 0.17171 0.27322 67 / 80
+mixed full - mean_only 0.01896 0.00592 0.03053 63 / 80
+mixed full - q_only 0.00364 -0.0005 0.0082 40 / 80
+q25 full - base 0.09542 0.07854 0.11313 76 / 80
+q25 full - direct 0.4711 0.40754 0.54024 80 / 80
+q25 full - mean_only 0.0148 0.00846 0.02079 73 / 80
+q25 full - q_only 4e-05 -0.00264 0.00281 34 / 80
+q80 full - base 0.09972 0.05171 0.14595 67 / 80
+q80 full - direct 0.10695 0.05014 0.16257 63 / 80
+q80 full - mean_only 0.02407 0.01066 0.036 63 / 80
+q80 full - q_only 0.00385 -0.0003 0.00845 37 / 80
+q15 full - base 0.16733 0.14876 0.18691 80 / 80
+q15 full - direct 0.54217 0.4773 0.61267 80 / 80
+q15 full - mean_only 0.02314 0.01902 0.02742 79 / 80
+q15 full - q_only 0.0153 0.01162 0.01929 67 / 80
+q85 full - base 0.08023 0.04483 0.11564 68 / 80
+q85 full - direct 0.06313 0.01709 0.10702 60 / 80
+q85 full - mean_only 0.01972 0.01072 0.02816 65 / 80
+q85 full - q_only 0.0023 -0.00096 0.00595 32 / 80
+clean full - base 0.0 0.0 0.0 0 / 80
+clean full - direct -0.05643 -0.07284 -0.04188 11 / 80
+clean full - mean_only 0.0 0.0 0.0 0 / 80
+clean full - q_only 0.0 0.0 0.0 0 / 80
+avg3 full - base 0.09269 0.06031 0.12398 68 / 80
+avg3 full - direct 0.26679 0.22297 0.31345 77 / 80
+avg3 full - mean_only 0.01927 0.00878 0.02845 66 / 80
+avg3 full - q_only 0.00251 -0.00073 0.00597 38 / 80
+test mixed full - base delta, lo, hi: 0.08442 0.04628 0.12239 64 / 80
+test mixed full - direct delta, lo, hi: 0.22382 0.17548 0.27298 67 / 80
+test mixed full - q_only delta, lo, hi: 0.00335 0.00036 0.00686 42 / 80
+test q25 full - base delta, lo, hi: 0.09849 0.08223 0.11574 76 / 80
+test q25 full - direct delta, lo, hi: 0.47417 0.40955 0.54402 80 / 80
+test q25 full - q_only delta, lo, hi: 0.00179 3e-05 0.00368 43 / 80
+test q80 full - base delta, lo, hi: 0.10137 0.05703 0.14429 67 / 80
+test q80 full - direct delta, lo, hi: 0.1086 0.05563 0.1612 63 / 80
+test q80 full - q_only delta, lo, hi: 0.00264 -0.00022 0.00587 40 / 80
+test q15 full - base delta, lo, hi: 0.17272 0.15387 0.19248 80 / 80
+test q15 full - direct delta, lo, hi: 0.54756 0.48241 0.61823 80 / 80
+test q15 full - q_only delta, lo, hi: 0.01327 0.01058 0.0162 76 / 80
+test q85 full - base delta, lo, hi: 0.08042 0.04707 0.11382 68 / 80
+test q85 full - direct delta, lo, hi: 0.06331 0.01968 0.10516 59 / 80
+test q85 full - q_only delta, lo, hi: 0.00114 -0.00121 0.00366 35 / 80
+test clean full - base delta, lo, hi: 0.0 0.0 0.0 0 / 80
+test clean full - direct delta, lo, hi: -0.05643 -0.07284 -0.04188 11 / 80
+test clean full - q_only delta, lo, hi: 0.0 0.0 0.0 0 / 80
+test avg3 full - base delta, lo, hi: 0.09476 0.06546 0.12304 69 / 80
+test avg3 full - direct delta, lo, hi: 0.26886 0.22646 0.31337 77 / 80
+test avg3 full - q_only delta, lo, hi: 0.00259 0.00038 0.00509 42 / 80
+2026-12-13T20:51:06+08:00 external evaluation and inference measurements
+bsds200 100 1 / 1200 seconds 0.7
+bsds200 100 16 / 1200 seconds 1.0
+bsds200 100 31 / 1200 seconds 1.2
+bsds200 100 46 / 1200 seconds 1.5
+bsds200 100 61 / 1200 seconds 1.8
+bsds200 100 76 / 1200 seconds 2.1
+bsds200 100 91 / 1200 seconds 2.4
+bsds200 100 106 / 1200 seconds 2.6
+bsds200 100 121 / 1200 seconds 2.9
+bsds200 100 136 / 1200 seconds 3.2
+bsds200 100 151 / 1200 seconds 3.5
+bsds200 100 166 / 1200 seconds 3.7
+bsds200 100 181 / 1200 seconds 4.0
+bsds200 100 196 / 1200 seconds 4.3
+bsds200 100 211 / 1200 seconds 4.6
+bsds200 100 226 / 1200 seconds 4.9
+bsds200 100 241 / 1200 seconds 5.1
+bsds200 100 256 / 1200 seconds 5.4
+bsds200 100 271 / 1200 seconds 5.7
+bsds200 100 286 / 1200 seconds 5.9
+bsds200 100 301 / 1200 seconds 6.2
+bsds200 100 316 / 1200 seconds 6.5
+bsds200 100 331 / 1200 seconds 6.8
+bsds200 100 346 / 1200 seconds 7.0
+bsds200 100 361 / 1200 seconds 7.3
+bsds200 100 376 / 1200 seconds 7.6
+bsds200 100 391 / 1200 seconds 7.8
+bsds200 100 406 / 1200 seconds 8.1
+bsds200 100 421 / 1200 seconds 8.4
+bsds200 100 436 / 1200 seconds 8.6
+bsds200 100 451 / 1200 seconds 8.9
+bsds200 100 466 / 1200 seconds 9.2
+bsds200 100 481 / 1200 seconds 9.5
+bsds200 100 496 / 1200 seconds 9.7
+bsds200 100 511 / 1200 seconds 10.0
+bsds200 100 526 / 1200 seconds 10.3
+bsds200 100 541 / 1200 seconds 10.5
+bsds200 100 556 / 1200 seconds 10.8
+bsds200 100 571 / 1200 seconds 11.1
+bsds200 100 586 / 1200 seconds 11.3
+bsds200 100 601 / 1200 seconds 11.6
+bsds200 100 616 / 1200 seconds 11.9
+bsds200 100 631 / 1200 seconds 12.2
+bsds200 100 646 / 1200 seconds 12.5
+bsds200 100 661 / 1200 seconds 12.7
+bsds200 100 676 / 1200 seconds 13.0
+bsds200 100 691 / 1200 seconds 13.3
+bsds200 100 706 / 1200 seconds 13.5
+bsds200 100 721 / 1200 seconds 13.8
+bsds200 100 736 / 1200 seconds 14.1
+bsds200 100 751 / 1200 seconds 14.3
+bsds200 100 766 / 1200 seconds 14.6
+bsds200 100 781 / 1200 seconds 14.9
+bsds200 100 796 / 1200 seconds 15.1
+bsds200 100 811 / 1200 seconds 15.4
+bsds200 100 826 / 1200 seconds 15.7
+bsds200 100 841 / 1200 seconds 15.9
+bsds200 100 856 / 1200 seconds 16.2
+bsds200 100 871 / 1200 seconds 16.5
+bsds200 100 886 / 1200 seconds 16.7
+bsds200 100 901 / 1200 seconds 17.0
+bsds200 100 916 / 1200 seconds 17.3
+bsds200 100 931 / 1200 seconds 17.6
+bsds200 100 946 / 1200 seconds 17.8
+bsds200 100 961 / 1200 seconds 18.1
+bsds200 100 976 / 1200 seconds 18.4
+bsds200 100 991 / 1200 seconds 18.6
+bsds200 100 1006 / 1200 seconds 18.9
+bsds200 100 1021 / 1200 seconds 19.1
+bsds200 100 1036 / 1200 seconds 19.4
+bsds200 100 1051 / 1200 seconds 19.7
+bsds200 100 1066 / 1200 seconds 20.0
+bsds200 100 1081 / 1200 seconds 20.2
+bsds200 100 1096 / 1200 seconds 20.5
+bsds200 100 1111 / 1200 seconds 20.8
+bsds200 100 1126 / 1200 seconds 21.0
+bsds200 100 1141 / 1200 seconds 21.3
+bsds200 100 1156 / 1200 seconds 21.6
+bsds200 100 1171 / 1200 seconds 21.8
+bsds200 100 1186 / 1200 seconds 22.1
+bsds200 100 1200 / 1200 seconds 22.4
+mixed full - base 0.12332 0.10731 0.13935 178 / 200
+mixed full - direct 0.21329 0.18609 0.24218 193 / 200
+mixed full - q_only -0.0005 -0.00213 0.00116 97 / 200
+q25 full - base 0.09175 0.08224 0.1018 199 / 200
+q25 full - direct 0.38056 0.3461 0.41712 200 / 200
+q25 full - q_only 0.00279 0.00133 0.00431 122 / 200
+q80 full - base 0.17564 0.15584 0.19553 188 / 200
+q80 full - direct 0.146 0.12316 0.17037 178 / 200
+q80 full - q_only -0.00176 -0.0037 0.0002 83 / 200
+q15 full - base 0.14702 0.13565 0.15894 200 / 200
+q15 full - direct 0.43673 0.40346 0.47244 200 / 200
+q15 full - q_only 0.01034 0.00855 0.0122 166 / 200
+q85 full - base 0.14585 0.12823 0.16365 191 / 200
+q85 full - direct 0.09514 0.0773 0.11342 159 / 200
+q85 full - q_only -0.00423 -0.00612 -0.00225 68 / 200
+clean full - base 0.0 0.0 0.0 0 / 200
+clean full - direct -0.06135 -0.07005 -0.05334 15 / 200
+clean full - q_only 0.0 0.0 0.0 0 / 200
+avg3 full - base 0.13024 0.11809 0.1427 195 / 200
+avg3 full - direct 0.24662 0.22208 0.273 199 / 200
+avg3 full - q_only 0.00018 -0.00121 0.00158 100 / 200
+bsds200 101 1 / 1200 seconds 0.1
+bsds200 101 16 / 1200 seconds 0.3
+bsds200 101 31 / 1200 seconds 0.5
+bsds200 101 46 / 1200 seconds 0.8
+bsds200 101 61 / 1200 seconds 1.1
+bsds200 101 76 / 1200 seconds 1.4
+bsds200 101 91 / 1200 seconds 1.6
+bsds200 101 106 / 1200 seconds 1.9
+bsds200 101 121 / 1200 seconds 2.2
+bsds200 101 136 / 1200 seconds 2.5
+bsds200 101 151 / 1200 seconds 2.7
+bsds200 101 166 / 1200 seconds 3.0
+bsds200 101 181 / 1200 seconds 3.3
+bsds200 101 196 / 1200 seconds 3.6
+bsds200 101 211 / 1200 seconds 3.9
+bsds200 101 226 / 1200 seconds 4.1
+bsds200 101 241 / 1200 seconds 4.4
+bsds200 101 256 / 1200 seconds 4.7
+bsds200 101 271 / 1200 seconds 5.0
+bsds200 101 286 / 1200 seconds 5.3
+bsds200 101 301 / 1200 seconds 5.5
+bsds200 101 316 / 1200 seconds 5.8
+bsds200 101 331 / 1200 seconds 6.1
+bsds200 101 346 / 1200 seconds 6.3
+bsds200 101 361 / 1200 seconds 6.6
+bsds200 101 376 / 1200 seconds 6.9
+bsds200 101 391 / 1200 seconds 7.1
+bsds200 101 406 / 1200 seconds 7.4
+bsds200 101 421 / 1200 seconds 7.7
+bsds200 101 436 / 1200 seconds 8.0
+bsds200 101 451 / 1200 seconds 8.2
+bsds200 101 466 / 1200 seconds 8.5
+bsds200 101 481 / 1200 seconds 8.8
+bsds200 101 496 / 1200 seconds 9.1
+bsds200 101 511 / 1200 seconds 9.4
+bsds200 101 526 / 1200 seconds 9.6
+bsds200 101 541 / 1200 seconds 9.9
+bsds200 101 556 / 1200 seconds 10.2
+bsds200 101 571 / 1200 seconds 10.5
+bsds200 101 586 / 1200 seconds 10.7
+bsds200 101 601 / 1200 seconds 11.0
+bsds200 101 616 / 1200 seconds 11.3
+bsds200 101 631 / 1200 seconds 11.6
+bsds200 101 646 / 1200 seconds 11.9
+bsds200 101 661 / 1200 seconds 12.1
+bsds200 101 676 / 1200 seconds 12.4
+bsds200 101 691 / 1200 seconds 12.7
+bsds200 101 706 / 1200 seconds 13.0
+bsds200 101 721 / 1200 seconds 13.3
+bsds200 101 736 / 1200 seconds 13.5
+bsds200 101 751 / 1200 seconds 13.8
+bsds200 101 766 / 1200 seconds 14.1
+bsds200 101 781 / 1200 seconds 14.4
+bsds200 101 796 / 1200 seconds 14.7
+bsds200 101 811 / 1200 seconds 15.0
+bsds200 101 826 / 1200 seconds 15.3
+bsds200 101 841 / 1200 seconds 15.5
+bsds200 101 856 / 1200 seconds 15.8
+bsds200 101 871 / 1200 seconds 16.1
+bsds200 101 886 / 1200 seconds 16.4
+bsds200 101 901 / 1200 seconds 16.6
+bsds200 101 916 / 1200 seconds 16.9
+bsds200 101 931 / 1200 seconds 17.2
+bsds200 101 946 / 1200 seconds 17.5
+bsds200 101 961 / 1200 seconds 17.8
+bsds200 101 976 / 1200 seconds 18.1
+bsds200 101 991 / 1200 seconds 18.3
+bsds200 101 1006 / 1200 seconds 18.6
+bsds200 101 1021 / 1200 seconds 18.9
+bsds200 101 1036 / 1200 seconds 19.2
+bsds200 101 1051 / 1200 seconds 19.5
+bsds200 101 1066 / 1200 seconds 19.8
+bsds200 101 1081 / 1200 seconds 20.0
+bsds200 101 1096 / 1200 seconds 20.3
+bsds200 101 1111 / 1200 seconds 20.6
+bsds200 101 1126 / 1200 seconds 20.9
+bsds200 101 1141 / 1200 seconds 21.1
+bsds200 101 1156 / 1200 seconds 21.4
+bsds200 101 1171 / 1200 seconds 21.7
+bsds200 101 1186 / 1200 seconds 22.0
+bsds200 101 1200 / 1200 seconds 22.2
+mixed full - base 0.1218 0.1069 0.13725 180 / 200
+mixed full - direct 0.21177 0.18507 0.24043 195 / 200
+mixed full - q_only 0.00425 0.00299 0.00551 143 / 200
+q25 full - base 0.08978 0.07977 0.10044 195 / 200
+q25 full - direct 0.37859 0.34358 0.41542 200 / 200
+q25 full - q_only 0.00534 0.00406 0.00664 153 / 200
+q80 full - base 0.17575 0.15693 0.19472 189 / 200
+q80 full - direct 0.1461 0.12398 0.1696 179 / 200
+q80 full - q_only 0.00491 0.00363 0.00622 141 / 200
+q15 full - base 0.14846 0.13688 0.16052 200 / 200
+q15 full - direct 0.43817 0.40477 0.47386 200 / 200
+q15 full - q_only 0.01157 0.00971 0.01356 176 / 200
+q85 full - base 0.14474 0.12775 0.16193 192 / 200
+q85 full - direct 0.09404 0.0768 0.11172 162 / 200
+q85 full - q_only 0.00379 0.00255 0.00504 140 / 200
+clean full - base 0.0 0.0 0.0 0 / 200
+clean full - direct -0.06135 -0.07005 -0.05334 15 / 200
+clean full - q_only 0.0 0.0 0.0 0 / 200
+avg3 full - base 0.12911 0.11766 0.14084 195 / 200
+avg3 full - direct 0.24549 0.22091 0.27188 199 / 200
+avg3 full - q_only 0.00483 0.00392 0.00576 160 / 200
+bsds200 102 1 / 1200 seconds 0.1
+bsds200 102 16 / 1200 seconds 0.3
+bsds200 102 31 / 1200 seconds 0.6
+bsds200 102 46 / 1200 seconds 0.9
+bsds200 102 61 / 1200 seconds 1.2
+bsds200 102 76 / 1200 seconds 1.4
+bsds200 102 91 / 1200 seconds 1.7
+bsds200 102 106 / 1200 seconds 2.0
+bsds200 102 121 / 1200 seconds 2.2
+bsds200 102 136 / 1200 seconds 2.5
+bsds200 102 151 / 1200 seconds 2.8
+bsds200 102 166 / 1200 seconds 3.1
+bsds200 102 181 / 1200 seconds 3.3
+bsds200 102 196 / 1200 seconds 3.6
+bsds200 102 211 / 1200 seconds 3.9
+bsds200 102 226 / 1200 seconds 4.1
+bsds200 102 241 / 1200 seconds 4.4
+bsds200 102 256 / 1200 seconds 4.7
+bsds200 102 271 / 1200 seconds 4.9
+bsds200 102 286 / 1200 seconds 5.2
+bsds200 102 301 / 1200 seconds 5.5
+bsds200 102 316 / 1200 seconds 5.8
+bsds200 102 331 / 1200 seconds 6.1
+bsds200 102 346 / 1200 seconds 6.4
+bsds200 102 361 / 1200 seconds 6.7
+bsds200 102 376 / 1200 seconds 7.1
+bsds200 102 391 / 1200 seconds 7.4
+bsds200 102 406 / 1200 seconds 7.8
+bsds200 102 421 / 1200 seconds 8.1
+bsds200 102 436 / 1200 seconds 8.4
+bsds200 102 451 / 1200 seconds 8.7
+bsds200 102 466 / 1200 seconds 9.1
+bsds200 102 481 / 1200 seconds 9.4
+bsds200 102 496 / 1200 seconds 9.7
+bsds200 102 511 / 1200 seconds 10.0
+bsds200 102 526 / 1200 seconds 10.3
+bsds200 102 541 / 1200 seconds 10.7
+bsds200 102 556 / 1200 seconds 11.0
+bsds200 102 571 / 1200 seconds 11.4
+bsds200 102 586 / 1200 seconds 11.7
+bsds200 102 601 / 1200 seconds 12.1
+bsds200 102 616 / 1200 seconds 12.3
+bsds200 102 631 / 1200 seconds 12.6
+bsds200 102 646 / 1200 seconds 12.9
+bsds200 102 661 / 1200 seconds 13.2
+bsds200 102 676 / 1200 seconds 13.4
+bsds200 102 691 / 1200 seconds 13.7
+bsds200 102 706 / 1200 seconds 14.0
+bsds200 102 721 / 1200 seconds 14.2
+bsds200 102 736 / 1200 seconds 14.5
+bsds200 102 751 / 1200 seconds 14.8
+bsds200 102 766 / 1200 seconds 15.0
+bsds200 102 781 / 1200 seconds 15.3
+bsds200 102 796 / 1200 seconds 15.6
+bsds200 102 811 / 1200 seconds 15.8
+bsds200 102 826 / 1200 seconds 16.1
+bsds200 102 841 / 1200 seconds 16.3
+bsds200 102 856 / 1200 seconds 16.6
+bsds200 102 871 / 1200 seconds 16.9
+bsds200 102 886 / 1200 seconds 17.1
+bsds200 102 901 / 1200 seconds 17.4
+bsds200 102 916 / 1200 seconds 17.7
+bsds200 102 931 / 1200 seconds 18.0
+bsds200 102 946 / 1200 seconds 18.2
+bsds200 102 961 / 1200 seconds 18.5
+bsds200 102 976 / 1200 seconds 18.8
+bsds200 102 991 / 1200 seconds 19.0
+bsds200 102 1006 / 1200 seconds 19.3
+bsds200 102 1021 / 1200 seconds 19.6
+bsds200 102 1036 / 1200 seconds 19.8
+bsds200 102 1051 / 1200 seconds 20.1
+bsds200 102 1066 / 1200 seconds 20.4
+bsds200 102 1081 / 1200 seconds 20.6
+bsds200 102 1096 / 1200 seconds 20.9
+bsds200 102 1111 / 1200 seconds 21.2
+bsds200 102 1126 / 1200 seconds 21.4
+bsds200 102 1141 / 1200 seconds 21.7
+bsds200 102 1156 / 1200 seconds 22.0
+bsds200 102 1171 / 1200 seconds 22.2
+bsds200 102 1186 / 1200 seconds 22.5
+bsds200 102 1200 / 1200 seconds 22.7
+mixed full - base 0.1258 0.10831 0.1433 179 / 200
+mixed full - direct 0.21577 0.18772 0.24567 192 / 200
+mixed full - q_only 0.00135 -0.00054 0.0034 100 / 200
+q25 full - base 0.09197 0.08208 0.10242 199 / 200
+q25 full - direct 0.38078 0.34605 0.41761 200 / 200
+q25 full - q_only 0.00268 0.0014 0.004 117 / 200
+q80 full - base 0.17897 0.15835 0.19982 188 / 200
+q80 full - direct 0.14933 0.12539 0.17471 176 / 200
+q80 full - q_only 0.0006 -0.0014 0.00272 100 / 200
+q15 full - base 0.14136 0.13003 0.1531 200 / 200
+q15 full - direct 0.43106 0.39783 0.4666 200 / 200
+q15 full - q_only 0.01294 0.01091 0.01509 165 / 200
+q85 full - base 0.14861 0.1307 0.16684 191 / 200
+q85 full - direct 0.09791 0.07943 0.11694 159 / 200
+q85 full - q_only -0.0009 -0.0026 0.00089 86 / 200
+clean full - base 0.0 0.0 0.0 0 / 200
+clean full - direct -0.06135 -0.07005 -0.05334 15 / 200
+clean full - q_only 0.0 0.0 0.0 0 / 200
+avg3 full - base 0.13225 0.11894 0.1459 191 / 200
+avg3 full - direct 0.24863 0.22352 0.27555 198 / 200
+avg3 full - q_only 0.00155 7e-05 0.00309 110 / 200
+bsds200 mixed full - base delta, lo, hi: 0.12364 0.10747 0.13997 179 / 200
+bsds200 mixed full - direct delta, lo, hi: 0.21361 0.18627 0.24273 193 / 200
+bsds200 mixed full - q_only delta, lo, hi: 0.0017 0.00044 0.00299 107 / 200
+bsds200 q25 full - base delta, lo, hi: 0.09117 0.08146 0.10141 197 / 200
+bsds200 q25 full - direct delta, lo, hi: 0.37998 0.34522 0.41672 200 / 200
+bsds200 q25 full - q_only delta, lo, hi: 0.0036 0.00263 0.00463 140 / 200
+bsds200 q80 full - base delta, lo, hi: 0.17679 0.15706 0.19667 188 / 200
+bsds200 q80 full - direct delta, lo, hi: 0.14714 0.12423 0.17149 177 / 200
+bsds200 q80 full - q_only delta, lo, hi: 0.00125 -0.00024 0.00282 106 / 200
+bsds200 q15 full - base delta, lo, hi: 0.14562 0.13427 0.15744 200 / 200
+bsds200 q15 full - direct delta, lo, hi: 0.43532 0.40202 0.47102 200 / 200
+bsds200 q15 full - q_only delta, lo, hi: 0.01162 0.0099 0.01343 172 / 200
+bsds200 q85 full - base delta, lo, hi: 0.1464 0.12884 0.16412 191 / 200
+bsds200 q85 full - direct delta, lo, hi: 0.0957 0.07783 0.11407 160 / 200
+bsds200 q85 full - q_only delta, lo, hi: -0.00045 -0.00185 0.00101 88 / 200
+bsds200 clean full - base delta, lo, hi: 0.0 0.0 0.0 0 / 200
+bsds200 clean full - direct delta, lo, hi: -0.06135 -0.07005 -0.05334 15 / 200
+bsds200 clean full - q_only delta, lo, hi: 0.0 0.0 0.0 0 / 200
+bsds200 avg3 full - base delta, lo, hi: 0.13053 0.11827 0.14316 194 / 200
+bsds200 avg3 full - direct delta, lo, hi: 0.24691 0.22213 0.27345 199 / 200
+bsds200 avg3 full - q_only delta, lo, hi: 0.00219 0.00117 0.00323 118 / 200
+2026-12-13T20:53:00+08:00 server evaluation complete

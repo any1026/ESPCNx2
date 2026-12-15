@@ -1,0 +1,6 @@
+﻿method,hardware,n,median_ms,p90_ms,size,scope
+plain,NVIDIA GeForce RTX 4060 Laptop GPU,100,1.2251499992999015,1.3553599999795551,"256x256 LR, batch 1","resident FP32, includes pixel confidence if applicable, no disk or transfers"
+team,NVIDIA GeForce RTX 4060 Laptop GPU,100,2.4997000000439584,3.0739099986021756,"256x256 LR, batch 1","resident FP32, includes pixel confidence if applicable, no disk or transfers"
+select,NVIDIA GeForce RTX 4060 Laptop GPU,100,3.701050000017858,4.0790900000502015,"256x256 LR, batch 1","resident FP32, includes pixel confidence if applicable, no disk or transfers"
+one,NVIDIA GeForce RTX 4060 Laptop GPU,100,2.8253000000404427,3.1809800002520214,"256x256 LR, batch 1","resident FP32, includes pixel confidence if applicable, no disk or transfers"
+blend,NVIDIA GeForce RTX 4060 Laptop GPU,100,3.714849999596481,4.101789999731409,"256x256 LR, batch 1","resident FP32, includes pixel confidence if applicable, no disk or transfers"

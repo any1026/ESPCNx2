@@ -1,0 +1,22 @@
+{
+  "frozen": "strong.Team B3 with matched corrector",
+  "source": "07f666ffc13acfca41082123d0d63b252a7cad7298738a0bf8e0878468d7f93a",
+  "modes": [
+    "nocue",
+    "coupled",
+    "single"
+  ],
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "steps": 2250,
+  "parameters": {
+    "nocue": 4737,
+    "coupled": 4737,
+    "single": 4695
+  },
+  "measurement": "Primary seed 100, two repetitions. Whole DIV2K 0821-0900 reused. Q25 all seeds. Q80, clean primary. No selection by test. No fresh blind test.",
+  "objective": "Does explicit corrected-minus-input LR help versus a matched zero channel? Does selecting two patterns help versus one? Zero-sum detail versus common offset is evaluated separately."
+}

@@ -1,0 +1,23 @@
+{
+  "frozen_sha256": [
+    "b58131065537e43df3cd4a20ad0b22c6461e3879e5dd00dff87165e064a01009",
+    "07f666ffc13acfca41082123d0d63b252a7cad7298738a0bf8e0878468d7f93a",
+    "f41b2e320930689a7356a50489c15f50b87114eb21b187cbe7e83af65ea5f60c",
+    "0efe4e3d99f9e9c45e9456d31261532569247424d365d7c95b3a43f45a9fbb46",
+    "80a127c5448b5e14200dbab61f6d9ab4234f117854fcca291e4f589748b9242c",
+    "78d24c2008b347f7b97f3e388662960aedecf8b53c05b3571bc9da5193d3cde5",
+    "a8e6dbed4d61cb88eb1e5582dab602ea66eeb900c0341a8b44ef4b25ba553e4c",
+    "29adc88201291a5e2755bf497c4ad1b0984b39fac8d61192a40a4a9f81979417",
+    "9a71d107bca52c951689d3411565db51ac41acfdd6e7b591b93ede22aa09a6b6",
+    "4c8684b2038df928bdb41516d6fba190a528454752236da36e100542d46755ae",
+    "6435c9325be20b7472b5304a3249772f5dc092349af099d8f266ee23856a9c65",
+    "f711fba8ae534e44366d2e968740dddc1ca51336fc5acb2157c8191fb1fbf014",
+    "bc29040490427413d44ae0202a7e354ac8499690c0785d6939aee4ad2a3e2e6b",
+    "198b168a97531239e55b492b5778a922f9cc2b3a02b4634cbd4c268855ec79d7",
+    "46edcd0cc760fc664fa781379eabb218480252073eeeb01bccdb48e7f11289b0",
+    "d24c0f4ccc92f8f3167b3e01161c9484289befe484f1f9c6de7da5e5a1ee8acd"
+  ],
+  "torch": "2.12.0+cu126",
+  "device": "cuda",
+  "statistics": "8-bit Y, HR border 2 excluded. Cell error is split into squared mean + mean square deviation about the mean per aligned 2x2. Average per image then over images. Position uses existing HR-only isolated staircase method. Paired bootstrap over 80 images, seed 110, 10000 draws."
+}

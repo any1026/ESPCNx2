@@ -2,6 +2,20 @@
 
 各目录保留当轮源码、报告和可核对结果。逐裁块或逐图 CSV 随对应目录的测量文件提供。权重保存各对照评测使用的检查点。训练采用公开数据的指定划分，复跑需要按下文准备原图或缓存。
 
+## 12 月 13 日补充实验
+
+[FourSR 正式训练总结](FourSR/formal_results/正式训练总结.md) 汇总了四组模型、三个种子和 12 份权重。在 DIV2K 80 图三档等权复评中，完整模型比普通 ESPCN 高 0.2689 dB，比去掉跨块提示后重训的模型高 0.0026 dB。Q25 下强边缘误差增加。详见[训练代码](FourSR/formal_results/server/FourSR/)和[逐种子统计](FourSR/formal_results/analysis/)。
+
+[EdgeStudy](EdgeStudy_1213/) 和 [DIP Story](DIP_Story/) 记录两轮 AI 辅助探索。保留两个目录的相对位置，在仓库根目录运行以下命令即可复核存档数据。第三条命令会重新生成统计表和图表。
+
+```sh
+python -B experiments/EdgeStudy_1213/verify_adaptive.py
+python -B experiments/DIP_Story/verify_results.py
+python -B experiments/FourSR/formal_results/reproduction/audit.py
+```
+
+## 早期实验
+
 | 阶段 | 入口 | 可核对材料 |
 |---|---|---|
 | 开题与启动 | [开题与文献](setup/references.md) · [启动记录](setup/startup-checks.md) · [固定上游冒烟](setup/upstream-smoke.json) · [D 评测代码与用例](setup/evaluation/) | 固定小批、断点、配对、裁边、PSNR-Y 与 SSIM-Y |

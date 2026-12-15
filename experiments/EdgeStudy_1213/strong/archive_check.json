@@ -1,0 +1,52 @@
+{
+  "archive": "experiments/espcn_jpeg_correction_reconstruction_20261203/b2_b3_retrain_20261204/results/measurements.csv",
+  "archive_sha256": "06bb565e5320e120bab2de6be12f58a134601c5d9d3257ed85674acca7e45274",
+  "conditions": {
+    "clean": {
+      "psnr": {
+        "n": 80,
+        "new_mean": 32.472725719665945,
+        "archived_mean": 32.47272600048903,
+        "mean_change": -2.808230817663571e-07,
+        "max_abs_change": 1.4346185231772779e-05
+      },
+      "n64": {
+        "n": 80,
+        "new_mean": 4736.1875,
+        "archived_mean": 4736.1875,
+        "mean_change": 0.0,
+        "max_abs_change": 0.0
+      },
+      "edge64": {
+        "n": 80,
+        "new_mean": 24.857710071625412,
+        "archived_mean": 24.857712598315135,
+        "mean_change": -2.526689722626152e-06,
+        "max_abs_change": 0.00021277017066623216
+      }
+    },
+    "mixed_q25": {
+      "psnr": {
+        "n": 80,
+        "new_mean": 27.715261415896503,
+        "archived_mean": 27.715261798742752,
+        "mean_change": -3.8284624839235446e-07,
+        "max_abs_change": 3.0190518209849415e-06
+      },
+      "n64": {
+        "n": 80,
+        "new_mean": 4736.1875,
+        "archived_mean": 4736.1875,
+        "mean_change": 0.0,
+        "max_abs_change": 0.0
+      },
+      "edge64": {
+        "n": 80,
+        "new_mean": 43.2853929790965,
+        "archived_mean": 43.28538967306719,
+        "mean_change": 3.3060293008313478e-06,
+        "max_abs_change": 0.0004965587451053466
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/any1026/ESPCNx2/tree/901307f94c939c78f6dcc700b8b87c43da2d5185/experiments/jpeg_block_cross_block",
+  "branch": "feat/jpeg-block-cross-block",
+  "commit": "901307f94c939c78f6dcc700b8b87c43da2d5185",
+  "git_blob_sha1": {
+    "README.md": "a16246ea3b7d4dc0fd3301a7c05a033e67067d5d",
+    "restore.py": "8cb6865e191d5d08e898e1195a654fe1dface248",
+    "weights/block_1000.pt": "b3b7fa3760451a8d1256b66c6a7d83a440cfec3f",
+    "weights/cross_block_9000.pt": "b42dbfdb6eb0cc63782830c236e6bf22a6959d70",
+    "results/by_quality.csv": "46800b8c2cd849699c49029e0c1c131d60e7841f"
+  },
+  "adapter": "bridge.py is a separate inference adapter for default Pillow RGB JPEGs. Original files match GitHub blob IDs. The source table in results/by_quality.csv scores a round trip to native resolution, not an x2 SR output."
+}
